@@ -1,15 +1,39 @@
 {
-  "_comment": "OSCAR ICSE 2027 Research Corpus — 200 packages, stratified by fan-in",
+  "_comment": "OSCAR ICSE 2027 Research Corpus \u2014 200 packages, stratified by fan-in",
   "_created": "2026-05-14",
   "_freeze_date": null,
   "_depsdev_snapshot": null,
   "sampling_strategy": {
     "method": "stratified",
     "strata": [
-      {"name": "inherited", "description": "Original ICSME 2026 corpus", "fan_in_range": "mixed", "target_count": 50, "status": "complete"},
-      {"name": "high-fanin", "description": "Packages with >50K transitive dependents", "fan_in_range": ">50000", "target_count": 50, "status": "pending"},
-      {"name": "medium-fanin", "description": "Packages with 1K-50K transitive dependents", "fan_in_range": "1000-50000", "target_count": 50, "status": "pending"},
-      {"name": "low-fanin", "description": "Packages with <1K transitive dependents", "fan_in_range": "<1000", "target_count": 50, "status": "pending"}
+      {
+        "name": "inherited",
+        "description": "Original ICSME 2026 corpus",
+        "fan_in_range": "mixed",
+        "target_count": 50,
+        "status": "complete"
+      },
+      {
+        "name": "high-fanin",
+        "description": "Packages with >50K transitive dependents",
+        "fan_in_range": ">50000",
+        "target_count": 50,
+        "status": "partial (45/50)"
+      },
+      {
+        "name": "medium-fanin",
+        "description": "Packages with 1K-50K transitive dependents",
+        "fan_in_range": "1000-50000",
+        "target_count": 50,
+        "status": "complete"
+      },
+      {
+        "name": "low-fanin",
+        "description": "Packages with <1K transitive dependents",
+        "fan_in_range": "<1000",
+        "target_count": 50,
+        "status": "complete"
+      }
     ],
     "exclusion_criteria": [
       "Already in inherited stratum",
@@ -20,55 +44,1370 @@
     "ecosystem_split_target": "~60% npm / ~40% PyPI per stratum"
   },
   "packages": [
-    {"ecosystem": "npm", "name": "express",     "version": "5.1.0",   "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "lodash",      "version": "4.17.21", "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "axios",       "version": "1.7.9",   "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "debug",       "version": "4.4.0",   "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "chalk",       "version": "5.4.1",   "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "semver",      "version": "7.7.1",   "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "minimatch",   "version": "10.0.1",  "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "qs",          "version": "6.14.0",  "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "commander",   "version": "13.1.0",  "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "glob",        "version": "11.0.1",  "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "ws",          "version": "8.18.1",  "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "mime",        "version": "4.0.6",   "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "yargs",       "version": "17.7.2",  "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "uuid",        "version": "11.1.0",  "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "npm", "name": "cookie",      "version": "1.0.2",   "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "pypi", "name": "requests",   "version": "2.32.3",  "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "pypi", "name": "flask",      "version": "3.1.3",   "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "pypi", "name": "click",      "version": "8.1.8",   "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "pypi", "name": "pydantic",   "version": "2.11.1",  "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "pypi", "name": "fastapi",    "version": "0.115.12","stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "pypi", "name": "httpx",      "version": "0.28.1",  "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "pypi", "name": "jinja2",     "version": "3.1.5",   "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "pypi", "name": "urllib3",    "version": "2.3.0",   "stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "pypi", "name": "certifi",    "version": "2025.1.31","stratum": "inherited", "category": "high-impact"},
-    {"ecosystem": "pypi", "name": "six",        "version": "1.17.0",  "stratum": "inherited", "category": "micro-dep"},
-    {"ecosystem": "npm", "name": "body-parser", "version": "2.2.0",   "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "npm", "name": "raw-body",    "version": "3.0.0",   "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "npm", "name": "type-is",     "version": "2.0.1",   "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "npm", "name": "send",        "version": "1.2.0",   "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "npm", "name": "serve-static","version": "2.2.0",   "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "npm", "name": "accepts",     "version": "2.0.0",   "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "npm", "name": "finalhandler","version": "2.1.0",   "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "npm", "name": "http-errors", "version": "2.0.0",   "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "npm", "name": "content-type","version": "1.0.5",   "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "npm", "name": "path-to-regexp","version": "8.2.0", "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "pypi", "name": "werkzeug",   "version": "3.1.8",   "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "pypi", "name": "markupsafe", "version": "3.0.3",   "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "pypi", "name": "itsdangerous","version": "2.2.0",  "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "pypi", "name": "idna",       "version": "3.10",    "stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "pypi", "name": "charset-normalizer","version": "3.4.1","stratum": "inherited", "category": "security-critical"},
-    {"ecosystem": "npm", "name": "inherits",    "version": "2.0.4",   "stratum": "inherited", "category": "micro-dep"},
-    {"ecosystem": "npm", "name": "ms",          "version": "2.1.3",   "stratum": "inherited", "category": "micro-dep"},
-    {"ecosystem": "npm", "name": "escape-html", "version": "1.0.3",   "stratum": "inherited", "category": "micro-dep"},
-    {"ecosystem": "npm", "name": "merge-descriptors","version":"2.0.0","stratum": "inherited", "category": "micro-dep"},
-    {"ecosystem": "npm", "name": "utils-merge", "version": "1.0.1",   "stratum": "inherited", "category": "micro-dep"},
-    {"ecosystem": "npm", "name": "statuses",    "version": "2.0.1",   "stratum": "inherited", "category": "micro-dep"},
-    {"ecosystem": "npm", "name": "ee-first",    "version": "1.1.1",   "stratum": "inherited", "category": "micro-dep"},
-    {"ecosystem": "npm", "name": "on-finished", "version": "2.4.1",   "stratum": "inherited", "category": "micro-dep"},
-    {"ecosystem": "npm", "name": "depd",        "version": "2.0.0",   "stratum": "inherited", "category": "micro-dep"},
-    {"ecosystem": "npm", "name": "fresh",       "version": "2.0.0",   "stratum": "inherited", "category": "micro-dep"}
+    {
+      "ecosystem": "npm",
+      "name": "express",
+      "version": "5.1.0",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "lodash",
+      "version": "4.17.21",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "axios",
+      "version": "1.7.9",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "debug",
+      "version": "4.4.0",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "chalk",
+      "version": "5.4.1",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "semver",
+      "version": "7.7.1",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "minimatch",
+      "version": "10.0.1",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "qs",
+      "version": "6.14.0",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "commander",
+      "version": "13.1.0",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "glob",
+      "version": "11.0.1",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ws",
+      "version": "8.18.1",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mime",
+      "version": "4.0.6",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "yargs",
+      "version": "17.7.2",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "uuid",
+      "version": "11.1.0",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "cookie",
+      "version": "1.0.2",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "requests",
+      "version": "2.32.3",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "flask",
+      "version": "3.1.3",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "click",
+      "version": "8.1.8",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pydantic",
+      "version": "2.11.1",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "fastapi",
+      "version": "0.115.12",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "httpx",
+      "version": "0.28.1",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "jinja2",
+      "version": "3.1.5",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "urllib3",
+      "version": "2.3.0",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "certifi",
+      "version": "2025.1.31",
+      "stratum": "inherited",
+      "category": "high-impact"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "six",
+      "version": "1.17.0",
+      "stratum": "inherited",
+      "category": "micro-dep"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "body-parser",
+      "version": "2.2.0",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "raw-body",
+      "version": "3.0.0",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "type-is",
+      "version": "2.0.1",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "send",
+      "version": "1.2.0",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "serve-static",
+      "version": "2.2.0",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "accepts",
+      "version": "2.0.0",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "finalhandler",
+      "version": "2.1.0",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "http-errors",
+      "version": "2.0.0",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "content-type",
+      "version": "1.0.5",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "path-to-regexp",
+      "version": "8.2.0",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "werkzeug",
+      "version": "3.1.8",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "markupsafe",
+      "version": "3.0.3",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "itsdangerous",
+      "version": "2.2.0",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "idna",
+      "version": "3.10",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "charset-normalizer",
+      "version": "3.4.1",
+      "stratum": "inherited",
+      "category": "security-critical"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "inherits",
+      "version": "2.0.4",
+      "stratum": "inherited",
+      "category": "micro-dep"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ms",
+      "version": "2.1.3",
+      "stratum": "inherited",
+      "category": "micro-dep"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "escape-html",
+      "version": "1.0.3",
+      "stratum": "inherited",
+      "category": "micro-dep"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "merge-descriptors",
+      "version": "2.0.0",
+      "stratum": "inherited",
+      "category": "micro-dep"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "utils-merge",
+      "version": "1.0.1",
+      "stratum": "inherited",
+      "category": "micro-dep"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "statuses",
+      "version": "2.0.1",
+      "stratum": "inherited",
+      "category": "micro-dep"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ee-first",
+      "version": "1.1.1",
+      "stratum": "inherited",
+      "category": "micro-dep"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "on-finished",
+      "version": "2.4.1",
+      "stratum": "inherited",
+      "category": "micro-dep"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "depd",
+      "version": "2.0.0",
+      "stratum": "inherited",
+      "category": "micro-dep"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "fresh",
+      "version": "2.0.0",
+      "stratum": "inherited",
+      "category": "micro-dep"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "tslib",
+      "version": "2.8.1",
+      "stratum": "high-fanin",
+      "fan_in": 1464301
+    },
+    {
+      "ecosystem": "npm",
+      "name": "safe-buffer",
+      "version": "5.2.1",
+      "stratum": "high-fanin",
+      "fan_in": 819998
+    },
+    {
+      "ecosystem": "npm",
+      "name": "wrappy",
+      "version": "1.0.2",
+      "stratum": "high-fanin",
+      "fan_in": 808396
+    },
+    {
+      "ecosystem": "npm",
+      "name": "graceful-fs",
+      "version": "4.2.11",
+      "stratum": "high-fanin",
+      "fan_in": 786698
+    },
+    {
+      "ecosystem": "npm",
+      "name": "once",
+      "version": "1.4.0",
+      "stratum": "high-fanin",
+      "fan_in": 783369
+    },
+    {
+      "ecosystem": "npm",
+      "name": "minimist",
+      "version": "1.2.8",
+      "stratum": "high-fanin",
+      "fan_in": 580640
+    },
+    {
+      "ecosystem": "npm",
+      "name": "inflight",
+      "version": "1.0.6",
+      "stratum": "high-fanin",
+      "fan_in": 556921
+    },
+    {
+      "ecosystem": "npm",
+      "name": "resolve",
+      "version": "1.22.12",
+      "stratum": "high-fanin",
+      "fan_in": 406288
+    },
+    {
+      "ecosystem": "npm",
+      "name": "string_decoder",
+      "version": "1.3.0",
+      "stratum": "high-fanin",
+      "fan_in": 360548
+    },
+    {
+      "ecosystem": "npm",
+      "name": "isarray",
+      "version": "2.0.5",
+      "stratum": "high-fanin",
+      "fan_in": 329155
+    },
+    {
+      "ecosystem": "npm",
+      "name": "cross-spawn",
+      "version": "7.0.6",
+      "stratum": "high-fanin",
+      "fan_in": 306942
+    },
+    {
+      "ecosystem": "npm",
+      "name": "escalade",
+      "version": "3.2.0",
+      "stratum": "high-fanin",
+      "fan_in": 305209
+    },
+    {
+      "ecosystem": "npm",
+      "name": "require-directory",
+      "version": "2.1.1",
+      "stratum": "high-fanin",
+      "fan_in": 298624
+    },
+    {
+      "ecosystem": "npm",
+      "name": "is-number",
+      "version": "7.0.0",
+      "stratum": "high-fanin",
+      "fan_in": 298418
+    },
+    {
+      "ecosystem": "npm",
+      "name": "to-regex-range",
+      "version": "5.0.1",
+      "stratum": "high-fanin",
+      "fan_in": 295840
+    },
+    {
+      "ecosystem": "npm",
+      "name": "fill-range",
+      "version": "7.1.1",
+      "stratum": "high-fanin",
+      "fan_in": 293939
+    },
+    {
+      "ecosystem": "npm",
+      "name": "braces",
+      "version": "3.0.3",
+      "stratum": "high-fanin",
+      "fan_in": 292034
+    },
+    {
+      "ecosystem": "npm",
+      "name": "get-caller-file",
+      "version": "2.0.5",
+      "stratum": "high-fanin",
+      "fan_in": 265954
+    },
+    {
+      "ecosystem": "npm",
+      "name": "kind-of",
+      "version": "6.0.3",
+      "stratum": "high-fanin",
+      "fan_in": 242279
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromatch",
+      "version": "4.0.8",
+      "stratum": "high-fanin",
+      "fan_in": 223553
+    },
+    {
+      "ecosystem": "npm",
+      "name": "y18n",
+      "version": "5.0.8",
+      "stratum": "high-fanin",
+      "fan_in": 192093
+    },
+    {
+      "ecosystem": "npm",
+      "name": "async",
+      "version": "3.2.6",
+      "stratum": "high-fanin",
+      "fan_in": 186992
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ansi-regex",
+      "version": "6.2.2",
+      "stratum": "high-fanin",
+      "fan_in": 179542
+    },
+    {
+      "ecosystem": "npm",
+      "name": "bluebird",
+      "version": "3.7.2",
+      "stratum": "high-fanin",
+      "fan_in": 176070
+    },
+    {
+      "ecosystem": "npm",
+      "name": "strip-ansi",
+      "version": "7.2.0",
+      "stratum": "high-fanin",
+      "fan_in": 174716
+    },
+    {
+      "ecosystem": "npm",
+      "name": "moment",
+      "version": "2.30.1",
+      "stratum": "high-fanin",
+      "fan_in": 173672
+    },
+    {
+      "ecosystem": "npm",
+      "name": "fast-glob",
+      "version": "3.3.3",
+      "stratum": "high-fanin",
+      "fan_in": 170190
+    },
+    {
+      "ecosystem": "npm",
+      "name": "define-property",
+      "version": "2.0.2",
+      "stratum": "high-fanin",
+      "fan_in": 149407
+    },
+    {
+      "ecosystem": "npm",
+      "name": "picomatch",
+      "version": "4.0.4",
+      "stratum": "high-fanin",
+      "fan_in": 136575
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ansi-styles",
+      "version": "6.2.3",
+      "stratum": "high-fanin",
+      "fan_in": 113837
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "typing-extensions",
+      "version": "4.15.0",
+      "stratum": "high-fanin",
+      "fan_in": 249410
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "stratum": "high-fanin",
+      "fan_in": 148444
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "numpy",
+      "version": "2.4.4",
+      "stratum": "high-fanin",
+      "fan_in": 144500
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "packaging",
+      "version": "26.2.0",
+      "stratum": "high-fanin",
+      "fan_in": 139891
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pyyaml",
+      "version": "6.0.3",
+      "stratum": "high-fanin",
+      "fan_in": 106829
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pygments",
+      "version": "2.20.0",
+      "stratum": "high-fanin",
+      "fan_in": 104216
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "attrs",
+      "version": "26.1.0",
+      "stratum": "high-fanin",
+      "fan_in": 94146
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pillow",
+      "version": "12.2.0",
+      "stratum": "high-fanin",
+      "fan_in": 80422
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "tqdm",
+      "version": "4.67.3",
+      "stratum": "high-fanin",
+      "fan_in": 71778
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "zipp",
+      "version": "3.23.1",
+      "stratum": "high-fanin",
+      "fan_in": 70640
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pandas",
+      "version": "3.0.3",
+      "stratum": "high-fanin",
+      "fan_in": 68573
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "scipy",
+      "version": "1.17.1",
+      "stratum": "high-fanin",
+      "fan_in": 66349
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pyparsing",
+      "version": "3.3.2",
+      "stratum": "high-fanin",
+      "fan_in": 65989
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "cryptography",
+      "version": "48.0.0",
+      "stratum": "high-fanin",
+      "fan_in": 62373
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "tomli",
+      "version": "2.4.1",
+      "stratum": "high-fanin",
+      "fan_in": 51918
+    },
+    {
+      "ecosystem": "npm",
+      "name": "loglevel",
+      "version": "1.9.2",
+      "stratum": "medium-fanin",
+      "fan_in": 47636
+    },
+    {
+      "ecosystem": "npm",
+      "name": "winston",
+      "version": "3.19.0",
+      "stratum": "medium-fanin",
+      "fan_in": 46562
+    },
+    {
+      "ecosystem": "npm",
+      "name": "jsonwebtoken",
+      "version": "9.0.3",
+      "stratum": "medium-fanin",
+      "fan_in": 44155
+    },
+    {
+      "ecosystem": "npm",
+      "name": "cheerio",
+      "version": "1.2.0",
+      "stratum": "medium-fanin",
+      "fan_in": 41499
+    },
+    {
+      "ecosystem": "npm",
+      "name": "node-fetch",
+      "version": "3.3.2",
+      "stratum": "medium-fanin",
+      "fan_in": 38599
+    },
+    {
+      "ecosystem": "npm",
+      "name": "prismjs",
+      "version": "1.30.0",
+      "stratum": "medium-fanin",
+      "fan_in": 34648
+    },
+    {
+      "ecosystem": "npm",
+      "name": "xml2js",
+      "version": "0.6.2",
+      "stratum": "medium-fanin",
+      "fan_in": 33533
+    },
+    {
+      "ecosystem": "npm",
+      "name": "chokidar",
+      "version": "5.0.0",
+      "stratum": "medium-fanin",
+      "fan_in": 32079
+    },
+    {
+      "ecosystem": "npm",
+      "name": "tmp",
+      "version": "0.2.5",
+      "stratum": "medium-fanin",
+      "fan_in": 31802
+    },
+    {
+      "ecosystem": "npm",
+      "name": "morgan",
+      "version": "1.10.1",
+      "stratum": "medium-fanin",
+      "fan_in": 30875
+    },
+    {
+      "ecosystem": "npm",
+      "name": "dotenv",
+      "version": "17.4.2",
+      "stratum": "medium-fanin",
+      "fan_in": 19139
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ioredis",
+      "version": "5.10.1",
+      "stratum": "medium-fanin",
+      "fan_in": 17873
+    },
+    {
+      "ecosystem": "npm",
+      "name": "luxon",
+      "version": "3.7.2",
+      "stratum": "medium-fanin",
+      "fan_in": 16869
+    },
+    {
+      "ecosystem": "npm",
+      "name": "tar",
+      "version": "7.5.15",
+      "stratum": "medium-fanin",
+      "fan_in": 15599
+    },
+    {
+      "ecosystem": "npm",
+      "name": "socket.io",
+      "version": "4.8.3",
+      "stratum": "medium-fanin",
+      "fan_in": 15112
+    },
+    {
+      "ecosystem": "npm",
+      "name": "pg",
+      "version": "8.20.0",
+      "stratum": "medium-fanin",
+      "fan_in": 14558
+    },
+    {
+      "ecosystem": "npm",
+      "name": "markdown-it",
+      "version": "14.1.1",
+      "stratum": "medium-fanin",
+      "fan_in": 12227
+    },
+    {
+      "ecosystem": "npm",
+      "name": "nanoid",
+      "version": "5.1.11",
+      "stratum": "medium-fanin",
+      "fan_in": 12174
+    },
+    {
+      "ecosystem": "npm",
+      "name": "date-fns",
+      "version": "4.1.0",
+      "stratum": "medium-fanin",
+      "fan_in": 11405
+    },
+    {
+      "ecosystem": "npm",
+      "name": "execa",
+      "version": "9.6.1",
+      "stratum": "medium-fanin",
+      "fan_in": 11320
+    },
+    {
+      "ecosystem": "npm",
+      "name": "highlight.js",
+      "version": "11.11.1",
+      "stratum": "medium-fanin",
+      "fan_in": 10027
+    },
+    {
+      "ecosystem": "npm",
+      "name": "sharp",
+      "version": "0.34.5",
+      "stratum": "medium-fanin",
+      "fan_in": 9529
+    },
+    {
+      "ecosystem": "npm",
+      "name": "bunyan",
+      "version": "1.8.15",
+      "stratum": "medium-fanin",
+      "fan_in": 7634
+    },
+    {
+      "ecosystem": "npm",
+      "name": "pino",
+      "version": "10.3.1",
+      "stratum": "medium-fanin",
+      "fan_in": 6572
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mysql2",
+      "version": "3.22.3",
+      "stratum": "medium-fanin",
+      "fan_in": 5640
+    },
+    {
+      "ecosystem": "npm",
+      "name": "log4js",
+      "version": "6.9.1",
+      "stratum": "medium-fanin",
+      "fan_in": 5221
+    },
+    {
+      "ecosystem": "npm",
+      "name": "better-sqlite3",
+      "version": "12.10.0",
+      "stratum": "medium-fanin",
+      "fan_in": 4935
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ora",
+      "version": "9.4.0",
+      "stratum": "medium-fanin",
+      "fan_in": 4687
+    },
+    {
+      "ecosystem": "npm",
+      "name": "boxen",
+      "version": "8.0.1",
+      "stratum": "medium-fanin",
+      "fan_in": 4647
+    },
+    {
+      "ecosystem": "npm",
+      "name": "rimraf",
+      "version": "6.1.3",
+      "stratum": "medium-fanin",
+      "fan_in": 4601
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "matplotlib",
+      "version": "3.10.9",
+      "stratum": "medium-fanin",
+      "fan_in": 49700
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "aiohttp",
+      "version": "3.13.5",
+      "stratum": "medium-fanin",
+      "fan_in": 36795
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "uvicorn",
+      "version": "0.46.0",
+      "stratum": "medium-fanin",
+      "fan_in": 36564
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "starlette",
+      "version": "1.0.0",
+      "stratum": "medium-fanin",
+      "fan_in": 36067
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pydantic-settings",
+      "version": "2.14.1",
+      "stratum": "medium-fanin",
+      "fan_in": 31382
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "beautifulsoup4",
+      "version": "4.14.3",
+      "stratum": "medium-fanin",
+      "fan_in": 29705
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "scikit-learn",
+      "version": "1.8.0",
+      "stratum": "medium-fanin",
+      "fan_in": 28300
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "lxml",
+      "version": "6.1.0",
+      "stratum": "medium-fanin",
+      "fan_in": 22946
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "tenacity",
+      "version": "9.1.4",
+      "stratum": "medium-fanin",
+      "fan_in": 20954
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "sqlalchemy",
+      "version": "2.0.49",
+      "stratum": "medium-fanin",
+      "fan_in": 20911
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "more-itertools",
+      "version": "11.0.2",
+      "stratum": "medium-fanin",
+      "fan_in": 19102
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "wrapt",
+      "version": "2.1.2",
+      "stratum": "medium-fanin",
+      "fan_in": 18347
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "toml",
+      "version": "0.10.2",
+      "stratum": "medium-fanin",
+      "fan_in": 14587
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "cachetools",
+      "version": "7.1.1",
+      "stratum": "medium-fanin",
+      "fan_in": 14037
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "tornado",
+      "version": "6.5.5",
+      "stratum": "medium-fanin",
+      "fan_in": 13770
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "loguru",
+      "version": "0.7.3",
+      "stratum": "medium-fanin",
+      "fan_in": 11726
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "django",
+      "version": "6.0.5",
+      "stratum": "medium-fanin",
+      "fan_in": 10989
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "seaborn",
+      "version": "0.13.2",
+      "stratum": "medium-fanin",
+      "fan_in": 10728
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "deprecated",
+      "version": "1.3.1",
+      "stratum": "medium-fanin",
+      "fan_in": 9655
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "opencv-python",
+      "version": "4.13.0.92",
+      "stratum": "medium-fanin",
+      "fan_in": 8614
+    },
+    {
+      "ecosystem": "npm",
+      "name": "undici",
+      "version": "8.2.0",
+      "stratum": "low-fanin",
+      "fan_in": 868
+    },
+    {
+      "ecosystem": "npm",
+      "name": "neverthrow",
+      "version": "8.2.0",
+      "stratum": "low-fanin",
+      "fan_in": 812
+    },
+    {
+      "ecosystem": "npm",
+      "name": "node-cron",
+      "version": "4.2.1",
+      "stratum": "low-fanin",
+      "fan_in": 727
+    },
+    {
+      "ecosystem": "npm",
+      "name": "nitropack",
+      "version": "2.13.4",
+      "stratum": "low-fanin",
+      "fan_in": 660
+    },
+    {
+      "ecosystem": "npm",
+      "name": "conf",
+      "version": "15.1.0",
+      "stratum": "low-fanin",
+      "fan_in": 649
+    },
+    {
+      "ecosystem": "npm",
+      "name": "docx",
+      "version": "9.6.1",
+      "stratum": "low-fanin",
+      "fan_in": 470
+    },
+    {
+      "ecosystem": "npm",
+      "name": "compromise",
+      "version": "14.15.0",
+      "stratum": "low-fanin",
+      "fan_in": 291
+    },
+    {
+      "ecosystem": "npm",
+      "name": "unbuild",
+      "version": "3.6.1",
+      "stratum": "low-fanin",
+      "fan_in": 213
+    },
+    {
+      "ecosystem": "npm",
+      "name": "pdfkit",
+      "version": "0.18.0",
+      "stratum": "low-fanin",
+      "fan_in": 200
+    },
+    {
+      "ecosystem": "npm",
+      "name": "natural",
+      "version": "8.1.1",
+      "stratum": "low-fanin",
+      "fan_in": 185
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ky",
+      "version": "2.0.2",
+      "stratum": "low-fanin",
+      "fan_in": 180
+    },
+    {
+      "ecosystem": "npm",
+      "name": "dts-bundle-generator",
+      "version": "9.5.1",
+      "stratum": "low-fanin",
+      "fan_in": 173
+    },
+    {
+      "ecosystem": "npm",
+      "name": "xlsx-populate",
+      "version": "1.21.0",
+      "stratum": "low-fanin",
+      "fan_in": 127
+    },
+    {
+      "ecosystem": "npm",
+      "name": "valtio",
+      "version": "2.3.2",
+      "stratum": "low-fanin",
+      "fan_in": 127
+    },
+    {
+      "ecosystem": "npm",
+      "name": "h3",
+      "version": "2.0.1-rc.22",
+      "stratum": "low-fanin",
+      "fan_in": 109
+    },
+    {
+      "ecosystem": "npm",
+      "name": "configstore",
+      "version": "8.0.0",
+      "stratum": "low-fanin",
+      "fan_in": 92
+    },
+    {
+      "ecosystem": "npm",
+      "name": "sentiment",
+      "version": "5.0.2",
+      "stratum": "low-fanin",
+      "fan_in": 86
+    },
+    {
+      "ecosystem": "npm",
+      "name": "limiter",
+      "version": "3.0.0",
+      "stratum": "low-fanin",
+      "fan_in": 85
+    },
+    {
+      "ecosystem": "npm",
+      "name": "worktop",
+      "version": "0.7.3",
+      "stratum": "low-fanin",
+      "fan_in": 65
+    },
+    {
+      "ecosystem": "npm",
+      "name": "itty-router",
+      "version": "5.0.23",
+      "stratum": "low-fanin",
+      "fan_in": 61
+    },
+    {
+      "ecosystem": "npm",
+      "name": "p-throttle",
+      "version": "8.1.0",
+      "stratum": "low-fanin",
+      "fan_in": 59
+    },
+    {
+      "ecosystem": "npm",
+      "name": "effector",
+      "version": "23.4.4",
+      "stratum": "low-fanin",
+      "fan_in": 42
+    },
+    {
+      "ecosystem": "npm",
+      "name": "pkgroll",
+      "version": "2.27.0",
+      "stratum": "low-fanin",
+      "fan_in": 34
+    },
+    {
+      "ecosystem": "npm",
+      "name": "kysely",
+      "version": "0.29.0",
+      "stratum": "low-fanin",
+      "fan_in": 31
+    },
+    {
+      "ecosystem": "npm",
+      "name": "oxide.ts",
+      "version": "1.1.0",
+      "stratum": "low-fanin",
+      "fan_in": 30
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ical-generator",
+      "version": "10.2.0",
+      "stratum": "low-fanin",
+      "fan_in": 14
+    },
+    {
+      "ecosystem": "npm",
+      "name": "agenda",
+      "version": "6.2.5",
+      "stratum": "low-fanin",
+      "fan_in": 11
+    },
+    {
+      "ecosystem": "npm",
+      "name": "zapatos",
+      "version": "6.6.1",
+      "stratum": "low-fanin",
+      "fan_in": 6
+    },
+    {
+      "ecosystem": "npm",
+      "name": "bristol",
+      "version": "0.4.0",
+      "stratum": "low-fanin",
+      "fan_in": 5
+    },
+    {
+      "ecosystem": "npm",
+      "name": "caterpillar",
+      "version": "8.2.0",
+      "stratum": "low-fanin",
+      "fan_in": 1
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "retry",
+      "version": "0.9.2",
+      "stratum": "low-fanin",
+      "fan_in": 908
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "schedule",
+      "version": "1.2.2",
+      "stratum": "low-fanin",
+      "fan_in": 772
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "responses",
+      "version": "0.26.0",
+      "stratum": "low-fanin",
+      "fan_in": 557
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "persistence",
+      "version": "5.4.0",
+      "stratum": "low-fanin",
+      "fan_in": 550
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "weasyprint",
+      "version": "68.1.0",
+      "stratum": "low-fanin",
+      "fan_in": 401
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "polyfactory",
+      "version": "3.3.0",
+      "stratum": "low-fanin",
+      "fan_in": 379
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "fpdf2",
+      "version": "2.8.7",
+      "stratum": "low-fanin",
+      "fan_in": 336
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "factory-boy",
+      "version": "3.3.3",
+      "stratum": "low-fanin",
+      "fan_in": 231
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "vcrpy",
+      "version": "8.1.1",
+      "stratum": "low-fanin",
+      "fan_in": 202
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "stamina",
+      "version": "26.1.0",
+      "stratum": "low-fanin",
+      "fan_in": 163
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "ibis-framework",
+      "version": "12.0.0",
+      "stratum": "low-fanin",
+      "fan_in": 120
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "returns",
+      "version": "0.27.0",
+      "stratum": "low-fanin",
+      "fan_in": 120
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "whenever",
+      "version": "0.10.0",
+      "stratum": "low-fanin",
+      "fan_in": 105
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "result",
+      "version": "0.17.0",
+      "stratum": "low-fanin",
+      "fan_in": 92
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "moto",
+      "version": "5.2.1",
+      "stratum": "low-fanin",
+      "fan_in": 87
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "doit",
+      "version": "0.37.0",
+      "stratum": "low-fanin",
+      "fan_in": 78
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "maya",
+      "version": "0.6.1",
+      "stratum": "low-fanin",
+      "fan_in": 71
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "nox",
+      "version": "2026.4.10",
+      "stratum": "low-fanin",
+      "fan_in": 56
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "huey",
+      "version": "3.0.0",
+      "stratum": "low-fanin",
+      "fan_in": 52
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "respx",
+      "version": "0.23.1",
+      "stratum": "low-fanin",
+      "fan_in": 47
+    }
   ]
 }
