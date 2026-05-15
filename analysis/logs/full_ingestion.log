@@ -1,0 +1,1929 @@
+10:42:45 [INFO] Loaded 195 packages from /Users/fabiangonzalez/Documents/OSCAR/oscar-research-data-icse/corpus/corpus-definition.json
+10:42:45 [INFO]   After removing inherited: 145 packages
+10:42:45 [INFO]   Stratum 'high-fanin': 45 packages
+10:42:45 [INFO]   Stratum 'low-fanin': 50 packages
+10:42:45 [INFO]   Stratum 'medium-fanin': 50 packages
+10:42:45 [INFO] HTTP Request: GET http://127.0.0.1:8000/health "HTTP/1.1 200 OK"
+10:42:45 [INFO] ✅ Dependency Observatory connected
+10:42:45 [INFO] HTTP Request: GET http://127.0.0.1:8001/health "HTTP/1.1 200 OK"
+10:42:45 [INFO] ✅ Method Observatory connected
+10:42:45 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:42:45 [INFO] [1/145] npm/tslib@2.8.1  (stratum=high-fanin, fan_in=1464301)
+10:42:45 [INFO] ═════════════════════════════════════════════════════════════════
+10:42:47 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=tslib&limit=50 "HTTP/1.1 200 OK"
+10:42:47 [INFO]   ⏭️  Dep Observatory: already ingested
+10:42:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tslib "HTTP/1.1 200 OK"
+10:42:51 [INFO]   ⏭️  Method Observatory: already ingested
+10:42:51 [INFO]   ⏱️  Avg: 6.1s/pkg, ETA: 15 min remaining
+10:42:51 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:42:51 [INFO] [2/145] npm/safe-buffer@5.2.1  (stratum=high-fanin, fan_in=819998)
+10:42:51 [INFO] ═════════════════════════════════════════════════════════════════
+10:42:52 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=safe-buffer&limit=50 "HTTP/1.1 200 OK"
+10:42:52 [INFO]   ⏭️  Dep Observatory: already ingested
+10:42:54 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/safe-buffer "HTTP/1.1 200 OK"
+10:42:54 [INFO]   ⏭️  Method Observatory: already ingested
+10:42:54 [INFO]   ⏱️  Avg: 4.4s/pkg, ETA: 10 min remaining
+10:42:54 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:42:54 [INFO] [3/145] npm/wrappy@1.0.2  (stratum=high-fanin, fan_in=808396)
+10:42:54 [INFO] ═════════════════════════════════════════════════════════════════
+10:42:55 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=wrappy&limit=50 "HTTP/1.1 200 OK"
+10:43:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/wrappy/1.0.2 "HTTP/1.1 200 OK"
+10:43:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/wrappy/1.0.2 "HTTP/1.1 200 OK"
+10:43:11 [INFO]   ✅ Dep Observatory: ok (15.8s, global_fan_in=808396)
+10:43:13 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/wrappy "HTTP/1.1 200 OK"
+10:43:13 [INFO]   ⏭️  Method Observatory: already ingested
+10:43:13 [INFO]   ⏱️  Avg: 9.2s/pkg, ETA: 22 min remaining
+10:43:13 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:43:13 [INFO] [4/145] npm/graceful-fs@4.2.11  (stratum=high-fanin, fan_in=786698)
+10:43:13 [INFO] ═════════════════════════════════════════════════════════════════
+10:43:14 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=graceful-fs&limit=50 "HTTP/1.1 200 OK"
+10:43:14 [INFO]   ⏭️  Dep Observatory: already ingested
+10:43:16 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/graceful-fs "HTTP/1.1 200 OK"
+10:43:16 [INFO]   ⏭️  Method Observatory: already ingested
+10:43:16 [INFO]   ⏱️  Avg: 7.6s/pkg, ETA: 18 min remaining
+10:43:16 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:43:16 [INFO] [5/145] npm/once@1.4.0  (stratum=high-fanin, fan_in=783369)
+10:43:16 [INFO] ═════════════════════════════════════════════════════════════════
+10:43:17 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=once&limit=50 "HTTP/1.1 200 OK"
+10:43:17 [INFO]   ⏭️  Dep Observatory: already ingested
+10:43:18 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/once "HTTP/1.1 200 OK"
+10:43:18 [INFO]   ⏭️  Method Observatory: already ingested
+10:43:18 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 15 min remaining
+10:43:18 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:43:18 [INFO] [6/145] npm/minimist@1.2.8  (stratum=high-fanin, fan_in=580640)
+10:43:18 [INFO] ═════════════════════════════════════════════════════════════════
+10:43:19 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=minimist&limit=50 "HTTP/1.1 200 OK"
+10:43:34 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/minimist/1.2.8 "HTTP/1.1 200 OK"
+10:43:34 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/minimist/1.2.8 "HTTP/1.1 200 OK"
+10:43:34 [INFO]   ✅ Dep Observatory: ok (14.1s, global_fan_in=580837)
+10:43:34 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/minimist "HTTP/1.1 404 Not Found"
+10:43:41 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/minimist "HTTP/1.1 200 OK"
+10:43:43 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/minimist "HTTP/1.1 200 OK"
+10:43:44 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/minimist "HTTP/1.1 500 Internal Server Error"
+10:43:44 [INFO]   ✅ Method Observatory: ok (9.5s, methods=54)
+10:43:44 [INFO]   ⏱️  Avg: 9.8s/pkg, ETA: 23 min remaining
+10:43:44 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:43:44 [INFO] [7/145] npm/inflight@1.0.6  (stratum=high-fanin, fan_in=556921)
+10:43:44 [INFO] ═════════════════════════════════════════════════════════════════
+10:43:45 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=inflight&limit=50 "HTTP/1.1 200 OK"
+10:44:00 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/inflight/1.0.6 "HTTP/1.1 200 OK"
+10:44:00 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/inflight/1.0.6 "HTTP/1.1 200 OK"
+10:44:00 [INFO]   ✅ Dep Observatory: ok (15.0s, global_fan_in=556921)
+10:44:01 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/inflight "HTTP/1.1 404 Not Found"
+10:44:03 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/inflight "HTTP/1.1 200 OK"
+10:44:04 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/inflight "HTTP/1.1 200 OK"
+10:44:05 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/inflight "HTTP/1.1 500 Internal Server Error"
+10:44:05 [INFO]   ✅ Method Observatory: ok (3.9s, methods=9)
+10:44:05 [INFO]   ⏱️  Avg: 11.4s/pkg, ETA: 26 min remaining
+10:44:05 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:44:05 [INFO] [8/145] npm/resolve@1.22.12  (stratum=high-fanin, fan_in=406288)
+10:44:05 [INFO] ═════════════════════════════════════════════════════════════════
+10:44:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=resolve&limit=50 "HTTP/1.1 200 OK"
+10:44:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/resolve/1.22.12 "HTTP/1.1 200 OK"
+10:44:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/resolve/1.22.12 "HTTP/1.1 200 OK"
+10:44:25 [INFO]   ✅ Dep Observatory: ok (18.9s, global_fan_in=406288)
+10:44:26 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/resolve "HTTP/1.1 404 Not Found"
+10:44:28 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/resolve "HTTP/1.1 200 OK"
+10:44:29 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/resolve "HTTP/1.1 200 OK"
+10:44:30 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/resolve "HTTP/1.1 500 Internal Server Error"
+10:44:30 [INFO]   ✅ Method Observatory: ok (4.7s, methods=156)
+10:44:30 [INFO]   ⏱️  Avg: 13.1s/pkg, ETA: 30 min remaining
+10:44:30 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:44:30 [INFO] [9/145] npm/string_decoder@1.3.0  (stratum=high-fanin, fan_in=360548)
+10:44:30 [INFO] ═════════════════════════════════════════════════════════════════
+10:44:32 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=string_decoder&limit=50 "HTTP/1.1 200 OK"
+10:44:48 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/string_decoder/1.3.0 "HTTP/1.1 200 OK"
+10:44:48 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/string_decoder/1.3.0 "HTTP/1.1 200 OK"
+10:44:48 [INFO]   ✅ Dep Observatory: ok (16.5s, global_fan_in=360548)
+10:44:49 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/string_decoder "HTTP/1.1 404 Not Found"
+10:44:51 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/string_decoder "HTTP/1.1 200 OK"
+10:44:52 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/string_decoder "HTTP/1.1 200 OK"
+10:44:53 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/string_decoder "HTTP/1.1 500 Internal Server Error"
+10:44:53 [INFO]   ✅ Method Observatory: ok (4.3s, methods=18)
+10:44:53 [INFO]   ⏱️  Avg: 14.2s/pkg, ETA: 32 min remaining
+10:44:53 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:44:53 [INFO] [10/145] npm/isarray@2.0.5  (stratum=high-fanin, fan_in=329155)
+10:44:53 [INFO] ═════════════════════════════════════════════════════════════════
+10:44:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=isarray&limit=50 "HTTP/1.1 200 OK"
+10:45:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/isarray/2.0.5 "HTTP/1.1 200 OK"
+10:45:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/isarray/2.0.5 "HTTP/1.1 200 OK"
+10:45:10 [INFO]   ✅ Dep Observatory: ok (15.6s, global_fan_in=329155)
+10:45:11 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/isarray "HTTP/1.1 404 Not Found"
+10:45:14 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/isarray "HTTP/1.1 200 OK"
+10:45:16 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/isarray "HTTP/1.1 200 OK"
+10:45:17 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/isarray "HTTP/1.1 500 Internal Server Error"
+10:45:17 [INFO]   ✅ Method Observatory: ok (6.1s, methods=1)
+10:45:17 [INFO]   ⏱️  Avg: 15.2s/pkg, ETA: 34 min remaining
+10:45:17 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:45:17 [INFO] [11/145] npm/cross-spawn@7.0.6  (stratum=high-fanin, fan_in=306942)
+10:45:17 [INFO] ═════════════════════════════════════════════════════════════════
+10:45:18 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=cross-spawn&limit=50 "HTTP/1.1 200 OK"
+10:45:34 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/cross-spawn/7.0.6 "HTTP/1.1 200 OK"
+10:45:34 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/cross-spawn/7.0.6 "HTTP/1.1 200 OK"
+10:45:34 [INFO]   ✅ Dep Observatory: ok (15.9s, global_fan_in=306942)
+10:45:35 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/cross-spawn "HTTP/1.1 404 Not Found"
+10:45:37 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/cross-spawn "HTTP/1.1 200 OK"
+10:45:38 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/cross-spawn "HTTP/1.1 200 OK"
+10:45:39 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/cross-spawn "HTTP/1.1 500 Internal Server Error"
+10:45:39 [INFO]   ✅ Method Observatory: ok (4.4s, methods=17)
+10:45:39 [INFO]   ⏱️  Avg: 15.8s/pkg, ETA: 35 min remaining
+10:45:39 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:45:39 [INFO] [12/145] npm/escalade@3.2.0  (stratum=high-fanin, fan_in=305209)
+10:45:39 [INFO] ═════════════════════════════════════════════════════════════════
+10:45:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=escalade&limit=50 "HTTP/1.1 200 OK"
+10:45:40 [INFO]   ⏭️  Dep Observatory: already ingested
+10:45:42 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/escalade "HTTP/1.1 200 OK"
+10:45:42 [INFO]   ⏭️  Method Observatory: already ingested
+10:45:42 [INFO]   ⏱️  Avg: 14.7s/pkg, ETA: 33 min remaining
+10:45:42 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:45:42 [INFO] [13/145] npm/require-directory@2.1.1  (stratum=high-fanin, fan_in=298624)
+10:45:42 [INFO] ═════════════════════════════════════════════════════════════════
+10:45:43 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=require-directory&limit=50 "HTTP/1.1 200 OK"
+10:45:43 [INFO]   ⏭️  Dep Observatory: already ingested
+10:45:44 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/require-directory "HTTP/1.1 200 OK"
+10:45:44 [INFO]   ⏭️  Method Observatory: already ingested
+10:45:44 [INFO]   ⏱️  Avg: 13.8s/pkg, ETA: 30 min remaining
+10:45:44 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:45:44 [INFO] [14/145] npm/is-number@7.0.0  (stratum=high-fanin, fan_in=298418)
+10:45:44 [INFO] ═════════════════════════════════════════════════════════════════
+10:45:46 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=is-number&limit=50 "HTTP/1.1 200 OK"
+10:46:02 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/is-number/7.0.0 "HTTP/1.1 200 OK"
+10:46:02 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/is-number/7.0.0 "HTTP/1.1 200 OK"
+10:46:02 [INFO]   ✅ Dep Observatory: ok (15.8s, global_fan_in=298418)
+10:46:02 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/is-number "HTTP/1.1 404 Not Found"
+10:46:04 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/is-number "HTTP/1.1 200 OK"
+10:46:06 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/is-number "HTTP/1.1 200 OK"
+10:46:07 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/is-number "HTTP/1.1 500 Internal Server Error"
+10:46:07 [INFO]   ✅ Method Observatory: ok (4.7s, methods=1)
+10:46:07 [INFO]   ⏱️  Avg: 14.4s/pkg, ETA: 31 min remaining
+10:46:07 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:46:07 [INFO] [15/145] npm/to-regex-range@5.0.1  (stratum=high-fanin, fan_in=295840)
+10:46:07 [INFO] ═════════════════════════════════════════════════════════════════
+10:46:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=to-regex-range&limit=50 "HTTP/1.1 200 OK"
+10:46:24 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/to-regex-range/5.0.1 "HTTP/1.1 200 OK"
+10:46:24 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/to-regex-range/5.0.1 "HTTP/1.1 200 OK"
+10:46:24 [INFO]   ✅ Dep Observatory: ok (15.9s, global_fan_in=295840)
+10:46:25 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/to-regex-range "HTTP/1.1 404 Not Found"
+10:46:27 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/to-regex-range "HTTP/1.1 200 OK"
+10:46:28 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/to-regex-range "HTTP/1.1 200 OK"
+10:46:29 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/to-regex-range "HTTP/1.1 500 Internal Server Error"
+10:46:29 [INFO]   ✅ Method Observatory: ok (4.2s, methods=18)
+10:46:29 [INFO]   ⏱️  Avg: 14.9s/pkg, ETA: 32 min remaining
+10:46:29 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:46:29 [INFO] [16/145] npm/fill-range@7.1.1  (stratum=high-fanin, fan_in=293939)
+10:46:29 [INFO] ═════════════════════════════════════════════════════════════════
+10:46:32 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=fill-range&limit=50 "HTTP/1.1 200 OK"
+10:46:50 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/fill-range/7.1.1 "HTTP/1.1 200 OK"
+10:46:50 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/fill-range/7.1.1 "HTTP/1.1 200 OK"
+10:46:50 [INFO]   ✅ Dep Observatory: ok (17.6s, global_fan_in=293939)
+10:46:50 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/fill-range "HTTP/1.1 404 Not Found"
+10:46:52 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/fill-range "HTTP/1.1 200 OK"
+10:46:54 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/fill-range "HTTP/1.1 200 OK"
+10:46:55 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/fill-range "HTTP/1.1 500 Internal Server Error"
+10:46:55 [INFO]   ✅ Method Observatory: ok (4.3s, methods=28)
+10:46:55 [INFO]   ⏱️  Avg: 15.6s/pkg, ETA: 34 min remaining
+10:46:55 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:46:55 [INFO] [17/145] npm/braces@3.0.3  (stratum=high-fanin, fan_in=292034)
+10:46:55 [INFO] ═════════════════════════════════════════════════════════════════
+10:46:56 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=braces&limit=50 "HTTP/1.1 200 OK"
+10:47:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/braces/3.0.3 "HTTP/1.1 200 OK"
+10:47:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/braces/3.0.3 "HTTP/1.1 200 OK"
+10:47:12 [INFO]   ✅ Dep Observatory: ok (16.1s, global_fan_in=292110)
+10:47:13 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/braces "HTTP/1.1 404 Not Found"
+10:47:16 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/braces "HTTP/1.1 200 OK"
+10:47:17 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/braces "HTTP/1.1 200 OK"
+10:47:18 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/braces "HTTP/1.1 500 Internal Server Error"
+10:47:18 [INFO]   ✅ Method Observatory: ok (5.1s, methods=34)
+10:47:18 [INFO]   ⏱️  Avg: 16.1s/pkg, ETA: 34 min remaining
+10:47:18 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:47:18 [INFO] [18/145] npm/get-caller-file@2.0.5  (stratum=high-fanin, fan_in=265954)
+10:47:18 [INFO] ═════════════════════════════════════════════════════════════════
+10:47:19 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=get-caller-file&limit=50 "HTTP/1.1 200 OK"
+10:47:19 [INFO]   ⏭️  Dep Observatory: already ingested
+10:47:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/get-caller-file "HTTP/1.1 200 OK"
+10:47:21 [INFO]   ⏭️  Method Observatory: already ingested
+10:47:21 [INFO]   ⏱️  Avg: 15.3s/pkg, ETA: 32 min remaining
+10:47:21 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:47:21 [INFO] [19/145] npm/kind-of@6.0.3  (stratum=high-fanin, fan_in=242279)
+10:47:21 [INFO] ═════════════════════════════════════════════════════════════════
+10:47:22 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=kind-of&limit=50 "HTTP/1.1 200 OK"
+10:47:36 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/kind-of/6.0.3 "HTTP/1.1 200 OK"
+10:47:36 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/kind-of/6.0.3 "HTTP/1.1 200 OK"
+10:47:36 [INFO]   ✅ Dep Observatory: ok (14.1s, global_fan_in=242279)
+10:47:37 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/kind-of "HTTP/1.1 404 Not Found"
+10:47:38 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/kind-of "HTTP/1.1 200 OK"
+10:47:40 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/kind-of "HTTP/1.1 200 OK"
+10:47:41 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/kind-of "HTTP/1.1 500 Internal Server Error"
+10:47:41 [INFO]   ✅ Method Observatory: ok (4.1s, methods=10)
+10:47:41 [INFO]   ⏱️  Avg: 15.6s/pkg, ETA: 33 min remaining
+10:47:41 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:47:41 [INFO] [20/145] npm/micromatch@4.0.8  (stratum=high-fanin, fan_in=223553)
+10:47:41 [INFO] ═════════════════════════════════════════════════════════════════
+10:47:42 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=micromatch&limit=50 "HTTP/1.1 200 OK"
+10:47:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/micromatch/4.0.8 "HTTP/1.1 200 OK"
+10:47:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/micromatch/4.0.8 "HTTP/1.1 200 OK"
+10:47:57 [INFO]   ✅ Dep Observatory: ok (14.6s, global_fan_in=223614)
+10:47:57 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/micromatch "HTTP/1.1 404 Not Found"
+10:47:59 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/micromatch "HTTP/1.1 200 OK"
+10:48:01 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/micromatch "HTTP/1.1 200 OK"
+10:48:02 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/micromatch "HTTP/1.1 500 Internal Server Error"
+10:48:02 [INFO]   ✅ Method Observatory: ok (4.6s, methods=33)
+10:48:02 [INFO]   ⏱️  Avg: 15.8s/pkg, ETA: 33 min remaining
+10:48:02 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:48:02 [INFO] [21/145] npm/y18n@5.0.8  (stratum=high-fanin, fan_in=192093)
+10:48:02 [INFO] ═════════════════════════════════════════════════════════════════
+10:48:03 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=y18n&limit=50 "HTTP/1.1 200 OK"
+10:48:03 [INFO]   ⏭️  Dep Observatory: already ingested
+10:48:05 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/y18n "HTTP/1.1 200 OK"
+10:48:05 [INFO]   ⏭️  Method Observatory: already ingested
+10:48:05 [INFO]   ⏱️  Avg: 15.2s/pkg, ETA: 31 min remaining
+10:48:05 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:48:05 [INFO] [22/145] npm/async@3.2.6  (stratum=high-fanin, fan_in=186992)
+10:48:05 [INFO] ═════════════════════════════════════════════════════════════════
+10:48:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=async&limit=50 "HTTP/1.1 200 OK"
+10:48:23 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/async/3.2.6 "HTTP/1.1 200 OK"
+10:48:23 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/async/3.2.6 "HTTP/1.1 200 OK"
+10:48:23 [INFO]   ✅ Dep Observatory: ok (17.2s, global_fan_in=187026)
+10:48:24 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/async "HTTP/1.1 404 Not Found"
+10:48:29 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/async "HTTP/1.1 200 OK"
+10:48:30 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/async "HTTP/1.1 200 OK"
+10:48:32 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/async "HTTP/1.1 500 Internal Server Error"
+10:48:32 [INFO]   ✅ Method Observatory: ok (8.0s, methods=3533)
+10:48:32 [INFO]   ⏱️  Avg: 15.8s/pkg, ETA: 32 min remaining
+10:48:32 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:48:32 [INFO] [23/145] npm/ansi-regex@6.2.2  (stratum=high-fanin, fan_in=179542)
+10:48:32 [INFO] ═════════════════════════════════════════════════════════════════
+10:48:33 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=ansi-regex&limit=50 "HTTP/1.1 200 OK"
+10:48:33 [INFO]   ⏭️  Dep Observatory: already ingested
+10:48:34 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ansi-regex "HTTP/1.1 404 Not Found"
+10:48:36 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/ansi-regex "HTTP/1.1 200 OK"
+10:48:37 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ansi-regex "HTTP/1.1 200 OK"
+10:48:38 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/ansi-regex "HTTP/1.1 500 Internal Server Error"
+10:48:38 [INFO]   ✅ Method Observatory: ok (4.3s, methods=1)
+10:48:38 [INFO]   ⏱️  Avg: 15.4s/pkg, ETA: 31 min remaining
+10:48:38 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:48:38 [INFO] [24/145] npm/bluebird@3.7.2  (stratum=high-fanin, fan_in=176070)
+10:48:38 [INFO] ═════════════════════════════════════════════════════════════════
+10:48:39 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=bluebird&limit=50 "HTTP/1.1 200 OK"
+10:48:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/bluebird/3.7.2 "HTTP/1.1 200 OK"
+10:48:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/bluebird/3.7.2 "HTTP/1.1 200 OK"
+10:48:54 [INFO]   ✅ Dep Observatory: ok (14.8s, global_fan_in=176070)
+10:48:55 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/bluebird "HTTP/1.1 404 Not Found"
+10:49:04 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/bluebird "HTTP/1.1 200 OK"
+10:49:07 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/bluebird "HTTP/1.1 200 OK"
+10:49:10 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/bluebird "HTTP/1.1 500 Internal Server Error"
+10:49:10 [INFO]   ✅ Method Observatory: ok (14.6s, methods=9107)
+10:49:10 [INFO]   ⏱️  Avg: 16.0s/pkg, ETA: 32 min remaining
+10:49:10 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:49:10 [INFO] [25/145] npm/strip-ansi@7.2.0  (stratum=high-fanin, fan_in=174716)
+10:49:10 [INFO] ═════════════════════════════════════════════════════════════════
+10:49:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=strip-ansi&limit=50 "HTTP/1.1 200 OK"
+10:49:11 [INFO]   ⏭️  Dep Observatory: already ingested
+10:49:12 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/strip-ansi "HTTP/1.1 200 OK"
+10:49:12 [INFO]   ⏭️  Method Observatory: already ingested
+10:49:12 [INFO]   ⏱️  Avg: 15.5s/pkg, ETA: 31 min remaining
+10:49:12 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:49:12 [INFO] [26/145] npm/moment@2.30.1  (stratum=high-fanin, fan_in=173672)
+10:49:12 [INFO] ═════════════════════════════════════════════════════════════════
+10:49:14 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=moment&limit=50 "HTTP/1.1 200 OK"
+10:49:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/moment/2.30.1 "HTTP/1.1 200 OK"
+10:49:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/moment/2.30.1 "HTTP/1.1 200 OK"
+10:49:30 [INFO]   ✅ Dep Observatory: ok (16.1s, global_fan_in=173672)
+10:49:31 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/moment "HTTP/1.1 404 Not Found"
+10:49:54 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/moment "HTTP/1.1 200 OK"
+10:49:57 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/moment "HTTP/1.1 200 OK"
+10:50:01 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/moment "HTTP/1.1 500 Internal Server Error"
+10:50:01 [INFO]   ✅ Method Observatory: ok (29.9s, methods=12250)
+10:50:01 [INFO]   ⏱️  Avg: 16.8s/pkg, ETA: 33 min remaining
+10:50:01 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:50:01 [INFO] [27/145] npm/fast-glob@3.3.3  (stratum=high-fanin, fan_in=170190)
+10:50:01 [INFO] ═════════════════════════════════════════════════════════════════
+10:50:02 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=fast-glob&limit=50 "HTTP/1.1 200 OK"
+10:50:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/fast-glob/3.3.3 "HTTP/1.1 200 OK"
+10:50:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/fast-glob/3.3.3 "HTTP/1.1 200 OK"
+10:50:20 [INFO]   ✅ Dep Observatory: ok (18.1s, global_fan_in=170190)
+10:50:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/fast-glob "HTTP/1.1 404 Not Found"
+10:50:25 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/fast-glob "HTTP/1.1 200 OK"
+10:50:28 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/fast-glob "HTTP/1.1 200 OK"
+10:50:29 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/fast-glob "HTTP/1.1 500 Internal Server Error"
+10:50:29 [INFO]   ✅ Method Observatory: ok (7.7s, methods=210)
+10:50:29 [INFO]   ⏱️  Avg: 17.2s/pkg, ETA: 34 min remaining
+10:50:29 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:50:29 [INFO] [28/145] npm/define-property@2.0.2  (stratum=high-fanin, fan_in=149407)
+10:50:29 [INFO] ═════════════════════════════════════════════════════════════════
+10:50:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=define-property&limit=50 "HTTP/1.1 200 OK"
+10:50:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/define-property/2.0.2 "HTTP/1.1 200 OK"
+10:50:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/define-property/2.0.2 "HTTP/1.1 200 OK"
+10:50:51 [INFO]   ✅ Dep Observatory: ok (20.5s, global_fan_in=149407)
+10:50:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/define-property "HTTP/1.1 404 Not Found"
+10:50:54 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/define-property "HTTP/1.1 200 OK"
+10:50:55 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/define-property "HTTP/1.1 200 OK"
+10:50:56 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/define-property "HTTP/1.1 500 Internal Server Error"
+10:50:56 [INFO]   ✅ Method Observatory: ok (4.8s, methods=1)
+10:50:56 [INFO]   ⏱️  Avg: 17.5s/pkg, ETA: 34 min remaining
+10:50:56 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:50:56 [INFO] [29/145] npm/picomatch@4.0.4  (stratum=high-fanin, fan_in=136575)
+10:50:56 [INFO] ═════════════════════════════════════════════════════════════════
+10:50:58 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=picomatch&limit=50 "HTTP/1.1 200 OK"
+10:50:58 [INFO]   ⏭️  Dep Observatory: already ingested
+10:50:58 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/picomatch "HTTP/1.1 404 Not Found"
+10:51:00 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/picomatch "HTTP/1.1 200 OK"
+10:51:02 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/picomatch "HTTP/1.1 200 OK"
+10:51:03 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/picomatch "HTTP/1.1 500 Internal Server Error"
+10:51:03 [INFO]   ✅ Method Observatory: ok (4.9s, methods=80)
+10:51:03 [INFO]   ⏱️  Avg: 17.2s/pkg, ETA: 33 min remaining
+10:51:03 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:51:03 [INFO] [30/145] npm/ansi-styles@6.2.3  (stratum=high-fanin, fan_in=113837)
+10:51:03 [INFO] ═════════════════════════════════════════════════════════════════
+10:51:04 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=ansi-styles&limit=50 "HTTP/1.1 200 OK"
+10:51:04 [INFO]   ⏭️  Dep Observatory: already ingested
+10:51:05 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ansi-styles "HTTP/1.1 404 Not Found"
+10:51:07 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/ansi-styles "HTTP/1.1 200 OK"
+10:51:09 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ansi-styles "HTTP/1.1 200 OK"
+10:51:10 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/ansi-styles "HTTP/1.1 500 Internal Server Error"
+10:51:10 [INFO]   ✅ Method Observatory: ok (4.6s, methods=17)
+10:51:10 [INFO]   ⏱️  Avg: 16.8s/pkg, ETA: 32 min remaining
+10:51:10 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:51:10 [INFO] [31/145] pypi/typing-extensions@4.15.0  (stratum=high-fanin, fan_in=249410)
+10:51:10 [INFO] ═════════════════════════════════════════════════════════════════
+10:51:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=typing-extensions&limit=50 "HTTP/1.1 200 OK"
+10:51:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/typing-extensions/4.15.0 "HTTP/1.1 200 OK"
+10:51:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/typing-extensions/4.15.0 "HTTP/1.1 200 OK"
+10:51:12 [INFO]   ✅ Dep Observatory: ok (1.6s, global_fan_in=249410)
+10:51:13 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/typing-extensions "HTTP/1.1 200 OK"
+10:51:13 [INFO]   ⏭️  Method Observatory: already ingested
+10:51:13 [INFO]   ⏱️  Avg: 16.4s/pkg, ETA: 31 min remaining
+10:51:13 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:51:13 [INFO] [32/145] pypi/python-dateutil@2.9.0.post0  (stratum=high-fanin, fan_in=148444)
+10:51:13 [INFO] ═════════════════════════════════════════════════════════════════
+10:51:14 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=python-dateutil&limit=50 "HTTP/1.1 200 OK"
+10:51:14 [INFO]   ⏭️  Dep Observatory: already ingested
+10:51:15 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/python-dateutil "HTTP/1.1 404 Not Found"
+10:51:19 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/python-dateutil?version=2.9.0.post0 "HTTP/1.1 200 OK"
+10:51:20 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/python-dateutil "HTTP/1.1 200 OK"
+10:51:22 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/python-dateutil?version=2.9.0.post0 "HTTP/1.1 500 Internal Server Error"
+10:51:22 [INFO]   ✅ Method Observatory: ok (6.7s, methods=310)
+10:51:22 [INFO]   ⏱️  Avg: 16.1s/pkg, ETA: 30 min remaining
+10:51:22 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:51:22 [INFO] [33/145] pypi/numpy@2.4.4  (stratum=high-fanin, fan_in=144500)
+10:51:22 [INFO] ═════════════════════════════════════════════════════════════════
+10:51:22 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=numpy&limit=50 "HTTP/1.1 200 OK"
+10:51:22 [INFO]   ⏭️  Dep Observatory: already ingested
+10:51:23 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/numpy "HTTP/1.1 404 Not Found"
+10:54:02 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/numpy?version=2.4.4 "HTTP/1.1 500 Internal Server Error"
+10:54:02 [WARNING]   ❌ Method Observatory: timeout (158.7s)
+10:54:02 [INFO]   ⏱️  Avg: 20.5s/pkg, ETA: 38 min remaining
+10:54:02 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:54:02 [INFO] [34/145] pypi/packaging@26.2.0  (stratum=high-fanin, fan_in=139891)
+10:54:02 [INFO] ═════════════════════════════════════════════════════════════════
+10:54:02 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=packaging&limit=50 "HTTP/1.1 200 OK"
+10:54:03 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/packaging/26.2.0 "HTTP/1.1 500 Internal Server Error"
+10:54:03 [WARNING]   ❌ Dep Observatory: error_500 (0.8s)
+10:54:04 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/packaging "HTTP/1.1 404 Not Found"
+10:54:12 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/packaging?version=26.2.0 "HTTP/1.1 200 OK"
+10:54:14 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/packaging "HTTP/1.1 200 OK"
+10:54:15 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/packaging?version=26.2.0 "HTTP/1.1 500 Internal Server Error"
+10:54:15 [INFO]   ✅ Method Observatory: ok (11.6s, methods=404)
+10:54:15 [INFO]   ⏱️  Avg: 20.3s/pkg, ETA: 38 min remaining
+10:54:15 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:54:15 [INFO] [35/145] pypi/pyyaml@6.0.3  (stratum=high-fanin, fan_in=106829)
+10:54:15 [INFO] ═════════════════════════════════════════════════════════════════
+10:54:16 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=pyyaml&limit=50 "HTTP/1.1 200 OK"
+10:54:17 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/pyyaml/6.0.3 "HTTP/1.1 500 Internal Server Error"
+10:54:17 [WARNING]   ❌ Dep Observatory: error_500 (0.8s)
+10:54:18 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pyyaml "HTTP/1.1 404 Not Found"
+10:54:24 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/pyyaml?version=6.0.3 "HTTP/1.1 200 OK"
+10:54:28 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pyyaml "HTTP/1.1 200 OK"
+10:54:29 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/pyyaml?version=6.0.3 "HTTP/1.1 500 Internal Server Error"
+10:54:29 [INFO]   ✅ Method Observatory: ok (11.1s, methods=366)
+10:54:29 [INFO]   ⏱️  Avg: 20.1s/pkg, ETA: 37 min remaining
+10:54:29 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:54:29 [INFO] [36/145] pypi/pygments@2.20.0  (stratum=high-fanin, fan_in=104216)
+10:54:29 [INFO] ═════════════════════════════════════════════════════════════════
+10:54:29 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=pygments&limit=50 "HTTP/1.1 200 OK"
+10:54:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/pygments/2.20.0 "HTTP/1.1 500 Internal Server Error"
+10:54:30 [WARNING]   ❌ Dep Observatory: error_500 (0.8s)
+10:54:31 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pygments "HTTP/1.1 404 Not Found"
+10:54:47 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/pygments?version=2.20.0 "HTTP/1.1 200 OK"
+10:54:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pygments "HTTP/1.1 200 OK"
+10:54:55 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/pygments?version=2.20.0 "HTTP/1.1 500 Internal Server Error"
+10:54:55 [INFO]   ✅ Method Observatory: ok (24.3s, methods=991)
+10:54:55 [INFO]   ⏱️  Avg: 20.3s/pkg, ETA: 37 min remaining
+10:54:55 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:54:55 [INFO] [37/145] pypi/attrs@26.1.0  (stratum=high-fanin, fan_in=94146)
+10:54:55 [INFO] ═════════════════════════════════════════════════════════════════
+10:54:56 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=attrs&limit=50 "HTTP/1.1 200 OK"
+10:54:56 [INFO]   ⏭️  Dep Observatory: already ingested
+10:54:57 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/attrs "HTTP/1.1 404 Not Found"
+10:55:02 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/attrs?version=26.1.0 "HTTP/1.1 200 OK"
+10:55:05 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/attrs "HTTP/1.1 200 OK"
+10:55:06 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/attrs?version=26.1.0 "HTTP/1.1 500 Internal Server Error"
+10:55:06 [INFO]   ✅ Method Observatory: ok (9.8s, methods=215)
+10:55:06 [INFO]   ⏱️  Avg: 20.0s/pkg, ETA: 36 min remaining
+10:55:06 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:55:06 [INFO] [38/145] pypi/pillow@12.2.0  (stratum=high-fanin, fan_in=80422)
+10:55:06 [INFO] ═════════════════════════════════════════════════════════════════
+10:55:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=pillow&limit=50 "HTTP/1.1 200 OK"
+10:55:09 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/pillow/12.2.0 "HTTP/1.1 200 OK"
+10:55:09 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/pillow/12.2.0 "HTTP/1.1 200 OK"
+10:55:09 [INFO]   ✅ Dep Observatory: ok (1.7s, global_fan_in=80422)
+10:55:09 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pillow "HTTP/1.1 404 Not Found"
+10:55:25 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/pillow?version=12.2.0 "HTTP/1.1 200 OK"
+10:55:27 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pillow "HTTP/1.1 200 OK"
+10:55:51 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/pillow?version=12.2.0 "HTTP/1.1 500 Internal Server Error"
+10:55:51 [INFO]   ✅ Method Observatory: ok (41.0s, methods=1334)
+10:55:51 [INFO]   ⏱️  Avg: 20.7s/pkg, ETA: 37 min remaining
+10:55:51 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:55:51 [INFO] [39/145] pypi/tqdm@4.67.3  (stratum=high-fanin, fan_in=71778)
+10:55:51 [INFO] ═════════════════════════════════════════════════════════════════
+10:55:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=tqdm&limit=50 "HTTP/1.1 200 OK"
+10:55:53 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/tqdm/4.67.3 "HTTP/1.1 200 OK"
+10:55:53 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/tqdm/4.67.3 "HTTP/1.1 200 OK"
+10:55:53 [INFO]   ✅ Dep Observatory: ok (2.1s, global_fan_in=71778)
+10:55:54 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tqdm "HTTP/1.1 404 Not Found"
+10:55:59 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/tqdm?version=4.67.3 "HTTP/1.1 200 OK"
+10:56:01 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tqdm "HTTP/1.1 200 OK"
+10:56:03 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/tqdm?version=4.67.3 "HTTP/1.1 500 Internal Server Error"
+10:56:03 [INFO]   ✅ Method Observatory: ok (8.6s, methods=225)
+10:56:03 [INFO]   ⏱️  Avg: 20.4s/pkg, ETA: 36 min remaining
+10:56:03 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:56:03 [INFO] [40/145] pypi/zipp@3.23.1  (stratum=high-fanin, fan_in=70640)
+10:56:03 [INFO] ═════════════════════════════════════════════════════════════════
+10:56:03 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=zipp&limit=50 "HTTP/1.1 200 OK"
+10:56:05 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/zipp/3.23.1 "HTTP/1.1 200 OK"
+10:56:05 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/zipp/3.23.1 "HTTP/1.1 200 OK"
+10:56:05 [INFO]   ✅ Dep Observatory: ok (1.8s, global_fan_in=70640)
+10:56:06 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/zipp "HTTP/1.1 200 OK"
+10:56:06 [INFO]   ⏭️  Method Observatory: already ingested
+10:56:06 [INFO]   ⏱️  Avg: 20.0s/pkg, ETA: 35 min remaining
+10:56:06 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:56:06 [INFO] [41/145] pypi/pandas@3.0.3  (stratum=high-fanin, fan_in=68573)
+10:56:06 [INFO] ═════════════════════════════════════════════════════════════════
+10:56:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=pandas&limit=50 "HTTP/1.1 200 OK"
+10:56:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/pandas/3.0.3 "HTTP/1.1 200 OK"
+10:56:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/pandas/3.0.3 "HTTP/1.1 200 OK"
+10:56:10 [INFO]   ✅ Dep Observatory: ok (2.4s, global_fan_in=68573)
+10:56:10 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pandas "HTTP/1.1 404 Not Found"
+10:57:12 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/pandas?version=3.0.3 "HTTP/1.1 200 OK"
+10:57:19 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pandas "HTTP/1.1 200 OK"
+10:58:04 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/pandas?version=3.0.3 "HTTP/1.1 500 Internal Server Error"
+10:58:04 [INFO]   ✅ Method Observatory: ok (113.4s, methods=6893)
+10:58:04 [INFO]   ⏱️  Avg: 22.4s/pkg, ETA: 39 min remaining
+10:58:04 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:58:04 [INFO] [42/145] pypi/scipy@1.17.1  (stratum=high-fanin, fan_in=66349)
+10:58:04 [INFO] ═════════════════════════════════════════════════════════════════
+10:58:05 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=scipy&limit=50 "HTTP/1.1 200 OK"
+10:58:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/scipy/1.17.1 "HTTP/1.1 200 OK"
+10:58:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/scipy/1.17.1 "HTTP/1.1 200 OK"
+10:58:07 [INFO]   ✅ Dep Observatory: ok (2.3s, global_fan_in=66349)
+10:58:08 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/scipy "HTTP/1.1 404 Not Found"
+10:59:44 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/scipy?version=1.17.1 "HTTP/1.1 200 OK"
+10:59:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/scipy "HTTP/1.1 200 OK"
+10:59:52 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/scipy?version=1.17.1 "HTTP/1.1 500 Internal Server Error"
+10:59:52 [INFO]   ✅ Method Observatory: ok (104.0s, methods=9349)
+10:59:52 [INFO]   ⏱️  Avg: 24.4s/pkg, ETA: 42 min remaining
+10:59:52 [INFO] 
+═════════════════════════════════════════════════════════════════
+10:59:52 [INFO] [43/145] pypi/pyparsing@3.3.2  (stratum=high-fanin, fan_in=65989)
+10:59:52 [INFO] ═════════════════════════════════════════════════════════════════
+10:59:52 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=pyparsing&limit=50 "HTTP/1.1 200 OK"
+10:59:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/pyparsing/3.3.2 "HTTP/1.1 200 OK"
+10:59:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/pyparsing/3.3.2 "HTTP/1.1 200 OK"
+10:59:54 [INFO]   ✅ Dep Observatory: ok (1.8s, global_fan_in=66089)
+10:59:55 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pyparsing "HTTP/1.1 404 Not Found"
+11:00:01 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/pyparsing?version=3.3.2 "HTTP/1.1 200 OK"
+11:00:04 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pyparsing "HTTP/1.1 200 OK"
+11:00:07 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/pyparsing?version=3.3.2 "HTTP/1.1 500 Internal Server Error"
+11:00:07 [INFO]   ✅ Method Observatory: ok (12.3s, methods=522)
+11:00:07 [INFO]   ⏱️  Avg: 24.2s/pkg, ETA: 41 min remaining
+11:00:07 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:00:07 [INFO] [44/145] pypi/cryptography@48.0.0  (stratum=high-fanin, fan_in=62373)
+11:00:07 [INFO] ═════════════════════════════════════════════════════════════════
+11:00:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=cryptography&limit=50 "HTTP/1.1 200 OK"
+11:00:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/cryptography/48.0.0 "HTTP/1.1 200 OK"
+11:00:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/cryptography/48.0.0 "HTTP/1.1 200 OK"
+11:00:10 [INFO]   ✅ Dep Observatory: ok (2.2s, global_fan_in=62373)
+11:00:11 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/cryptography "HTTP/1.1 404 Not Found"
+11:00:20 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/cryptography?version=48.0.0 "HTTP/1.1 200 OK"
+11:00:23 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/cryptography "HTTP/1.1 200 OK"
+11:00:33 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/cryptography?version=48.0.0 "HTTP/1.1 500 Internal Server Error"
+11:00:33 [INFO]   ✅ Method Observatory: ok (22.7s, methods=1033)
+11:00:33 [INFO]   ⏱️  Avg: 24.3s/pkg, ETA: 41 min remaining
+11:00:33 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:00:33 [INFO] [45/145] pypi/tomli@2.4.1  (stratum=high-fanin, fan_in=51918)
+11:00:33 [INFO] ═════════════════════════════════════════════════════════════════
+11:00:34 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=tomli&limit=50 "HTTP/1.1 200 OK"
+11:00:34 [INFO]   ⏭️  Dep Observatory: already ingested
+11:00:35 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tomli "HTTP/1.1 404 Not Found"
+11:00:39 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/tomli?version=2.4.1 "HTTP/1.1 200 OK"
+11:00:40 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tomli "HTTP/1.1 200 OK"
+11:00:41 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/tomli?version=2.4.1 "HTTP/1.1 500 Internal Server Error"
+11:00:41 [INFO]   ✅ Method Observatory: ok (6.7s, methods=40)
+11:00:41 [INFO]   ⏱️  Avg: 23.9s/pkg, ETA: 40 min remaining
+11:00:41 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:00:41 [INFO] [46/145] npm/loglevel@1.9.2  (stratum=medium-fanin, fan_in=47636)
+11:00:41 [INFO] ═════════════════════════════════════════════════════════════════
+11:00:43 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=loglevel&limit=50 "HTTP/1.1 200 OK"
+11:01:00 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/loglevel/1.9.2 "HTTP/1.1 200 OK"
+11:01:00 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/loglevel/1.9.2 "HTTP/1.1 200 OK"
+11:01:00 [INFO]   ✅ Dep Observatory: ok (17.5s, global_fan_in=47636)
+11:01:01 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/loglevel "HTTP/1.1 404 Not Found"
+11:01:06 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/loglevel "HTTP/1.1 200 OK"
+11:01:09 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/loglevel "HTTP/1.1 200 OK"
+11:01:10 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/loglevel "HTTP/1.1 500 Internal Server Error"
+11:01:10 [INFO]   ✅ Method Observatory: ok (9.2s, methods=178)
+11:01:10 [INFO]   ⏱️  Avg: 24.0s/pkg, ETA: 40 min remaining
+11:01:10 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:01:10 [INFO] [47/145] npm/winston@3.19.0  (stratum=medium-fanin, fan_in=46562)
+11:01:10 [INFO] ═════════════════════════════════════════════════════════════════
+11:01:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=winston&limit=50 "HTTP/1.1 200 OK"
+11:01:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/winston/3.19.0 "HTTP/1.1 200 OK"
+11:01:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/winston/3.19.0 "HTTP/1.1 200 OK"
+11:01:38 [INFO]   ✅ Dep Observatory: ok (26.5s, global_fan_in=46562)
+11:01:39 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/winston "HTTP/1.1 404 Not Found"
+11:01:45 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/winston "HTTP/1.1 200 OK"
+11:01:47 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/winston "HTTP/1.1 200 OK"
+11:01:49 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/winston "HTTP/1.1 500 Internal Server Error"
+11:01:49 [INFO]   ✅ Method Observatory: ok (10.5s, methods=1129)
+11:01:49 [INFO]   ⏱️  Avg: 24.3s/pkg, ETA: 40 min remaining
+11:01:49 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:01:49 [INFO] [48/145] npm/jsonwebtoken@9.0.3  (stratum=medium-fanin, fan_in=44155)
+11:01:49 [INFO] ═════════════════════════════════════════════════════════════════
+11:01:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=jsonwebtoken&limit=50 "HTTP/1.1 200 OK"
+11:02:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/jsonwebtoken/9.0.3 "HTTP/1.1 200 OK"
+11:02:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/jsonwebtoken/9.0.3 "HTTP/1.1 200 OK"
+11:02:08 [INFO]   ✅ Dep Observatory: ok (17.4s, global_fan_in=44155)
+11:02:10 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/jsonwebtoken "HTTP/1.1 200 OK"
+11:02:10 [INFO]   ⏭️  Method Observatory: already ingested
+11:02:10 [INFO]   ⏱️  Avg: 24.3s/pkg, ETA: 39 min remaining
+11:02:10 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:02:10 [INFO] [49/145] npm/cheerio@1.2.0  (stratum=medium-fanin, fan_in=41499)
+11:02:10 [INFO] ═════════════════════════════════════════════════════════════════
+11:02:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=cheerio&limit=50 "HTTP/1.1 200 OK"
+11:02:34 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/cheerio/1.2.0 "HTTP/1.1 200 OK"
+11:02:34 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/cheerio/1.2.0 "HTTP/1.1 200 OK"
+11:02:34 [INFO]   ✅ Dep Observatory: ok (22.2s, global_fan_in=41516)
+11:02:35 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/cheerio "HTTP/1.1 404 Not Found"
+11:02:43 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/cheerio "HTTP/1.1 200 OK"
+11:02:47 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/cheerio "HTTP/1.1 200 OK"
+11:02:52 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/cheerio "HTTP/1.1 500 Internal Server Error"
+11:02:52 [INFO]   ✅ Method Observatory: ok (17.2s, methods=1134)
+11:02:52 [INFO]   ⏱️  Avg: 24.6s/pkg, ETA: 39 min remaining
+11:02:52 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:02:52 [INFO] [50/145] npm/node-fetch@3.3.2  (stratum=medium-fanin, fan_in=38599)
+11:02:52 [INFO] ═════════════════════════════════════════════════════════════════
+11:02:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=node-fetch&limit=50 "HTTP/1.1 200 OK"
+11:03:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/node-fetch/3.3.2 "HTTP/1.1 200 OK"
+11:03:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/node-fetch/3.3.2 "HTTP/1.1 200 OK"
+11:03:10 [INFO]   ✅ Dep Observatory: ok (15.9s, global_fan_in=38599)
+11:03:10 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/node-fetch "HTTP/1.1 404 Not Found"
+11:03:21 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/node-fetch "HTTP/1.1 200 OK"
+11:03:24 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/node-fetch "HTTP/1.1 200 OK"
+11:03:25 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/node-fetch "HTTP/1.1 500 Internal Server Error"
+11:03:25 [INFO]   ✅ Method Observatory: ok (14.1s, methods=208)
+11:03:25 [INFO]   ⏱️  Avg: 24.8s/pkg, ETA: 39 min remaining
+11:03:25 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:03:25 [INFO] [51/145] npm/prismjs@1.30.0  (stratum=medium-fanin, fan_in=34648)
+11:03:25 [INFO] ═════════════════════════════════════════════════════════════════
+11:03:26 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=prismjs&limit=50 "HTTP/1.1 200 OK"
+11:03:41 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/prismjs/1.30.0 "HTTP/1.1 200 OK"
+11:03:41 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/prismjs/1.30.0 "HTTP/1.1 200 OK"
+11:03:41 [INFO]   ✅ Dep Observatory: ok (15.4s, global_fan_in=34648)
+11:03:42 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/prismjs "HTTP/1.1 404 Not Found"
+11:03:48 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/prismjs "HTTP/1.1 200 OK"
+11:03:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/prismjs "HTTP/1.1 200 OK"
+11:03:54 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/prismjs "HTTP/1.1 500 Internal Server Error"
+11:03:54 [INFO]   ✅ Method Observatory: ok (11.7s, methods=2388)
+11:03:54 [INFO]   ⏱️  Avg: 24.9s/pkg, ETA: 39 min remaining
+11:03:54 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:03:54 [INFO] [52/145] npm/xml2js@0.6.2  (stratum=medium-fanin, fan_in=33533)
+11:03:54 [INFO] ═════════════════════════════════════════════════════════════════
+11:03:55 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=xml2js&limit=50 "HTTP/1.1 200 OK"
+11:04:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/xml2js/0.6.2 "HTTP/1.1 200 OK"
+11:04:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/xml2js/0.6.2 "HTTP/1.1 200 OK"
+11:04:12 [INFO]   ✅ Dep Observatory: ok (16.8s, global_fan_in=33556)
+11:04:12 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/xml2js "HTTP/1.1 404 Not Found"
+11:04:19 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/xml2js "HTTP/1.1 200 OK"
+11:04:22 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/xml2js "HTTP/1.1 200 OK"
+11:04:24 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/xml2js "HTTP/1.1 500 Internal Server Error"
+11:04:24 [INFO]   ✅ Method Observatory: ok (11.2s, methods=62)
+11:04:24 [INFO]   ⏱️  Avg: 25.0s/pkg, ETA: 39 min remaining
+11:04:24 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:04:24 [INFO] [53/145] npm/chokidar@5.0.0  (stratum=medium-fanin, fan_in=32079)
+11:04:24 [INFO] ═════════════════════════════════════════════════════════════════
+11:04:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=chokidar&limit=50 "HTTP/1.1 200 OK"
+11:04:42 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/chokidar/5.0.0 "HTTP/1.1 200 OK"
+11:04:42 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/chokidar/5.0.0 "HTTP/1.1 200 OK"
+11:04:42 [INFO]   ✅ Dep Observatory: ok (17.4s, global_fan_in=32097)
+11:04:43 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/chokidar "HTTP/1.1 404 Not Found"
+11:04:47 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/chokidar "HTTP/1.1 200 OK"
+11:04:49 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/chokidar "HTTP/1.1 200 OK"
+11:04:50 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/chokidar "HTTP/1.1 500 Internal Server Error"
+11:04:50 [INFO]   ✅ Method Observatory: ok (7.3s, methods=172)
+11:04:50 [INFO]   ⏱️  Avg: 25.0s/pkg, ETA: 38 min remaining
+11:04:50 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:04:50 [INFO] [54/145] npm/tmp@0.2.5  (stratum=medium-fanin, fan_in=31802)
+11:04:50 [INFO] ═════════════════════════════════════════════════════════════════
+11:04:52 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=tmp&limit=50 "HTTP/1.1 200 OK"
+11:05:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/tmp/0.2.5 "HTTP/1.1 200 OK"
+11:05:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/tmp/0.2.5 "HTTP/1.1 200 OK"
+11:05:08 [INFO]   ✅ Dep Observatory: ok (16.8s, global_fan_in=31802)
+11:05:09 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tmp "HTTP/1.1 404 Not Found"
+11:05:14 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/tmp "HTTP/1.1 200 OK"
+11:05:17 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tmp "HTTP/1.1 200 OK"
+11:05:18 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/tmp "HTTP/1.1 500 Internal Server Error"
+11:05:18 [INFO]   ✅ Method Observatory: ok (9.3s, methods=89)
+11:05:18 [INFO]   ⏱️  Avg: 25.1s/pkg, ETA: 38 min remaining
+11:05:18 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:05:18 [INFO] [55/145] npm/morgan@1.10.1  (stratum=medium-fanin, fan_in=30875)
+11:05:18 [INFO] ═════════════════════════════════════════════════════════════════
+11:05:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=morgan&limit=50 "HTTP/1.1 200 OK"
+11:05:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/morgan/1.10.1 "HTTP/1.1 200 OK"
+11:05:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/morgan/1.10.1 "HTTP/1.1 200 OK"
+11:05:38 [INFO]   ✅ Dep Observatory: ok (18.1s, global_fan_in=30878)
+11:05:39 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/morgan "HTTP/1.1 404 Not Found"
+11:05:42 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/morgan "HTTP/1.1 200 OK"
+11:05:45 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/morgan "HTTP/1.1 200 OK"
+11:05:46 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/morgan "HTTP/1.1 500 Internal Server Error"
+11:05:46 [INFO]   ✅ Method Observatory: ok (7.1s, methods=43)
+11:05:46 [INFO]   ⏱️  Avg: 25.1s/pkg, ETA: 38 min remaining
+11:05:46 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:05:46 [INFO] [56/145] npm/dotenv@17.4.2  (stratum=medium-fanin, fan_in=19139)
+11:05:46 [INFO] ═════════════════════════════════════════════════════════════════
+11:05:47 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=dotenv&limit=50 "HTTP/1.1 200 OK"
+11:06:03 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/dotenv/17.4.2 "HTTP/1.1 200 OK"
+11:06:03 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/dotenv/17.4.2 "HTTP/1.1 200 OK"
+11:06:03 [INFO]   ✅ Dep Observatory: ok (15.9s, global_fan_in=19139)
+11:06:04 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/dotenv "HTTP/1.1 404 Not Found"
+11:06:09 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/dotenv "HTTP/1.1 200 OK"
+11:06:12 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/dotenv "HTTP/1.1 200 OK"
+11:06:13 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/dotenv "HTTP/1.1 500 Internal Server Error"
+11:06:13 [INFO]   ✅ Method Observatory: ok (9.9s, methods=22)
+11:06:13 [INFO]   ⏱️  Avg: 25.2s/pkg, ETA: 37 min remaining
+11:06:13 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:06:13 [INFO] [57/145] npm/ioredis@5.10.1  (stratum=medium-fanin, fan_in=17873)
+11:06:13 [INFO] ═════════════════════════════════════════════════════════════════
+11:06:15 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=ioredis&limit=50 "HTTP/1.1 200 OK"
+11:06:36 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/ioredis/5.10.1 "HTTP/1.1 200 OK"
+11:06:36 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/ioredis/5.10.1 "HTTP/1.1 200 OK"
+11:06:36 [INFO]   ✅ Dep Observatory: ok (21.1s, global_fan_in=17884)
+11:06:37 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ioredis "HTTP/1.1 404 Not Found"
+11:06:43 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/ioredis "HTTP/1.1 200 OK"
+11:06:46 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ioredis "HTTP/1.1 200 OK"
+11:06:49 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/ioredis "HTTP/1.1 500 Internal Server Error"
+11:06:49 [INFO]   ✅ Method Observatory: ok (12.0s, methods=748)
+11:06:49 [INFO]   ⏱️  Avg: 25.3s/pkg, ETA: 37 min remaining
+11:06:49 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:06:49 [INFO] [58/145] npm/luxon@3.7.2  (stratum=medium-fanin, fan_in=16869)
+11:06:49 [INFO] ═════════════════════════════════════════════════════════════════
+11:06:50 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=luxon&limit=50 "HTTP/1.1 200 OK"
+11:07:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/luxon/3.7.2 "HTTP/1.1 200 OK"
+11:07:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/luxon/3.7.2 "HTTP/1.1 200 OK"
+11:07:06 [INFO]   ✅ Dep Observatory: ok (15.6s, global_fan_in=16869)
+11:07:06 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/luxon "HTTP/1.1 404 Not Found"
+11:07:24 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/luxon "HTTP/1.1 200 OK"
+11:07:28 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/luxon "HTTP/1.1 200 OK"
+11:07:42 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/luxon "HTTP/1.1 500 Internal Server Error"
+11:07:42 [INFO]   ✅ Method Observatory: ok (36.1s, methods=6023)
+11:07:42 [INFO]   ⏱️  Avg: 25.8s/pkg, ETA: 37 min remaining
+11:07:42 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:07:42 [INFO] [59/145] npm/tar@7.5.15  (stratum=medium-fanin, fan_in=15599)
+11:07:42 [INFO] ═════════════════════════════════════════════════════════════════
+11:07:44 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=tar&limit=50 "HTTP/1.1 200 OK"
+11:08:02 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/tar/7.5.15 "HTTP/1.1 200 OK"
+11:08:02 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/tar/7.5.15 "HTTP/1.1 200 OK"
+11:08:02 [INFO]   ✅ Dep Observatory: ok (18.1s, global_fan_in=15599)
+11:08:03 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tar "HTTP/1.1 404 Not Found"
+11:08:12 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/tar "HTTP/1.1 200 OK"
+11:08:16 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tar "HTTP/1.1 200 OK"
+11:08:18 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/tar "HTTP/1.1 500 Internal Server Error"
+11:08:18 [INFO]   ✅ Method Observatory: ok (15.5s, methods=2927)
+11:08:18 [INFO]   ⏱️  Avg: 26.0s/pkg, ETA: 37 min remaining
+11:08:18 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:08:18 [INFO] [60/145] npm/socket.io@4.8.3  (stratum=medium-fanin, fan_in=15112)
+11:08:18 [INFO] ═════════════════════════════════════════════════════════════════
+11:08:19 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=socket.io&limit=50 "HTTP/1.1 200 OK"
+11:08:41 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/socket.io/4.8.3 "HTTP/1.1 200 OK"
+11:08:41 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/socket.io/4.8.3 "HTTP/1.1 200 OK"
+11:08:41 [INFO]   ✅ Dep Observatory: ok (22.0s, global_fan_in=15121)
+11:08:42 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/socket.io "HTTP/1.1 404 Not Found"
+11:08:50 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/socket.io "HTTP/1.1 200 OK"
+11:08:54 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/socket.io "HTTP/1.1 200 OK"
+11:08:58 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/socket.io "HTTP/1.1 500 Internal Server Error"
+11:08:58 [INFO]   ✅ Method Observatory: ok (16.3s, methods=3628)
+11:08:58 [INFO]   ⏱️  Avg: 26.2s/pkg, ETA: 37 min remaining
+11:08:58 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:08:58 [INFO] [61/145] npm/pg@8.20.0  (stratum=medium-fanin, fan_in=14558)
+11:08:58 [INFO] ═════════════════════════════════════════════════════════════════
+11:09:00 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=pg&limit=50 "HTTP/1.1 200 OK"
+11:09:21 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/pg/8.20.0 "HTTP/1.1 200 OK"
+11:09:21 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/pg/8.20.0 "HTTP/1.1 200 OK"
+11:09:21 [INFO]   ✅ Dep Observatory: ok (20.7s, global_fan_in=14558)
+11:09:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pg "HTTP/1.1 404 Not Found"
+11:09:27 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/pg "HTTP/1.1 200 OK"
+11:09:30 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pg "HTTP/1.1 200 OK"
+11:09:32 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/pg "HTTP/1.1 500 Internal Server Error"
+11:09:32 [INFO]   ✅ Method Observatory: ok (10.8s, methods=342)
+11:09:32 [INFO]   ⏱️  Avg: 26.3s/pkg, ETA: 37 min remaining
+11:09:32 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:09:32 [INFO] [62/145] npm/markdown-it@14.1.1  (stratum=medium-fanin, fan_in=12227)
+11:09:32 [INFO] ═════════════════════════════════════════════════════════════════
+11:09:35 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=markdown-it&limit=50 "HTTP/1.1 200 OK"
+11:09:52 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/markdown-it/14.1.1 "HTTP/1.1 200 OK"
+11:09:52 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/markdown-it/14.1.1 "HTTP/1.1 200 OK"
+11:09:52 [INFO]   ✅ Dep Observatory: ok (17.0s, global_fan_in=12227)
+11:09:53 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/markdown-it "HTTP/1.1 404 Not Found"
+11:09:58 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/markdown-it "HTTP/1.1 200 OK"
+11:10:02 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/markdown-it "HTTP/1.1 200 OK"
+11:10:04 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/markdown-it "HTTP/1.1 500 Internal Server Error"
+11:10:04 [INFO]   ✅ Method Observatory: ok (11.1s, methods=1552)
+11:10:04 [INFO]   ⏱️  Avg: 26.4s/pkg, ETA: 37 min remaining
+11:10:04 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:10:04 [INFO] [63/145] npm/nanoid@5.1.11  (stratum=medium-fanin, fan_in=12174)
+11:10:04 [INFO] ═════════════════════════════════════════════════════════════════
+11:10:05 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=nanoid&limit=50 "HTTP/1.1 200 OK"
+11:10:19 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/nanoid/5.1.11 "HTTP/1.1 200 OK"
+11:10:19 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/nanoid/5.1.11 "HTTP/1.1 200 OK"
+11:10:19 [INFO]   ✅ Dep Observatory: ok (14.0s, global_fan_in=12211)
+11:10:20 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/nanoid "HTTP/1.1 404 Not Found"
+11:10:23 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/nanoid "HTTP/1.1 200 OK"
+11:10:27 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/nanoid "HTTP/1.1 200 OK"
+11:10:29 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/nanoid "HTTP/1.1 500 Internal Server Error"
+11:10:29 [INFO]   ✅ Method Observatory: ok (8.9s, methods=19)
+11:10:29 [INFO]   ⏱️  Avg: 26.4s/pkg, ETA: 36 min remaining
+11:10:29 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:10:29 [INFO] [64/145] npm/date-fns@4.1.0  (stratum=medium-fanin, fan_in=11405)
+11:10:29 [INFO] ═════════════════════════════════════════════════════════════════
+11:10:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=date-fns&limit=50 "HTTP/1.1 200 OK"
+11:10:46 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/date-fns/4.1.0 "HTTP/1.1 200 OK"
+11:10:46 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/date-fns/4.1.0 "HTTP/1.1 200 OK"
+11:10:46 [INFO]   ✅ Dep Observatory: ok (16.4s, global_fan_in=11405)
+11:10:47 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/date-fns "HTTP/1.1 404 Not Found"
+11:12:19 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/date-fns "HTTP/1.1 200 OK"
+11:12:26 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/date-fns "HTTP/1.1 200 OK"
+11:12:29 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/date-fns "HTTP/1.1 500 Internal Server Error"
+11:12:29 [INFO]   ✅ Method Observatory: ok (102.3s, methods=15804)
+11:12:29 [INFO]   ⏱️  Avg: 27.9s/pkg, ETA: 38 min remaining
+11:12:29 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:12:29 [INFO] [65/145] npm/execa@9.6.1  (stratum=medium-fanin, fan_in=11320)
+11:12:29 [INFO] ═════════════════════════════════════════════════════════════════
+11:12:31 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=execa&limit=50 "HTTP/1.1 200 OK"
+11:12:31 [INFO]   ⏭️  Dep Observatory: already ingested
+11:12:33 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/execa "HTTP/1.1 200 OK"
+11:12:33 [INFO]   ⏭️  Method Observatory: already ingested
+11:12:33 [INFO]   ⏱️  Avg: 27.5s/pkg, ETA: 37 min remaining
+11:12:33 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:12:33 [INFO] [66/145] npm/highlight.js@11.11.1  (stratum=medium-fanin, fan_in=10027)
+11:12:33 [INFO] ═════════════════════════════════════════════════════════════════
+11:12:35 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=highlight.js&limit=50 "HTTP/1.1 200 OK"
+11:12:50 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/highlight.js/11.11.1 "HTTP/1.1 200 OK"
+11:12:50 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/highlight.js/11.11.1 "HTTP/1.1 200 OK"
+11:12:50 [INFO]   ✅ Dep Observatory: ok (15.1s, global_fan_in=10027)
+11:12:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/highlight.js "HTTP/1.1 404 Not Found"
+11:12:58 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/highlight.js "HTTP/1.1 200 OK"
+11:13:01 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/highlight.js "HTTP/1.1 200 OK"
+11:13:04 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/highlight.js "HTTP/1.1 500 Internal Server Error"
+11:13:04 [INFO]   ✅ Method Observatory: ok (13.4s, methods=1304)
+11:13:04 [INFO]   ⏱️  Avg: 27.6s/pkg, ETA: 36 min remaining
+11:13:04 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:13:04 [INFO] [67/145] npm/sharp@0.34.5  (stratum=medium-fanin, fan_in=9529)
+11:13:04 [INFO] ═════════════════════════════════════════════════════════════════
+11:13:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=sharp&limit=50 "HTTP/1.1 200 OK"
+11:13:23 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/sharp/0.34.5 "HTTP/1.1 200 OK"
+11:13:24 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/sharp/0.34.5 "HTTP/1.1 200 OK"
+11:13:24 [INFO]   ✅ Dep Observatory: ok (17.8s, global_fan_in=9529)
+11:13:24 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/sharp "HTTP/1.1 404 Not Found"
+11:13:33 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/sharp "HTTP/1.1 200 OK"
+11:13:38 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/sharp "HTTP/1.1 200 OK"
+11:13:45 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/sharp "HTTP/1.1 500 Internal Server Error"
+11:13:45 [INFO]   ✅ Method Observatory: ok (21.1s, methods=231)
+11:13:45 [INFO]   ⏱️  Avg: 27.8s/pkg, ETA: 36 min remaining
+11:13:45 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:13:45 [INFO] [68/145] npm/bunyan@1.8.15  (stratum=medium-fanin, fan_in=7634)
+11:13:45 [INFO] ═════════════════════════════════════════════════════════════════
+11:13:48 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=bunyan&limit=50 "HTTP/1.1 200 OK"
+11:14:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/bunyan/1.8.15 "HTTP/1.1 200 OK"
+11:14:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/bunyan/1.8.15 "HTTP/1.1 200 OK"
+11:14:08 [INFO]   ✅ Dep Observatory: ok (20.5s, global_fan_in=7635)
+11:14:09 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/bunyan "HTTP/1.1 404 Not Found"
+11:14:18 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/bunyan "HTTP/1.1 200 OK"
+11:14:22 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/bunyan "HTTP/1.1 200 OK"
+11:14:23 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/bunyan "HTTP/1.1 500 Internal Server Error"
+11:14:23 [INFO]   ✅ Method Observatory: ok (14.2s, methods=91)
+11:14:23 [INFO]   ⏱️  Avg: 27.9s/pkg, ETA: 36 min remaining
+11:14:23 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:14:23 [INFO] [69/145] npm/pino@10.3.1  (stratum=medium-fanin, fan_in=6572)
+11:14:23 [INFO] ═════════════════════════════════════════════════════════════════
+11:14:24 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=pino&limit=50 "HTTP/1.1 200 OK"
+11:14:24 [INFO]   ⏭️  Dep Observatory: already ingested
+11:14:26 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pino "HTTP/1.1 200 OK"
+11:14:26 [INFO]   ⏭️  Method Observatory: already ingested
+11:14:26 [INFO]   ⏱️  Avg: 27.6s/pkg, ETA: 35 min remaining
+11:14:26 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:14:26 [INFO] [70/145] npm/mysql2@3.22.3  (stratum=medium-fanin, fan_in=5640)
+11:14:26 [INFO] ═════════════════════════════════════════════════════════════════
+11:14:28 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=mysql2&limit=50 "HTTP/1.1 200 OK"
+11:14:46 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/mysql2/3.22.3 "HTTP/1.1 200 OK"
+11:14:46 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/mysql2/3.22.3 "HTTP/1.1 200 OK"
+11:14:46 [INFO]   ✅ Dep Observatory: ok (18.9s, global_fan_in=5645)
+11:14:47 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/mysql2 "HTTP/1.1 404 Not Found"
+11:14:54 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/mysql2 "HTTP/1.1 200 OK"
+11:14:57 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/mysql2 "HTTP/1.1 200 OK"
+11:15:18 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/mysql2 "HTTP/1.1 500 Internal Server Error"
+11:15:18 [INFO]   ✅ Method Observatory: ok (30.7s, methods=848)
+11:15:18 [INFO]   ⏱️  Avg: 27.9s/pkg, ETA: 35 min remaining
+11:15:18 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:15:18 [INFO] [71/145] npm/log4js@6.9.1  (stratum=medium-fanin, fan_in=5221)
+11:15:18 [INFO] ═════════════════════════════════════════════════════════════════
+11:15:19 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=log4js&limit=50 "HTTP/1.1 200 OK"
+11:15:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/log4js/6.9.1 "HTTP/1.1 200 OK"
+11:15:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/log4js/6.9.1 "HTTP/1.1 200 OK"
+11:15:38 [INFO]   ✅ Dep Observatory: ok (18.3s, global_fan_in=5221)
+11:15:38 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/log4js "HTTP/1.1 404 Not Found"
+11:15:48 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/log4js "HTTP/1.1 200 OK"
+11:15:52 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/log4js "HTTP/1.1 200 OK"
+11:15:54 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/log4js "HTTP/1.1 500 Internal Server Error"
+11:15:54 [INFO]   ✅ Method Observatory: ok (15.5s, methods=383)
+11:15:54 [INFO]   ⏱️  Avg: 28.0s/pkg, ETA: 35 min remaining
+11:15:54 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:15:54 [INFO] [72/145] npm/better-sqlite3@12.10.0  (stratum=medium-fanin, fan_in=4935)
+11:15:54 [INFO] ═════════════════════════════════════════════════════════════════
+11:15:55 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=better-sqlite3&limit=50 "HTTP/1.1 200 OK"
+11:16:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/better-sqlite3/12.10.0 "HTTP/1.1 200 OK"
+11:16:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/better-sqlite3/12.10.0 "HTTP/1.1 200 OK"
+11:16:25 [INFO]   ✅ Dep Observatory: ok (30.3s, global_fan_in=4985)
+11:16:26 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/better-sqlite3 "HTTP/1.1 404 Not Found"
+11:16:31 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/better-sqlite3 "HTTP/1.1 200 OK"
+11:16:35 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/better-sqlite3 "HTTP/1.1 200 OK"
+11:16:48 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/better-sqlite3 "HTTP/1.1 500 Internal Server Error"
+11:16:48 [INFO]   ✅ Method Observatory: ok (22.1s, methods=60)
+11:16:48 [INFO]   ⏱️  Avg: 28.4s/pkg, ETA: 35 min remaining
+11:16:48 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:16:48 [INFO] [73/145] npm/ora@9.4.0  (stratum=medium-fanin, fan_in=4687)
+11:16:48 [INFO] ═════════════════════════════════════════════════════════════════
+11:16:50 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=ora&limit=50 "HTTP/1.1 200 OK"
+11:17:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/ora/9.4.0 "HTTP/1.1 200 OK"
+11:17:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/ora/9.4.0 "HTTP/1.1 200 OK"
+11:17:11 [INFO]   ✅ Dep Observatory: ok (20.9s, global_fan_in=4687)
+11:17:11 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ora "HTTP/1.1 404 Not Found"
+11:17:17 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/ora "HTTP/1.1 200 OK"
+11:17:20 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ora "HTTP/1.1 200 OK"
+11:17:21 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/ora "HTTP/1.1 500 Internal Server Error"
+11:17:21 [INFO]   ✅ Method Observatory: ok (9.6s, methods=64)
+11:17:21 [INFO]   ⏱️  Avg: 28.4s/pkg, ETA: 34 min remaining
+11:17:21 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:17:21 [INFO] [74/145] npm/boxen@8.0.1  (stratum=medium-fanin, fan_in=4647)
+11:17:21 [INFO] ═════════════════════════════════════════════════════════════════
+11:17:22 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=boxen&limit=50 "HTTP/1.1 200 OK"
+11:17:39 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/boxen/8.0.1 "HTTP/1.1 200 OK"
+11:17:39 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/boxen/8.0.1 "HTTP/1.1 200 OK"
+11:17:39 [INFO]   ✅ Dep Observatory: ok (16.9s, global_fan_in=4654)
+11:17:40 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/boxen "HTTP/1.1 404 Not Found"
+11:17:44 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/boxen "HTTP/1.1 200 OK"
+11:17:46 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/boxen "HTTP/1.1 200 OK"
+11:17:47 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/boxen "HTTP/1.1 500 Internal Server Error"
+11:17:47 [INFO]   ✅ Method Observatory: ok (6.9s, methods=29)
+11:17:47 [INFO]   ⏱️  Avg: 28.4s/pkg, ETA: 34 min remaining
+11:17:47 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:17:47 [INFO] [75/145] npm/rimraf@6.1.3  (stratum=medium-fanin, fan_in=4601)
+11:17:47 [INFO] ═════════════════════════════════════════════════════════════════
+11:17:48 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=rimraf&limit=50 "HTTP/1.1 200 OK"
+11:17:48 [INFO]   ⏭️  Dep Observatory: already ingested
+11:17:49 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/rimraf "HTTP/1.1 404 Not Found"
+11:17:53 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/rimraf "HTTP/1.1 200 OK"
+11:17:54 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/rimraf "HTTP/1.1 200 OK"
+11:17:56 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/rimraf "HTTP/1.1 500 Internal Server Error"
+11:17:56 [INFO]   ✅ Method Observatory: ok (7.0s, methods=319)
+11:17:56 [INFO]   ⏱️  Avg: 28.1s/pkg, ETA: 33 min remaining
+11:17:56 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:17:56 [INFO] [76/145] pypi/matplotlib@3.10.9  (stratum=medium-fanin, fan_in=49700)
+11:17:56 [INFO] ═════════════════════════════════════════════════════════════════
+11:17:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=matplotlib&limit=50 "HTTP/1.1 200 OK"
+11:18:00 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/matplotlib/3.10.9 "HTTP/1.1 200 OK"
+11:18:00 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/matplotlib/3.10.9 "HTTP/1.1 200 OK"
+11:18:00 [INFO]   ✅ Dep Observatory: ok (3.9s, global_fan_in=49700)
+11:18:01 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/matplotlib "HTTP/1.1 404 Not Found"
+11:18:54 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/matplotlib?version=3.10.9 "HTTP/1.1 200 OK"
+11:18:59 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/matplotlib "HTTP/1.1 200 OK"
+11:19:51 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/matplotlib?version=3.10.9 "HTTP/1.1 500 Internal Server Error"
+11:19:51 [INFO]   ✅ Method Observatory: ok (109.7s, methods=6447)
+11:19:51 [INFO]   ⏱️  Avg: 29.3s/pkg, ETA: 34 min remaining
+11:19:51 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:19:51 [INFO] [77/145] pypi/aiohttp@3.13.5  (stratum=medium-fanin, fan_in=36795)
+11:19:51 [INFO] ═════════════════════════════════════════════════════════════════
+11:19:52 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=aiohttp&limit=50 "HTTP/1.1 200 OK"
+11:19:52 [INFO]   ⏭️  Dep Observatory: already ingested
+11:19:52 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/aiohttp "HTTP/1.1 404 Not Found"
+11:20:00 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/aiohttp?version=3.13.5 "HTTP/1.1 200 OK"
+11:20:05 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/aiohttp "HTTP/1.1 200 OK"
+11:20:09 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/aiohttp?version=3.13.5 "HTTP/1.1 500 Internal Server Error"
+11:20:09 [INFO]   ✅ Method Observatory: ok (17.0s, methods=1440)
+11:20:09 [INFO]   ⏱️  Avg: 29.1s/pkg, ETA: 33 min remaining
+11:20:09 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:20:09 [INFO] [78/145] pypi/uvicorn@0.46.0  (stratum=medium-fanin, fan_in=36564)
+11:20:09 [INFO] ═════════════════════════════════════════════════════════════════
+11:20:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=uvicorn&limit=50 "HTTP/1.1 200 OK"
+11:20:13 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/uvicorn/0.46.0 "HTTP/1.1 200 OK"
+11:20:13 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/uvicorn/0.46.0 "HTTP/1.1 200 OK"
+11:20:13 [INFO]   ✅ Dep Observatory: ok (2.8s, global_fan_in=36809)
+11:20:13 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/uvicorn "HTTP/1.1 404 Not Found"
+11:20:20 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/uvicorn?version=0.46.0 "HTTP/1.1 200 OK"
+11:20:23 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/uvicorn "HTTP/1.1 200 OK"
+11:20:24 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/uvicorn?version=0.46.0 "HTTP/1.1 500 Internal Server Error"
+11:20:24 [INFO]   ✅ Method Observatory: ok (10.8s, methods=272)
+11:20:24 [INFO]   ⏱️  Avg: 29.0s/pkg, ETA: 32 min remaining
+11:20:24 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:20:24 [INFO] [79/145] pypi/starlette@1.0.0  (stratum=medium-fanin, fan_in=36067)
+11:20:24 [INFO] ═════════════════════════════════════════════════════════════════
+11:20:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=starlette&limit=50 "HTTP/1.1 200 OK"
+11:20:25 [INFO]   ⏭️  Dep Observatory: already ingested
+11:20:27 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/starlette "HTTP/1.1 200 OK"
+11:20:27 [INFO]   ⏭️  Method Observatory: already ingested
+11:20:27 [INFO]   ⏱️  Avg: 28.6s/pkg, ETA: 31 min remaining
+11:20:27 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:20:27 [INFO] [80/145] pypi/pydantic-settings@2.14.1  (stratum=medium-fanin, fan_in=31382)
+11:20:27 [INFO] ═════════════════════════════════════════════════════════════════
+11:20:27 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=pydantic-settings&limit=50 "HTTP/1.1 200 OK"
+11:20:31 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/pydantic-settings/2.14.1 "HTTP/1.1 200 OK"
+11:20:31 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/pydantic-settings/2.14.1 "HTTP/1.1 200 OK"
+11:20:31 [INFO]   ✅ Dep Observatory: ok (3.3s, global_fan_in=31592)
+11:20:31 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pydantic-settings "HTTP/1.1 404 Not Found"
+11:20:37 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/pydantic-settings?version=2.14.1 "HTTP/1.1 200 OK"
+11:20:40 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pydantic-settings "HTTP/1.1 200 OK"
+11:20:41 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/pydantic-settings?version=2.14.1 "HTTP/1.1 500 Internal Server Error"
+11:20:41 [INFO]   ✅ Method Observatory: ok (9.4s, methods=199)
+11:20:41 [INFO]   ⏱️  Avg: 28.4s/pkg, ETA: 31 min remaining
+11:20:41 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:20:41 [INFO] [81/145] pypi/beautifulsoup4@4.14.3  (stratum=medium-fanin, fan_in=29705)
+11:20:41 [INFO] ═════════════════════════════════════════════════════════════════
+11:20:41 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=beautifulsoup4&limit=50 "HTTP/1.1 200 OK"
+11:20:44 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/beautifulsoup4/4.14.3 "HTTP/1.1 200 OK"
+11:20:44 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/beautifulsoup4/4.14.3 "HTTP/1.1 200 OK"
+11:20:44 [INFO]   ✅ Dep Observatory: ok (2.4s, global_fan_in=29802)
+11:20:45 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/beautifulsoup4 "HTTP/1.1 404 Not Found"
+11:20:48 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/beautifulsoup4?version=4.14.3 "HTTP/1.1 200 OK"
+11:20:50 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/beautifulsoup4 "HTTP/1.1 200 OK"
+11:20:51 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/beautifulsoup4?version=4.14.3 "HTTP/1.1 500 Internal Server Error"
+11:20:51 [INFO]   ✅ Method Observatory: ok (6.5s, methods=387)
+11:20:51 [INFO]   ⏱️  Avg: 28.2s/pkg, ETA: 30 min remaining
+11:20:51 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:20:51 [INFO] [82/145] pypi/scikit-learn@1.8.0  (stratum=medium-fanin, fan_in=28300)
+11:20:51 [INFO] ═════════════════════════════════════════════════════════════════
+11:20:52 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=scikit-learn&limit=50 "HTTP/1.1 200 OK"
+11:20:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/scikit-learn/1.8.0 "HTTP/1.1 200 OK"
+11:20:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/scikit-learn/1.8.0 "HTTP/1.1 200 OK"
+11:20:54 [INFO]   ✅ Dep Observatory: ok (2.7s, global_fan_in=28373)
+11:20:55 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/scikit-learn "HTTP/1.1 404 Not Found"
+11:21:27 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/scikit-learn?version=1.8.0 "HTTP/1.1 200 OK"
+11:21:37 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/scikit-learn "HTTP/1.1 200 OK"
+11:21:58 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/scikit-learn?version=1.8.0 "HTTP/1.1 500 Internal Server Error"
+11:21:58 [INFO]   ✅ Method Observatory: ok (62.8s, methods=4102)
+11:21:58 [INFO]   ⏱️  Avg: 28.7s/pkg, ETA: 30 min remaining
+11:21:58 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:21:58 [INFO] [83/145] pypi/lxml@6.1.0  (stratum=medium-fanin, fan_in=22946)
+11:21:58 [INFO] ═════════════════════════════════════════════════════════════════
+11:21:59 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=lxml&limit=50 "HTTP/1.1 200 OK"
+11:22:01 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/lxml/6.1.0 "HTTP/1.1 200 OK"
+11:22:01 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/lxml/6.1.0 "HTTP/1.1 200 OK"
+11:22:01 [INFO]   ✅ Dep Observatory: ok (1.7s, global_fan_in=23024)
+11:22:01 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/lxml "HTTP/1.1 404 Not Found"
+11:22:15 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/lxml?version=6.1.0 "HTTP/1.1 200 OK"
+11:22:20 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/lxml "HTTP/1.1 200 OK"
+11:22:24 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/lxml?version=6.1.0 "HTTP/1.1 500 Internal Server Error"
+11:22:24 [INFO]   ✅ Method Observatory: ok (22.4s, methods=529)
+11:22:24 [INFO]   ⏱️  Avg: 28.7s/pkg, ETA: 30 min remaining
+11:22:24 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:22:24 [INFO] [84/145] pypi/tenacity@9.1.4  (stratum=medium-fanin, fan_in=20954)
+11:22:24 [INFO] ═════════════════════════════════════════════════════════════════
+11:22:24 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=tenacity&limit=50 "HTTP/1.1 200 OK"
+11:22:24 [INFO]   ⏭️  Dep Observatory: already ingested
+11:22:25 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tenacity "HTTP/1.1 404 Not Found"
+11:22:31 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/tenacity?version=9.1.4 "HTTP/1.1 200 OK"
+11:22:34 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tenacity "HTTP/1.1 200 OK"
+11:22:35 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/tenacity?version=9.1.4 "HTTP/1.1 500 Internal Server Error"
+11:22:35 [INFO]   ✅ Method Observatory: ok (10.0s, methods=164)
+11:22:35 [INFO]   ⏱️  Avg: 28.5s/pkg, ETA: 29 min remaining
+11:22:35 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:22:35 [INFO] [85/145] pypi/sqlalchemy@2.0.49  (stratum=medium-fanin, fan_in=20911)
+11:22:35 [INFO] ═════════════════════════════════════════════════════════════════
+11:22:36 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=sqlalchemy&limit=50 "HTTP/1.1 200 OK"
+11:22:37 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/sqlalchemy/2.0.49 "HTTP/1.1 500 Internal Server Error"
+11:22:37 [WARNING]   ❌ Dep Observatory: error_500 (1.0s)
+11:22:41 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/sqlalchemy "HTTP/1.1 200 OK"
+11:22:41 [INFO]   ⏭️  Method Observatory: already ingested
+11:22:41 [INFO]   ⏱️  Avg: 28.2s/pkg, ETA: 28 min remaining
+11:22:41 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:22:41 [INFO] [86/145] pypi/more-itertools@11.0.2  (stratum=medium-fanin, fan_in=19102)
+11:22:41 [INFO] ═════════════════════════════════════════════════════════════════
+11:22:42 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=more-itertools&limit=50 "HTTP/1.1 200 OK"
+11:22:44 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/more-itertools/11.0.2 "HTTP/1.1 200 OK"
+11:22:44 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/more-itertools/11.0.2 "HTTP/1.1 200 OK"
+11:22:44 [INFO]   ✅ Dep Observatory: ok (1.4s, global_fan_in=19184)
+11:22:44 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/more-itertools "HTTP/1.1 404 Not Found"
+11:22:48 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/more-itertools?version=11.0.2 "HTTP/1.1 200 OK"
+11:22:52 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/more-itertools "HTTP/1.1 200 OK"
+11:22:53 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/more-itertools?version=11.0.2 "HTTP/1.1 500 Internal Server Error"
+11:22:53 [INFO]   ✅ Method Observatory: ok (8.7s, methods=201)
+11:22:53 [INFO]   ⏱️  Avg: 28.0s/pkg, ETA: 28 min remaining
+11:22:53 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:22:53 [INFO] [87/145] pypi/wrapt@2.1.2  (stratum=medium-fanin, fan_in=18347)
+11:22:53 [INFO] ═════════════════════════════════════════════════════════════════
+11:22:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=wrapt&limit=50 "HTTP/1.1 200 OK"
+11:22:55 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/wrapt/2.1.2 "HTTP/1.1 200 OK"
+11:22:55 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/wrapt/2.1.2 "HTTP/1.1 200 OK"
+11:22:55 [INFO]   ✅ Dep Observatory: ok (1.8s, global_fan_in=18526)
+11:22:56 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/wrapt "HTTP/1.1 404 Not Found"
+11:23:03 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/wrapt?version=2.1.2 "HTTP/1.1 200 OK"
+11:23:07 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/wrapt "HTTP/1.1 200 OK"
+11:23:08 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/wrapt?version=2.1.2 "HTTP/1.1 500 Internal Server Error"
+11:23:08 [INFO]   ✅ Method Observatory: ok (12.1s, methods=216)
+11:23:08 [INFO]   ⏱️  Avg: 27.9s/pkg, ETA: 27 min remaining
+11:23:08 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:23:08 [INFO] [88/145] pypi/toml@0.10.2  (stratum=medium-fanin, fan_in=14587)
+11:23:08 [INFO] ═════════════════════════════════════════════════════════════════
+11:23:09 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=toml&limit=50 "HTTP/1.1 200 OK"
+11:23:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/toml/0.10.2 "HTTP/1.1 200 OK"
+11:23:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/toml/0.10.2 "HTTP/1.1 200 OK"
+11:23:11 [INFO]   ✅ Dep Observatory: ok (1.8s, global_fan_in=14598)
+11:23:12 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/toml "HTTP/1.1 404 Not Found"
+11:23:18 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/toml?version=0.10.2 "HTTP/1.1 200 OK"
+11:23:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/toml "HTTP/1.1 200 OK"
+11:23:23 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/toml?version=0.10.2 "HTTP/1.1 500 Internal Server Error"
+11:23:23 [INFO]   ✅ Method Observatory: ok (11.0s, methods=56)
+11:23:23 [INFO]   ⏱️  Avg: 27.7s/pkg, ETA: 26 min remaining
+11:23:23 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:23:23 [INFO] [89/145] pypi/cachetools@7.1.1  (stratum=medium-fanin, fan_in=14037)
+11:23:23 [INFO] ═════════════════════════════════════════════════════════════════
+11:23:23 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=cachetools&limit=50 "HTTP/1.1 200 OK"
+11:23:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/cachetools/7.1.1 "HTTP/1.1 200 OK"
+11:23:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/cachetools/7.1.1 "HTTP/1.1 200 OK"
+11:23:25 [INFO]   ✅ Dep Observatory: ok (2.0s, global_fan_in=14037)
+11:23:26 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/cachetools "HTTP/1.1 404 Not Found"
+11:23:33 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/cachetools?version=7.1.1 "HTTP/1.1 200 OK"
+11:23:37 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/cachetools "HTTP/1.1 200 OK"
+11:23:38 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/cachetools?version=7.1.1 "HTTP/1.1 500 Internal Server Error"
+11:23:38 [INFO]   ✅ Method Observatory: ok (11.6s, methods=193)
+11:23:38 [INFO]   ⏱️  Avg: 27.6s/pkg, ETA: 26 min remaining
+11:23:38 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:23:38 [INFO] [90/145] pypi/tornado@6.5.5  (stratum=medium-fanin, fan_in=13770)
+11:23:38 [INFO] ═════════════════════════════════════════════════════════════════
+11:23:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=tornado&limit=50 "HTTP/1.1 200 OK"
+11:23:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/tornado/6.5.5 "HTTP/1.1 200 OK"
+11:23:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/tornado/6.5.5 "HTTP/1.1 200 OK"
+11:23:40 [INFO]   ✅ Dep Observatory: ok (1.8s, global_fan_in=13800)
+11:23:41 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tornado "HTTP/1.1 404 Not Found"
+11:23:48 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/tornado?version=6.5.5 "HTTP/1.1 200 OK"
+11:23:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tornado "HTTP/1.1 200 OK"
+11:23:53 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/tornado?version=6.5.5 "HTTP/1.1 500 Internal Server Error"
+11:23:53 [INFO]   ✅ Method Observatory: ok (12.1s, methods=1153)
+11:23:53 [INFO]   ⏱️  Avg: 27.4s/pkg, ETA: 25 min remaining
+11:23:53 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:23:53 [INFO] [91/145] pypi/loguru@0.7.3  (stratum=medium-fanin, fan_in=11726)
+11:23:53 [INFO] ═════════════════════════════════════════════════════════════════
+11:23:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=loguru&limit=50 "HTTP/1.1 200 OK"
+11:23:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/loguru/0.7.3 "HTTP/1.1 200 OK"
+11:23:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/loguru/0.7.3 "HTTP/1.1 200 OK"
+11:23:57 [INFO]   ✅ Dep Observatory: ok (2.9s, global_fan_in=11726)
+11:23:57 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/loguru "HTTP/1.1 404 Not Found"
+11:24:03 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/loguru?version=0.7.3 "HTTP/1.1 200 OK"
+11:24:07 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/loguru "HTTP/1.1 200 OK"
+11:24:09 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/loguru?version=0.7.3 "HTTP/1.1 500 Internal Server Error"
+11:24:09 [INFO]   ✅ Method Observatory: ok (11.2s, methods=220)
+11:24:09 [INFO]   ⏱️  Avg: 27.3s/pkg, ETA: 25 min remaining
+11:24:09 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:24:09 [INFO] [92/145] pypi/django@6.0.5  (stratum=medium-fanin, fan_in=10989)
+11:24:09 [INFO] ═════════════════════════════════════════════════════════════════
+11:24:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=django&limit=50 "HTTP/1.1 200 OK"
+11:24:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/django/6.0.5 "HTTP/1.1 500 Internal Server Error"
+11:24:11 [WARNING]   ❌ Dep Observatory: error_500 (1.1s)
+11:24:14 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/django "HTTP/1.1 200 OK"
+11:24:14 [INFO]   ⏭️  Method Observatory: already ingested
+11:24:14 [INFO]   ⏱️  Avg: 27.1s/pkg, ETA: 24 min remaining
+11:24:14 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:24:14 [INFO] [93/145] pypi/seaborn@0.13.2  (stratum=medium-fanin, fan_in=10728)
+11:24:14 [INFO] ═════════════════════════════════════════════════════════════════
+11:24:15 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=seaborn&limit=50 "HTTP/1.1 200 OK"
+11:24:18 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/seaborn/0.13.2 "HTTP/1.1 200 OK"
+11:24:18 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/seaborn/0.13.2 "HTTP/1.1 200 OK"
+11:24:18 [INFO]   ✅ Dep Observatory: ok (3.4s, global_fan_in=10739)
+11:24:19 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/seaborn "HTTP/1.1 404 Not Found"
+11:24:27 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/seaborn?version=0.13.2 "HTTP/1.1 200 OK"
+11:24:30 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/seaborn "HTTP/1.1 200 OK"
+11:24:37 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/seaborn?version=0.13.2 "HTTP/1.1 500 Internal Server Error"
+11:24:37 [INFO]   ✅ Method Observatory: ok (17.6s, methods=831)
+11:24:37 [INFO]   ⏱️  Avg: 27.0s/pkg, ETA: 23 min remaining
+11:24:37 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:24:37 [INFO] [94/145] pypi/deprecated@1.3.1  (stratum=medium-fanin, fan_in=9655)
+11:24:37 [INFO] ═════════════════════════════════════════════════════════════════
+11:24:37 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=deprecated&limit=50 "HTTP/1.1 200 OK"
+11:24:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/deprecated/1.3.1 "HTTP/1.1 500 Internal Server Error"
+11:24:38 [WARNING]   ❌ Dep Observatory: error_500 (0.9s)
+11:24:39 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/deprecated "HTTP/1.1 404 Not Found"
+11:24:43 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/deprecated?version=1.3.1 "HTTP/1.1 200 OK"
+11:24:47 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/deprecated "HTTP/1.1 200 OK"
+11:24:48 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/deprecated?version=1.3.1 "HTTP/1.1 500 Internal Server Error"
+11:24:48 [INFO]   ✅ Method Observatory: ok (9.3s, methods=18)
+11:24:48 [INFO]   ⏱️  Avg: 26.8s/pkg, ETA: 23 min remaining
+11:24:48 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:24:48 [INFO] [95/145] pypi/opencv-python@4.13.0.92  (stratum=medium-fanin, fan_in=8614)
+11:24:48 [INFO] ═════════════════════════════════════════════════════════════════
+11:24:49 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=opencv-python&limit=50 "HTTP/1.1 200 OK"
+11:24:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/opencv-python/4.13.0.92 "HTTP/1.1 200 OK"
+11:24:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/opencv-python/4.13.0.92 "HTTP/1.1 200 OK"
+11:24:51 [INFO]   ✅ Dep Observatory: ok (2.0s, global_fan_in=8627)
+11:24:52 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/opencv-python "HTTP/1.1 404 Not Found"
+11:24:57 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/opencv-python?version=4.13.0.92 "HTTP/1.1 200 OK"
+11:24:59 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/opencv-python "HTTP/1.1 200 OK"
+11:25:01 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/opencv-python?version=4.13.0.92 "HTTP/1.1 500 Internal Server Error"
+11:25:01 [INFO]   ✅ Method Observatory: ok (9.2s, methods=58)
+11:25:01 [INFO]   ⏱️  Avg: 26.7s/pkg, ETA: 22 min remaining
+11:25:01 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:25:01 [INFO] [96/145] npm/undici@8.2.0  (stratum=low-fanin, fan_in=868)
+11:25:01 [INFO] ═════════════════════════════════════════════════════════════════
+11:25:02 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=undici&limit=50 "HTTP/1.1 200 OK"
+11:25:02 [INFO]   ⏭️  Dep Observatory: already ingested
+11:25:03 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/undici "HTTP/1.1 404 Not Found"
+11:25:15 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/undici "HTTP/1.1 200 OK"
+11:25:19 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/undici "HTTP/1.1 200 OK"
+11:25:22 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/undici "HTTP/1.1 500 Internal Server Error"
+11:25:22 [INFO]   ✅ Method Observatory: ok (18.8s, methods=1993)
+11:25:22 [INFO]   ⏱️  Avg: 26.6s/pkg, ETA: 22 min remaining
+11:25:22 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:25:22 [INFO] [97/145] npm/neverthrow@8.2.0  (stratum=low-fanin, fan_in=812)
+11:25:22 [INFO] ═════════════════════════════════════════════════════════════════
+11:25:23 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=neverthrow&limit=50 "HTTP/1.1 200 OK"
+11:25:39 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/neverthrow/8.2.0 "HTTP/1.1 200 OK"
+11:25:39 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/neverthrow/8.2.0 "HTTP/1.1 200 OK"
+11:25:39 [INFO]   ✅ Dep Observatory: ok (15.7s, global_fan_in=812)
+11:25:40 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/neverthrow "HTTP/1.1 404 Not Found"
+11:25:45 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/neverthrow "HTTP/1.1 200 OK"
+11:25:49 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/neverthrow "HTTP/1.1 200 OK"
+11:25:50 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/neverthrow "HTTP/1.1 500 Internal Server Error"
+11:25:50 [INFO]   ✅ Method Observatory: ok (10.4s, methods=540)
+11:25:50 [INFO]   ⏱️  Avg: 26.7s/pkg, ETA: 21 min remaining
+11:25:50 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:25:50 [INFO] [98/145] npm/node-cron@4.2.1  (stratum=low-fanin, fan_in=727)
+11:25:50 [INFO] ═════════════════════════════════════════════════════════════════
+11:25:52 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=node-cron&limit=50 "HTTP/1.1 200 OK"
+11:26:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/node-cron/4.2.1 "HTTP/1.1 200 OK"
+11:26:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/node-cron/4.2.1 "HTTP/1.1 200 OK"
+11:26:07 [INFO]   ✅ Dep Observatory: ok (15.1s, global_fan_in=727)
+11:26:08 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/node-cron "HTTP/1.1 404 Not Found"
+11:26:16 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/node-cron "HTTP/1.1 200 OK"
+11:26:20 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/node-cron "HTTP/1.1 200 OK"
+11:26:21 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/node-cron "HTTP/1.1 500 Internal Server Error"
+11:26:21 [INFO]   ✅ Method Observatory: ok (13.3s, methods=449)
+11:26:21 [INFO]   ⏱️  Avg: 26.7s/pkg, ETA: 21 min remaining
+11:26:21 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:26:21 [INFO] [99/145] npm/nitropack@2.13.4  (stratum=low-fanin, fan_in=660)
+11:26:21 [INFO] ═════════════════════════════════════════════════════════════════
+11:26:22 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=nitropack&limit=50 "HTTP/1.1 200 OK"
+11:28:21 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/nitropack/2.13.4 "HTTP/1.1 200 OK"
+11:28:21 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/nitropack/2.13.4 "HTTP/1.1 200 OK"
+11:28:21 [INFO]   ✅ Dep Observatory: ok (119.2s, global_fan_in=660)
+11:28:22 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/nitropack "HTTP/1.1 404 Not Found"
+11:28:33 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/nitropack "HTTP/1.1 200 OK"
+11:28:38 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/nitropack "HTTP/1.1 200 OK"
+11:28:41 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/nitropack "HTTP/1.1 500 Internal Server Error"
+11:28:41 [INFO]   ✅ Method Observatory: ok (19.3s, methods=2004)
+11:28:41 [INFO]   ⏱️  Avg: 27.8s/pkg, ETA: 21 min remaining
+11:28:41 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:28:41 [INFO] [100/145] npm/conf@15.1.0  (stratum=low-fanin, fan_in=649)
+11:28:41 [INFO] ═════════════════════════════════════════════════════════════════
+11:28:43 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=conf&limit=50 "HTTP/1.1 200 OK"
+11:29:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/conf/15.1.0 "HTTP/1.1 200 OK"
+11:29:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/conf/15.1.0 "HTTP/1.1 200 OK"
+11:29:07 [INFO]   ✅ Dep Observatory: ok (23.6s, global_fan_in=652)
+11:29:07 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/conf "HTTP/1.1 404 Not Found"
+11:29:13 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/conf "HTTP/1.1 200 OK"
+11:29:17 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/conf "HTTP/1.1 200 OK"
+11:29:18 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/conf "HTTP/1.1 500 Internal Server Error"
+11:29:18 [INFO]   ✅ Method Observatory: ok (10.3s, methods=68)
+11:29:18 [INFO]   ⏱️  Avg: 27.9s/pkg, ETA: 21 min remaining
+11:29:18 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:29:18 [INFO] [101/145] npm/docx@9.6.1  (stratum=low-fanin, fan_in=470)
+11:29:18 [INFO] ═════════════════════════════════════════════════════════════════
+11:29:19 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=docx&limit=50 "HTTP/1.1 200 OK"
+11:29:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/docx/9.6.1 "HTTP/1.1 200 OK"
+11:29:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/docx/9.6.1 "HTTP/1.1 200 OK"
+11:29:40 [INFO]   ✅ Dep Observatory: ok (21.3s, global_fan_in=470)
+11:29:41 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/docx "HTTP/1.1 404 Not Found"
+11:29:45 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/docx "HTTP/1.1 200 OK"
+11:29:48 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/docx "HTTP/1.1 200 OK"
+11:30:15 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/docx "HTTP/1.1 500 Internal Server Error"
+11:30:15 [INFO]   ✅ Method Observatory: ok (33.6s, methods=0)
+11:30:15 [INFO]   ⏱️  Avg: 28.2s/pkg, ETA: 21 min remaining
+11:30:15 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:30:15 [INFO] [102/145] npm/compromise@14.15.0  (stratum=low-fanin, fan_in=291)
+11:30:15 [INFO] ═════════════════════════════════════════════════════════════════
+11:30:17 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=compromise&limit=50 "HTTP/1.1 200 OK"
+11:30:35 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/compromise/14.15.0 "HTTP/1.1 200 OK"
+11:30:35 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/compromise/14.15.0 "HTTP/1.1 200 OK"
+11:30:35 [INFO]   ✅ Dep Observatory: ok (18.0s, global_fan_in=299)
+11:30:36 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/compromise "HTTP/1.1 404 Not Found"
+11:31:15 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/compromise "HTTP/1.1 200 OK"
+11:31:23 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/compromise "HTTP/1.1 200 OK"
+11:31:29 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/compromise "HTTP/1.1 500 Internal Server Error"
+11:31:29 [INFO]   ✅ Method Observatory: ok (53.1s, methods=12443)
+11:31:29 [INFO]   ⏱️  Avg: 28.7s/pkg, ETA: 21 min remaining
+11:31:29 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:31:29 [INFO] [103/145] npm/unbuild@3.6.1  (stratum=low-fanin, fan_in=213)
+11:31:29 [INFO] ═════════════════════════════════════════════════════════════════
+11:31:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=unbuild&limit=50 "HTTP/1.1 200 OK"
+11:32:32 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/unbuild/3.6.1 "HTTP/1.1 200 OK"
+11:32:32 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/unbuild/3.6.1 "HTTP/1.1 200 OK"
+11:32:32 [INFO]   ✅ Dep Observatory: ok (61.9s, global_fan_in=213)
+11:32:33 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/unbuild "HTTP/1.1 404 Not Found"
+11:32:42 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/unbuild "HTTP/1.1 200 OK"
+11:32:46 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/unbuild "HTTP/1.1 200 OK"
+11:32:47 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/unbuild "HTTP/1.1 500 Internal Server Error"
+11:32:47 [INFO]   ✅ Method Observatory: ok (14.3s, methods=309)
+11:32:47 [INFO]   ⏱️  Avg: 29.1s/pkg, ETA: 20 min remaining
+11:32:47 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:32:47 [INFO] [104/145] npm/pdfkit@0.18.0  (stratum=low-fanin, fan_in=200)
+11:32:47 [INFO] ═════════════════════════════════════════════════════════════════
+11:32:49 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=pdfkit&limit=50 "HTTP/1.1 200 OK"
+11:33:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/pdfkit/0.18.0 "HTTP/1.1 200 OK"
+11:33:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/pdfkit/0.18.0 "HTTP/1.1 200 OK"
+11:33:20 [INFO]   ✅ Dep Observatory: ok (30.9s, global_fan_in=200)
+11:33:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pdfkit "HTTP/1.1 404 Not Found"
+11:33:29 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/pdfkit "HTTP/1.1 200 OK"
+11:33:33 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pdfkit "HTTP/1.1 200 OK"
+11:33:40 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/pdfkit "HTTP/1.1 500 Internal Server Error"
+11:33:40 [INFO]   ✅ Method Observatory: ok (19.3s, methods=846)
+11:33:40 [INFO]   ⏱️  Avg: 29.4s/pkg, ETA: 20 min remaining
+11:33:40 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:33:40 [INFO] [105/145] npm/natural@8.1.1  (stratum=low-fanin, fan_in=185)
+11:33:40 [INFO] ═════════════════════════════════════════════════════════════════
+11:33:42 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=natural&limit=50 "HTTP/1.1 200 OK"
+11:34:27 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/natural/8.1.1 "HTTP/1.1 200 OK"
+11:34:27 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/natural/8.1.1 "HTTP/1.1 200 OK"
+11:34:27 [INFO]   ✅ Dep Observatory: ok (45.4s, global_fan_in=186)
+11:34:28 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/natural "HTTP/1.1 404 Not Found"
+11:34:35 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/natural "HTTP/1.1 200 OK"
+11:34:39 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/natural "HTTP/1.1 200 OK"
+11:34:45 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/natural "HTTP/1.1 500 Internal Server Error"
+11:34:45 [INFO]   ✅ Method Observatory: ok (17.5s, methods=1458)
+11:34:45 [INFO]   ⏱️  Avg: 29.7s/pkg, ETA: 20 min remaining
+11:34:45 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:34:45 [INFO] [106/145] npm/ky@2.0.2  (stratum=low-fanin, fan_in=180)
+11:34:45 [INFO] ═════════════════════════════════════════════════════════════════
+11:34:47 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=ky&limit=50 "HTTP/1.1 200 OK"
+11:35:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/ky/2.0.2 "HTTP/1.1 200 OK"
+11:35:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/ky/2.0.2 "HTTP/1.1 200 OK"
+11:35:06 [INFO]   ✅ Dep Observatory: ok (19.4s, global_fan_in=180)
+11:35:07 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ky "HTTP/1.1 404 Not Found"
+11:35:13 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/ky "HTTP/1.1 200 OK"
+11:35:16 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ky "HTTP/1.1 200 OK"
+11:35:18 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/ky "HTTP/1.1 500 Internal Server Error"
+11:35:18 [INFO]   ✅ Method Observatory: ok (10.3s, methods=146)
+11:35:18 [INFO]   ⏱️  Avg: 29.7s/pkg, ETA: 19 min remaining
+11:35:18 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:35:18 [INFO] [107/145] npm/dts-bundle-generator@9.5.1  (stratum=low-fanin, fan_in=173)
+11:35:18 [INFO] ═════════════════════════════════════════════════════════════════
+11:35:19 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=dts-bundle-generator&limit=50 "HTTP/1.1 200 OK"
+11:35:42 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/dts-bundle-generator/9.5.1 "HTTP/1.1 200 OK"
+11:35:42 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/dts-bundle-generator/9.5.1 "HTTP/1.1 200 OK"
+11:35:42 [INFO]   ✅ Dep Observatory: ok (22.8s, global_fan_in=173)
+11:35:43 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/dts-bundle-generator "HTTP/1.1 404 Not Found"
+11:35:47 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/dts-bundle-generator "HTTP/1.1 200 OK"
+11:35:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/dts-bundle-generator "HTTP/1.1 200 OK"
+11:35:52 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/dts-bundle-generator "HTTP/1.1 500 Internal Server Error"
+11:35:52 [INFO]   ✅ Method Observatory: ok (9.7s, methods=467)
+11:35:52 [INFO]   ⏱️  Avg: 29.8s/pkg, ETA: 19 min remaining
+11:35:52 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:35:52 [INFO] [108/145] npm/xlsx-populate@1.21.0  (stratum=low-fanin, fan_in=127)
+11:35:52 [INFO] ═════════════════════════════════════════════════════════════════
+11:35:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=xlsx-populate&limit=50 "HTTP/1.1 200 OK"
+11:36:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/xlsx-populate/1.21.0 "HTTP/1.1 200 OK"
+11:36:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/xlsx-populate/1.21.0 "HTTP/1.1 200 OK"
+11:36:20 [INFO]   ✅ Dep Observatory: ok (25.8s, global_fan_in=127)
+11:36:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/xlsx-populate "HTTP/1.1 404 Not Found"
+11:36:36 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/xlsx-populate "HTTP/1.1 200 OK"
+11:36:42 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/xlsx-populate "HTTP/1.1 200 OK"
+11:36:46 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/xlsx-populate "HTTP/1.1 500 Internal Server Error"
+11:36:46 [INFO]   ✅ Method Observatory: ok (25.4s, methods=12458)
+11:36:46 [INFO]   ⏱️  Avg: 30.0s/pkg, ETA: 19 min remaining
+11:36:46 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:36:46 [INFO] [109/145] npm/valtio@2.3.2  (stratum=low-fanin, fan_in=127)
+11:36:46 [INFO] ═════════════════════════════════════════════════════════════════
+11:36:48 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=valtio&limit=50 "HTTP/1.1 200 OK"
+11:37:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/valtio/2.3.2 "HTTP/1.1 200 OK"
+11:37:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/valtio/2.3.2 "HTTP/1.1 200 OK"
+11:37:07 [INFO]   ✅ Dep Observatory: ok (18.9s, global_fan_in=127)
+11:37:07 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/valtio "HTTP/1.1 404 Not Found"
+11:37:13 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/valtio "HTTP/1.1 200 OK"
+11:37:17 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/valtio "HTTP/1.1 200 OK"
+11:37:18 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/valtio "HTTP/1.1 500 Internal Server Error"
+11:37:18 [INFO]   ✅ Method Observatory: ok (10.6s, methods=282)
+11:37:18 [INFO]   ⏱️  Avg: 30.0s/pkg, ETA: 18 min remaining
+11:37:18 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:37:18 [INFO] [110/145] npm/h3@2.0.1-rc.22  (stratum=low-fanin, fan_in=109)
+11:37:18 [INFO] ═════════════════════════════════════════════════════════════════
+11:37:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=h3&limit=50 "HTTP/1.1 200 OK"
+11:37:20 [INFO]   ⏭️  Dep Observatory: already ingested
+11:37:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/h3 "HTTP/1.1 404 Not Found"
+11:37:25 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/h3 "HTTP/1.1 200 OK"
+11:37:27 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/h3 "HTTP/1.1 200 OK"
+11:37:29 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/h3 "HTTP/1.1 500 Internal Server Error"
+11:37:29 [INFO]   ✅ Method Observatory: ok (8.3s, methods=434)
+11:37:29 [INFO]   ⏱️  Avg: 29.9s/pkg, ETA: 17 min remaining
+11:37:29 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:37:29 [INFO] [111/145] npm/configstore@8.0.0  (stratum=low-fanin, fan_in=92)
+11:37:29 [INFO] ═════════════════════════════════════════════════════════════════
+11:37:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=configstore&limit=50 "HTTP/1.1 200 OK"
+11:37:47 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/configstore/8.0.0 "HTTP/1.1 200 OK"
+11:37:48 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/configstore/8.0.0 "HTTP/1.1 200 OK"
+11:37:48 [INFO]   ✅ Dep Observatory: ok (17.1s, global_fan_in=92)
+11:37:48 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/configstore "HTTP/1.1 404 Not Found"
+11:37:52 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/configstore "HTTP/1.1 200 OK"
+11:37:55 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/configstore "HTTP/1.1 200 OK"
+11:37:56 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/configstore "HTTP/1.1 500 Internal Server Error"
+11:37:56 [INFO]   ✅ Method Observatory: ok (7.7s, methods=12)
+11:37:56 [INFO]   ⏱️  Avg: 29.8s/pkg, ETA: 17 min remaining
+11:37:56 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:37:56 [INFO] [112/145] npm/sentiment@5.0.2  (stratum=low-fanin, fan_in=86)
+11:37:56 [INFO] ═════════════════════════════════════════════════════════════════
+11:37:58 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=sentiment&limit=50 "HTTP/1.1 200 OK"
+11:38:19 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/sentiment/5.0.2 "HTTP/1.1 200 OK"
+11:38:19 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/sentiment/5.0.2 "HTTP/1.1 200 OK"
+11:38:19 [INFO]   ✅ Dep Observatory: ok (21.3s, global_fan_in=87)
+11:38:20 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/sentiment "HTTP/1.1 404 Not Found"
+11:38:25 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/sentiment "HTTP/1.1 200 OK"
+11:38:29 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/sentiment "HTTP/1.1 200 OK"
+11:38:30 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/sentiment "HTTP/1.1 500 Internal Server Error"
+11:38:30 [INFO]   ✅ Method Observatory: ok (9.8s, methods=22)
+11:38:30 [INFO]   ⏱️  Avg: 29.9s/pkg, ETA: 16 min remaining
+11:38:30 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:38:30 [INFO] [113/145] npm/limiter@3.0.0  (stratum=low-fanin, fan_in=85)
+11:38:30 [INFO] ═════════════════════════════════════════════════════════════════
+11:38:31 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=limiter&limit=50 "HTTP/1.1 200 OK"
+11:38:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/limiter/3.0.0 "HTTP/1.1 200 OK"
+11:38:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/limiter/3.0.0 "HTTP/1.1 200 OK"
+11:38:51 [INFO]   ✅ Dep Observatory: ok (19.5s, global_fan_in=85)
+11:38:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/limiter "HTTP/1.1 404 Not Found"
+11:38:55 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/limiter "HTTP/1.1 200 OK"
+11:38:59 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/limiter "HTTP/1.1 200 OK"
+11:39:00 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/limiter "HTTP/1.1 500 Internal Server Error"
+11:39:00 [INFO]   ✅ Method Observatory: ok (9.0s, methods=43)
+11:39:00 [INFO]   ⏱️  Avg: 29.9s/pkg, ETA: 16 min remaining
+11:39:00 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:39:00 [INFO] [114/145] npm/worktop@0.7.3  (stratum=low-fanin, fan_in=65)
+11:39:00 [INFO] ═════════════════════════════════════════════════════════════════
+11:39:02 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=worktop&limit=50 "HTTP/1.1 200 OK"
+11:39:21 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/worktop/0.7.3 "HTTP/1.1 200 OK"
+11:39:21 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/worktop/0.7.3 "HTTP/1.1 200 OK"
+11:39:21 [INFO]   ✅ Dep Observatory: ok (19.4s, global_fan_in=65)
+11:39:22 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/worktop "HTTP/1.1 404 Not Found"
+11:39:27 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/worktop "HTTP/1.1 200 OK"
+11:39:31 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/worktop "HTTP/1.1 200 OK"
+11:39:32 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/worktop "HTTP/1.1 500 Internal Server Error"
+11:39:32 [INFO]   ✅ Method Observatory: ok (10.3s, methods=174)
+11:39:32 [INFO]   ⏱️  Avg: 29.9s/pkg, ETA: 15 min remaining
+11:39:32 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:39:32 [INFO] [115/145] npm/itty-router@5.0.23  (stratum=low-fanin, fan_in=61)
+11:39:32 [INFO] ═════════════════════════════════════════════════════════════════
+11:39:34 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=itty-router&limit=50 "HTTP/1.1 200 OK"
+11:39:55 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/itty-router/5.0.23 "HTTP/1.1 200 OK"
+11:39:55 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/itty-router/5.0.23 "HTTP/1.1 200 OK"
+11:39:55 [INFO]   ✅ Dep Observatory: ok (20.5s, global_fan_in=61)
+11:39:55 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/itty-router "HTTP/1.1 404 Not Found"
+11:40:00 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/itty-router "HTTP/1.1 200 OK"
+11:40:05 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/itty-router "HTTP/1.1 200 OK"
+11:40:06 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/itty-router "HTTP/1.1 500 Internal Server Error"
+11:40:06 [INFO]   ✅ Method Observatory: ok (10.6s, methods=176)
+11:40:06 [INFO]   ⏱️  Avg: 29.9s/pkg, ETA: 15 min remaining
+11:40:06 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:40:06 [INFO] [116/145] npm/p-throttle@8.1.0  (stratum=low-fanin, fan_in=59)
+11:40:06 [INFO] ═════════════════════════════════════════════════════════════════
+11:40:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=p-throttle&limit=50 "HTTP/1.1 200 OK"
+11:40:26 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/p-throttle/8.1.0 "HTTP/1.1 200 OK"
+11:40:26 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/p-throttle/8.1.0 "HTTP/1.1 200 OK"
+11:40:26 [INFO]   ✅ Dep Observatory: ok (18.9s, global_fan_in=59)
+11:40:27 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/p-throttle "HTTP/1.1 404 Not Found"
+11:40:31 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/p-throttle "HTTP/1.1 200 OK"
+11:40:36 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/p-throttle "HTTP/1.1 200 OK"
+11:40:37 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/p-throttle "HTTP/1.1 500 Internal Server Error"
+11:40:37 [INFO]   ✅ Method Observatory: ok (9.7s, methods=16)
+11:40:37 [INFO]   ⏱️  Avg: 29.9s/pkg, ETA: 14 min remaining
+11:40:37 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:40:37 [INFO] [117/145] npm/effector@23.4.4  (stratum=low-fanin, fan_in=42)
+11:40:37 [INFO] ═════════════════════════════════════════════════════════════════
+11:40:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=effector&limit=50 "HTTP/1.1 200 OK"
+11:40:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/effector/23.4.4 "HTTP/1.1 200 OK"
+11:40:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/effector/23.4.4 "HTTP/1.1 200 OK"
+11:40:57 [INFO]   ✅ Dep Observatory: ok (18.8s, global_fan_in=42)
+11:40:58 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/effector "HTTP/1.1 404 Not Found"
+11:41:05 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/effector "HTTP/1.1 200 OK"
+11:41:10 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/effector "HTTP/1.1 200 OK"
+11:41:24 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/effector "HTTP/1.1 500 Internal Server Error"
+11:41:24 [INFO]   ✅ Method Observatory: ok (25.8s, methods=2159)
+11:41:24 [INFO]   ⏱️  Avg: 30.1s/pkg, ETA: 14 min remaining
+11:41:24 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:41:24 [INFO] [118/145] npm/pkgroll@2.27.0  (stratum=low-fanin, fan_in=34)
+11:41:24 [INFO] ═════════════════════════════════════════════════════════════════
+11:41:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=pkgroll&limit=50 "HTTP/1.1 200 OK"
+11:41:58 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/pkgroll/2.27.0 "HTTP/1.1 200 OK"
+11:41:58 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/pkgroll/2.27.0 "HTTP/1.1 200 OK"
+11:41:58 [INFO]   ✅ Dep Observatory: ok (32.7s, global_fan_in=34)
+11:41:59 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pkgroll "HTTP/1.1 404 Not Found"
+11:42:05 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/pkgroll "HTTP/1.1 200 OK"
+11:42:11 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pkgroll "HTTP/1.1 200 OK"
+11:42:12 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/pkgroll "HTTP/1.1 500 Internal Server Error"
+11:42:12 [INFO]   ✅ Method Observatory: ok (13.7s, methods=1861)
+11:42:12 [INFO]   ⏱️  Avg: 30.2s/pkg, ETA: 14 min remaining
+11:42:12 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:42:12 [INFO] [119/145] npm/kysely@0.29.0  (stratum=low-fanin, fan_in=31)
+11:42:12 [INFO] ═════════════════════════════════════════════════════════════════
+11:42:14 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=kysely&limit=50 "HTTP/1.1 200 OK"
+11:42:31 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/kysely/0.29.0 "HTTP/1.1 200 OK"
+11:42:31 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/kysely/0.29.0 "HTTP/1.1 200 OK"
+11:42:31 [INFO]   ✅ Dep Observatory: ok (17.2s, global_fan_in=31)
+11:42:32 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/kysely "HTTP/1.1 404 Not Found"
+11:42:40 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/kysely "HTTP/1.1 200 OK"
+11:42:45 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/kysely "HTTP/1.1 200 OK"
+11:42:52 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/kysely "HTTP/1.1 500 Internal Server Error"
+11:42:52 [INFO]   ✅ Method Observatory: ok (20.4s, methods=1853)
+11:42:52 [INFO]   ⏱️  Avg: 30.3s/pkg, ETA: 13 min remaining
+11:42:52 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:42:52 [INFO] [120/145] npm/oxide.ts@1.1.0  (stratum=low-fanin, fan_in=30)
+11:42:52 [INFO] ═════════════════════════════════════════════════════════════════
+11:42:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=oxide.ts&limit=50 "HTTP/1.1 200 OK"
+11:43:13 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/oxide.ts/1.1.0 "HTTP/1.1 200 OK"
+11:43:13 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/oxide.ts/1.1.0 "HTTP/1.1 200 OK"
+11:43:13 [INFO]   ✅ Dep Observatory: ok (18.9s, global_fan_in=30)
+11:43:14 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/oxide.ts "HTTP/1.1 404 Not Found"
+11:43:21 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/oxide.ts "HTTP/1.1 200 OK"
+11:43:25 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/oxide.ts "HTTP/1.1 200 OK"
+11:43:26 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/oxide.ts "HTTP/1.1 500 Internal Server Error"
+11:43:26 [INFO]   ✅ Method Observatory: ok (12.5s, methods=119)
+11:43:26 [INFO]   ⏱️  Avg: 30.3s/pkg, ETA: 13 min remaining
+11:43:26 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:43:26 [INFO] [121/145] npm/ical-generator@10.2.0  (stratum=low-fanin, fan_in=14)
+11:43:26 [INFO] ═════════════════════════════════════════════════════════════════
+11:43:28 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=ical-generator&limit=50 "HTTP/1.1 200 OK"
+11:43:48 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/ical-generator/10.2.0 "HTTP/1.1 200 OK"
+11:43:48 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/ical-generator/10.2.0 "HTTP/1.1 200 OK"
+11:43:48 [INFO]   ✅ Dep Observatory: ok (19.4s, global_fan_in=15)
+11:43:49 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ical-generator "HTTP/1.1 404 Not Found"
+11:43:59 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/ical-generator "HTTP/1.1 200 OK"
+11:44:11 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ical-generator "HTTP/1.1 200 OK"
+11:44:16 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/ical-generator "HTTP/1.1 500 Internal Server Error"
+11:44:16 [INFO]   ✅ Method Observatory: ok (27.5s, methods=296)
+11:44:16 [INFO]   ⏱️  Avg: 30.5s/pkg, ETA: 12 min remaining
+11:44:16 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:44:16 [INFO] [122/145] npm/agenda@6.2.5  (stratum=low-fanin, fan_in=11)
+11:44:16 [INFO] ═════════════════════════════════════════════════════════════════
+11:44:18 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=agenda&limit=50 "HTTP/1.1 200 OK"
+11:44:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/agenda/6.2.5 "HTTP/1.1 200 OK"
+11:44:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/agenda/6.2.5 "HTTP/1.1 200 OK"
+11:44:40 [INFO]   ✅ Dep Observatory: ok (22.0s, global_fan_in=11)
+11:44:40 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/agenda "HTTP/1.1 404 Not Found"
+11:44:46 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/agenda "HTTP/1.1 200 OK"
+11:44:50 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/agenda "HTTP/1.1 200 OK"
+11:44:52 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/agenda "HTTP/1.1 500 Internal Server Error"
+11:44:52 [INFO]   ✅ Method Observatory: ok (11.2s, methods=247)
+11:44:52 [INFO]   ⏱️  Avg: 30.5s/pkg, ETA: 12 min remaining
+11:44:52 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:44:52 [INFO] [123/145] npm/zapatos@6.6.1  (stratum=low-fanin, fan_in=6)
+11:44:52 [INFO] ═════════════════════════════════════════════════════════════════
+11:44:53 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=zapatos&limit=50 "HTTP/1.1 200 OK"
+11:45:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/zapatos/6.6.1 "HTTP/1.1 200 OK"
+11:45:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/zapatos/6.6.1 "HTTP/1.1 200 OK"
+11:45:12 [INFO]   ✅ Dep Observatory: ok (18.8s, global_fan_in=6)
+11:45:13 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/zapatos "HTTP/1.1 404 Not Found"
+11:45:20 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/zapatos "HTTP/1.1 200 OK"
+11:45:25 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/zapatos "HTTP/1.1 200 OK"
+11:45:28 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/zapatos "HTTP/1.1 500 Internal Server Error"
+11:45:28 [INFO]   ✅ Method Observatory: ok (14.9s, methods=339)
+11:45:28 [INFO]   ⏱️  Avg: 30.6s/pkg, ETA: 11 min remaining
+11:45:28 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:45:28 [INFO] [124/145] npm/bristol@0.4.0  (stratum=low-fanin, fan_in=5)
+11:45:28 [INFO] ═════════════════════════════════════════════════════════════════
+11:45:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=bristol&limit=50 "HTTP/1.1 200 OK"
+11:45:49 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/bristol/0.4.0 "HTTP/1.1 200 OK"
+11:45:49 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/bristol/0.4.0 "HTTP/1.1 200 OK"
+11:45:49 [INFO]   ✅ Dep Observatory: ok (19.6s, global_fan_in=5)
+11:45:50 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/bristol "HTTP/1.1 404 Not Found"
+11:45:54 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/bristol "HTTP/1.1 200 OK"
+11:45:58 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/bristol "HTTP/1.1 200 OK"
+11:45:59 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/bristol "HTTP/1.1 500 Internal Server Error"
+11:45:59 [INFO]   ✅ Method Observatory: ok (9.3s, methods=80)
+11:45:59 [INFO]   ⏱️  Avg: 30.6s/pkg, ETA: 11 min remaining
+11:45:59 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:45:59 [INFO] [125/145] npm/caterpillar@8.2.0  (stratum=low-fanin, fan_in=1)
+11:45:59 [INFO] ═════════════════════════════════════════════════════════════════
+11:46:01 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=caterpillar&limit=50 "HTTP/1.1 200 OK"
+11:46:24 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/caterpillar/8.2.0 "HTTP/1.1 200 OK"
+11:46:24 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/caterpillar/8.2.0 "HTTP/1.1 200 OK"
+11:46:24 [INFO]   ✅ Dep Observatory: ok (23.6s, global_fan_in=1)
+11:46:25 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/caterpillar "HTTP/1.1 404 Not Found"
+11:46:33 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/caterpillar "HTTP/1.1 200 OK"
+11:46:38 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/caterpillar "HTTP/1.1 200 OK"
+11:46:39 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/caterpillar "HTTP/1.1 500 Internal Server Error"
+11:46:39 [INFO]   ✅ Method Observatory: ok (14.0s, methods=490)
+11:46:39 [INFO]   ⏱️  Avg: 30.7s/pkg, ETA: 10 min remaining
+11:46:39 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:46:39 [INFO] [126/145] pypi/retry@0.9.2  (stratum=low-fanin, fan_in=908)
+11:46:39 [INFO] ═════════════════════════════════════════════════════════════════
+11:46:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=retry&limit=50 "HTTP/1.1 200 OK"
+11:46:42 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/retry/0.9.2 "HTTP/1.1 200 OK"
+11:46:43 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/retry/0.9.2 "HTTP/1.1 200 OK"
+11:46:43 [INFO]   ✅ Dep Observatory: ok (2.6s, global_fan_in=908)
+11:46:43 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/retry "HTTP/1.1 404 Not Found"
+11:46:47 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/retry?version=0.9.2 "HTTP/1.1 200 OK"
+11:46:50 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/retry "HTTP/1.1 200 OK"
+11:46:51 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/retry?version=0.9.2 "HTTP/1.1 500 Internal Server Error"
+11:46:51 [INFO]   ✅ Method Observatory: ok (7.3s, methods=8)
+11:46:51 [INFO]   ⏱️  Avg: 30.5s/pkg, ETA: 10 min remaining
+11:46:51 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:46:51 [INFO] [127/145] pypi/schedule@1.2.2  (stratum=low-fanin, fan_in=772)
+11:46:51 [INFO] ═════════════════════════════════════════════════════════════════
+11:46:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=schedule&limit=50 "HTTP/1.1 200 OK"
+11:46:51 [INFO]   ⏭️  Dep Observatory: already ingested
+11:46:53 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/schedule "HTTP/1.1 200 OK"
+11:46:53 [INFO]   ⏭️  Method Observatory: already ingested
+11:46:53 [INFO]   ⏱️  Avg: 30.3s/pkg, ETA: 9 min remaining
+11:46:53 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:46:53 [INFO] [128/145] pypi/responses@0.26.0  (stratum=low-fanin, fan_in=557)
+11:46:53 [INFO] ═════════════════════════════════════════════════════════════════
+11:46:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=responses&limit=50 "HTTP/1.1 200 OK"
+11:46:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/responses/0.26.0 "HTTP/1.1 200 OK"
+11:46:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/responses/0.26.0 "HTTP/1.1 200 OK"
+11:46:57 [INFO]   ✅ Dep Observatory: ok (2.9s, global_fan_in=557)
+11:46:57 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/responses "HTTP/1.1 404 Not Found"
+11:47:01 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/responses?version=0.26.0 "HTTP/1.1 200 OK"
+11:47:04 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/responses "HTTP/1.1 200 OK"
+11:47:06 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/responses?version=0.26.0 "HTTP/1.1 500 Internal Server Error"
+11:47:06 [INFO]   ✅ Method Observatory: ok (8.2s, methods=110)
+11:47:06 [INFO]   ⏱️  Avg: 30.2s/pkg, ETA: 9 min remaining
+11:47:06 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:47:06 [INFO] [129/145] pypi/persistence@5.4.0  (stratum=low-fanin, fan_in=550)
+11:47:06 [INFO] ═════════════════════════════════════════════════════════════════
+11:47:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=persistence&limit=50 "HTTP/1.1 200 OK"
+11:47:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/persistence/5.4.0 "HTTP/1.1 500 Internal Server Error"
+11:47:07 [WARNING]   ❌ Dep Observatory: error_500 (0.9s)
+11:47:08 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/persistence "HTTP/1.1 404 Not Found"
+11:47:12 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/persistence?version=5.4.0 "HTTP/1.1 200 OK"
+11:47:15 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/persistence "HTTP/1.1 200 OK"
+11:47:16 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/persistence?version=5.4.0 "HTTP/1.1 500 Internal Server Error"
+11:47:16 [INFO]   ✅ Method Observatory: ok (8.4s, methods=3)
+11:47:16 [INFO]   ⏱️  Avg: 30.0s/pkg, ETA: 8 min remaining
+11:47:16 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:47:16 [INFO] [130/145] pypi/weasyprint@68.1.0  (stratum=low-fanin, fan_in=401)
+11:47:16 [INFO] ═════════════════════════════════════════════════════════════════
+11:47:17 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=weasyprint&limit=50 "HTTP/1.1 200 OK"
+11:47:18 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/weasyprint/68.1.0 "HTTP/1.1 500 Internal Server Error"
+11:47:18 [WARNING]   ❌ Dep Observatory: error_500 (1.0s)
+11:47:19 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/weasyprint "HTTP/1.1 404 Not Found"
+11:47:26 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/weasyprint?version=68.1.0 "HTTP/1.1 200 OK"
+11:47:29 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/weasyprint "HTTP/1.1 200 OK"
+11:47:34 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/weasyprint?version=68.1.0 "HTTP/1.1 500 Internal Server Error"
+11:47:34 [INFO]   ✅ Method Observatory: ok (15.8s, methods=994)
+11:47:34 [INFO]   ⏱️  Avg: 29.9s/pkg, ETA: 7 min remaining
+11:47:34 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:47:34 [INFO] [131/145] pypi/polyfactory@3.3.0  (stratum=low-fanin, fan_in=379)
+11:47:34 [INFO] ═════════════════════════════════════════════════════════════════
+11:47:35 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=polyfactory&limit=50 "HTTP/1.1 200 OK"
+11:47:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/polyfactory/3.3.0 "HTTP/1.1 200 OK"
+11:47:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/polyfactory/3.3.0 "HTTP/1.1 200 OK"
+11:47:38 [INFO]   ✅ Dep Observatory: ok (2.6s, global_fan_in=383)
+11:47:38 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/polyfactory "HTTP/1.1 404 Not Found"
+11:47:43 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/polyfactory?version=3.3.0 "HTTP/1.1 200 OK"
+11:47:46 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/polyfactory "HTTP/1.1 200 OK"
+11:47:47 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/polyfactory?version=3.3.0 "HTTP/1.1 500 Internal Server Error"
+11:47:47 [INFO]   ✅ Method Observatory: ok (8.4s, methods=217)
+11:47:47 [INFO]   ⏱️  Avg: 29.8s/pkg, ETA: 7 min remaining
+11:47:47 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:47:47 [INFO] [132/145] pypi/fpdf2@2.8.7  (stratum=low-fanin, fan_in=336)
+11:47:47 [INFO] ═════════════════════════════════════════════════════════════════
+11:47:48 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=fpdf2&limit=50 "HTTP/1.1 200 OK"
+11:47:50 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/fpdf2/2.8.7 "HTTP/1.1 200 OK"
+11:47:50 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/fpdf2/2.8.7 "HTTP/1.1 200 OK"
+11:47:50 [INFO]   ✅ Dep Observatory: ok (2.6s, global_fan_in=336)
+11:47:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/fpdf2 "HTTP/1.1 404 Not Found"
+11:47:58 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/fpdf2?version=2.8.7 "HTTP/1.1 200 OK"
+11:48:02 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/fpdf2 "HTTP/1.1 200 OK"
+11:49:29 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/fpdf2?version=2.8.7 "HTTP/1.1 500 Internal Server Error"
+11:49:29 [INFO]   ✅ Method Observatory: ok (98.1s, methods=1313)
+11:49:29 [INFO]   ⏱️  Avg: 30.3s/pkg, ETA: 7 min remaining
+11:49:29 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:49:29 [INFO] [133/145] pypi/factory-boy@3.3.3  (stratum=low-fanin, fan_in=231)
+11:49:29 [INFO] ═════════════════════════════════════════════════════════════════
+11:49:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=factory-boy&limit=50 "HTTP/1.1 200 OK"
+11:49:32 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/factory-boy/3.3.3 "HTTP/1.1 200 OK"
+11:49:32 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/factory-boy/3.3.3 "HTTP/1.1 200 OK"
+11:49:32 [INFO]   ✅ Dep Observatory: ok (2.3s, global_fan_in=233)
+11:49:33 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/factory-boy "HTTP/1.1 404 Not Found"
+11:49:41 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/factory-boy?version=3.3.3 "HTTP/1.1 200 OK"
+11:49:45 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/factory-boy "HTTP/1.1 200 OK"
+11:49:46 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/factory-boy?version=3.3.3 "HTTP/1.1 500 Internal Server Error"
+11:49:46 [INFO]   ✅ Method Observatory: ok (13.5s, methods=242)
+11:49:46 [INFO]   ⏱️  Avg: 30.2s/pkg, ETA: 6 min remaining
+11:49:46 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:49:46 [INFO] [134/145] pypi/vcrpy@8.1.1  (stratum=low-fanin, fan_in=202)
+11:49:46 [INFO] ═════════════════════════════════════════════════════════════════
+11:49:47 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=vcrpy&limit=50 "HTTP/1.1 200 OK"
+11:49:49 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/vcrpy/8.1.1 "HTTP/1.1 200 OK"
+11:49:49 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/vcrpy/8.1.1 "HTTP/1.1 200 OK"
+11:49:49 [INFO]   ✅ Dep Observatory: ok (2.0s, global_fan_in=202)
+11:49:50 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/vcrpy "HTTP/1.1 404 Not Found"
+11:49:54 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/vcrpy?version=8.1.1 "HTTP/1.1 200 OK"
+11:49:57 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/vcrpy "HTTP/1.1 200 OK"
+11:49:58 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/vcrpy?version=8.1.1 "HTTP/1.1 500 Internal Server Error"
+11:49:58 [INFO]   ✅ Method Observatory: ok (8.5s, methods=275)
+11:49:58 [INFO]   ⏱️  Avg: 30.1s/pkg, ETA: 6 min remaining
+11:49:58 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:49:58 [INFO] [135/145] pypi/stamina@26.1.0  (stratum=low-fanin, fan_in=163)
+11:49:58 [INFO] ═════════════════════════════════════════════════════════════════
+11:49:59 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=stamina&limit=50 "HTTP/1.1 200 OK"
+11:50:01 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/stamina/26.1.0 "HTTP/1.1 200 OK"
+11:50:01 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/stamina/26.1.0 "HTTP/1.1 200 OK"
+11:50:01 [INFO]   ✅ Dep Observatory: ok (2.0s, global_fan_in=163)
+11:50:02 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/stamina "HTTP/1.1 404 Not Found"
+11:50:08 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/stamina?version=26.1.0 "HTTP/1.1 200 OK"
+11:50:14 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/stamina "HTTP/1.1 200 OK"
+11:50:15 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/stamina?version=26.1.0 "HTTP/1.1 500 Internal Server Error"
+11:50:15 [INFO]   ✅ Method Observatory: ok (13.8s, methods=82)
+11:50:15 [INFO]   ⏱️  Avg: 30.0s/pkg, ETA: 5 min remaining
+11:50:15 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:50:15 [INFO] [136/145] pypi/ibis-framework@12.0.0  (stratum=low-fanin, fan_in=120)
+11:50:15 [INFO] ═════════════════════════════════════════════════════════════════
+11:50:16 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=ibis-framework&limit=50 "HTTP/1.1 200 OK"
+11:50:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/ibis-framework/12.0.0 "HTTP/1.1 200 OK"
+11:50:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/ibis-framework/12.0.0 "HTTP/1.1 200 OK"
+11:50:20 [INFO]   ✅ Dep Observatory: ok (4.0s, global_fan_in=120)
+11:50:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ibis-framework "HTTP/1.1 404 Not Found"
+11:50:49 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/ibis-framework?version=12.0.0 "HTTP/1.1 200 OK"
+11:50:54 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ibis-framework "HTTP/1.1 200 OK"
+11:51:18 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/ibis-framework?version=12.0.0 "HTTP/1.1 500 Internal Server Error"
+11:51:18 [INFO]   ✅ Method Observatory: ok (57.1s, methods=4773)
+11:51:18 [INFO]   ⏱️  Avg: 30.2s/pkg, ETA: 5 min remaining
+11:51:18 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:51:18 [INFO] [137/145] pypi/returns@0.27.0  (stratum=low-fanin, fan_in=120)
+11:51:18 [INFO] ═════════════════════════════════════════════════════════════════
+11:51:19 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=returns&limit=50 "HTTP/1.1 200 OK"
+11:51:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/returns/0.27.0 "HTTP/1.1 200 OK"
+11:51:21 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/returns/0.27.0 "HTTP/1.1 200 OK"
+11:51:21 [INFO]   ✅ Dep Observatory: ok (1.8s, global_fan_in=120)
+11:51:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/returns "HTTP/1.1 404 Not Found"
+11:51:32 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/returns?version=0.27.0 "HTTP/1.1 200 OK"
+11:51:38 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/returns "HTTP/1.1 200 OK"
+11:51:40 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/returns?version=0.27.0 "HTTP/1.1 500 Internal Server Error"
+11:51:40 [INFO]   ✅ Method Observatory: ok (19.0s, methods=648)
+11:51:40 [INFO]   ⏱️  Avg: 30.2s/pkg, ETA: 4 min remaining
+11:51:40 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:51:40 [INFO] [138/145] pypi/whenever@0.10.0  (stratum=low-fanin, fan_in=105)
+11:51:40 [INFO] ═════════════════════════════════════════════════════════════════
+11:51:41 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=whenever&limit=50 "HTTP/1.1 200 OK"
+11:51:43 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/whenever/0.10.0 "HTTP/1.1 200 OK"
+11:51:43 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/whenever/0.10.0 "HTTP/1.1 200 OK"
+11:51:43 [INFO]   ✅ Dep Observatory: ok (2.1s, global_fan_in=105)
+11:51:44 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/whenever "HTTP/1.1 404 Not Found"
+11:51:48 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/whenever?version=0.10.0 "HTTP/1.1 200 OK"
+11:51:52 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/whenever "HTTP/1.1 200 OK"
+11:51:54 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/whenever?version=0.10.0 "HTTP/1.1 500 Internal Server Error"
+11:51:54 [INFO]   ✅ Method Observatory: ok (10.1s, methods=285)
+11:51:54 [INFO]   ⏱️  Avg: 30.1s/pkg, ETA: 4 min remaining
+11:51:54 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:51:54 [INFO] [139/145] pypi/result@0.17.0  (stratum=low-fanin, fan_in=92)
+11:51:54 [INFO] ═════════════════════════════════════════════════════════════════
+11:51:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=result&limit=50 "HTTP/1.1 200 OK"
+11:51:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/result/0.17.0 "HTTP/1.1 200 OK"
+11:51:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/result/0.17.0 "HTTP/1.1 200 OK"
+11:51:57 [INFO]   ✅ Dep Observatory: ok (2.4s, global_fan_in=92)
+11:51:57 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/result "HTTP/1.1 404 Not Found"
+11:52:01 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/result?version=0.17.0 "HTTP/1.1 200 OK"
+11:52:05 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/result "HTTP/1.1 200 OK"
+11:52:06 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/result?version=0.17.0 "HTTP/1.1 500 Internal Server Error"
+11:52:06 [INFO]   ✅ Method Observatory: ok (8.9s, methods=72)
+11:52:06 [INFO]   ⏱️  Avg: 29.9s/pkg, ETA: 3 min remaining
+11:52:06 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:52:06 [INFO] [140/145] pypi/moto@5.2.1  (stratum=low-fanin, fan_in=87)
+11:52:06 [INFO] ═════════════════════════════════════════════════════════════════
+11:52:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=moto&limit=50 "HTTP/1.1 200 OK"
+11:52:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/moto/5.2.1 "HTTP/1.1 200 OK"
+11:52:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/moto/5.2.1 "HTTP/1.1 200 OK"
+11:52:12 [INFO]   ✅ Dep Observatory: ok (4.6s, global_fan_in=87)
+11:52:12 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/moto "HTTP/1.1 404 Not Found"
+11:56:27 [WARNING]   ❌ Method Observatory: timeout (255.0s)
+11:56:27 [INFO]   ⏱️  Avg: 31.6s/pkg, ETA: 3 min remaining
+11:56:27 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:56:27 [INFO] [141/145] pypi/doit@0.37.0  (stratum=low-fanin, fan_in=78)
+11:56:27 [INFO] ═════════════════════════════════════════════════════════════════
+11:56:28 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=doit&limit=50 "HTTP/1.1 200 OK"
+11:56:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/doit/0.37.0 "HTTP/1.1 200 OK"
+11:56:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/doit/0.37.0 "HTTP/1.1 200 OK"
+11:56:30 [INFO]   ✅ Dep Observatory: ok (2.2s, global_fan_in=78)
+11:57:01 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/doit?version=0.37.0 "HTTP/1.1 200 OK"
+11:57:07 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/doit "HTTP/1.1 200 OK"
+11:57:10 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/doit?version=0.37.0 "HTTP/1.1 500 Internal Server Error"
+11:57:10 [INFO]   ✅ Method Observatory: ok (29.4s, methods=393)
+11:57:10 [INFO]   ⏱️  Avg: 31.7s/pkg, ETA: 2 min remaining
+11:57:10 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:57:10 [INFO] [142/145] pypi/maya@0.6.1  (stratum=low-fanin, fan_in=71)
+11:57:10 [INFO] ═════════════════════════════════════════════════════════════════
+11:57:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=maya&limit=50 "HTTP/1.1 200 OK"
+11:57:15 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/maya/0.6.1 "HTTP/1.1 200 OK"
+11:57:15 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/maya/0.6.1 "HTTP/1.1 200 OK"
+11:57:15 [INFO]   ✅ Dep Observatory: ok (4.6s, global_fan_in=71)
+11:57:16 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/maya "HTTP/1.1 404 Not Found"
+11:57:24 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/maya?version=0.6.1 "HTTP/1.1 200 OK"
+11:57:29 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/maya "HTTP/1.1 200 OK"
+11:57:31 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/maya?version=0.6.1 "HTTP/1.1 500 Internal Server Error"
+11:57:31 [INFO]   ✅ Method Observatory: ok (14.3s, methods=103)
+11:57:31 [INFO]   ⏱️  Avg: 31.6s/pkg, ETA: 2 min remaining
+11:57:31 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:57:31 [INFO] [143/145] pypi/nox@2026.4.10  (stratum=low-fanin, fan_in=56)
+11:57:31 [INFO] ═════════════════════════════════════════════════════════════════
+11:57:31 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=nox&limit=50 "HTTP/1.1 200 OK"
+11:57:37 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/nox/2026.4.10 "HTTP/1.1 200 OK"
+11:57:37 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/nox/2026.4.10 "HTTP/1.1 200 OK"
+11:57:37 [INFO]   ✅ Dep Observatory: ok (6.1s, global_fan_in=56)
+11:57:38 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/nox "HTTP/1.1 404 Not Found"
+11:57:45 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/nox?version=2026.4.10 "HTTP/1.1 200 OK"
+11:57:49 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/nox "HTTP/1.1 200 OK"
+11:57:50 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/nox?version=2026.4.10 "HTTP/1.1 500 Internal Server Error"
+11:57:50 [INFO]   ✅ Method Observatory: ok (12.3s, methods=278)
+11:57:50 [INFO]   ⏱️  Avg: 31.5s/pkg, ETA: 1 min remaining
+11:57:50 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:57:50 [INFO] [144/145] pypi/huey@3.0.0  (stratum=low-fanin, fan_in=52)
+11:57:50 [INFO] ═════════════════════════════════════════════════════════════════
+11:57:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=huey&limit=50 "HTTP/1.1 200 OK"
+11:57:53 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/huey/3.0.0 "HTTP/1.1 200 OK"
+11:57:53 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/huey/3.0.0 "HTTP/1.1 200 OK"
+11:57:53 [INFO]   ✅ Dep Observatory: ok (1.8s, global_fan_in=52)
+11:57:54 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/huey "HTTP/1.1 404 Not Found"
+11:58:00 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/huey?version=3.0.0 "HTTP/1.1 200 OK"
+11:58:04 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/huey "HTTP/1.1 200 OK"
+11:58:06 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/huey?version=3.0.0 "HTTP/1.1 500 Internal Server Error"
+11:58:06 [INFO]   ✅ Method Observatory: ok (12.1s, methods=553)
+11:58:06 [INFO]   ⏱️  Avg: 31.4s/pkg, ETA: 1 min remaining
+11:58:06 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:58:06 [INFO] [145/145] pypi/respx@0.23.1  (stratum=low-fanin, fan_in=47)
+11:58:06 [INFO] ═════════════════════════════════════════════════════════════════
+11:58:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=respx&limit=50 "HTTP/1.1 200 OK"
+11:58:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/respx/0.23.1 "HTTP/1.1 200 OK"
+11:58:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/respx/0.23.1 "HTTP/1.1 200 OK"
+11:58:10 [INFO]   ✅ Dep Observatory: ok (3.6s, global_fan_in=47)
+11:58:11 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/respx "HTTP/1.1 404 Not Found"
+11:58:21 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/respx?version=0.23.1 "HTTP/1.1 200 OK"
+11:58:26 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/respx "HTTP/1.1 200 OK"
+11:58:27 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/respx?version=0.23.1 "HTTP/1.1 500 Internal Server Error"
+11:58:27 [INFO]   ✅ Method Observatory: ok (16.0s, methods=241)
+11:58:27 [INFO]   ⏱️  Avg: 31.3s/pkg, ETA: 0 min remaining
+11:58:27 [INFO] 
+═════════════════════════════════════════════════════════════════
+11:58:27 [INFO] INGESTION COMPLETE
+11:58:27 [INFO] ═════════════════════════════════════════════════════════════════
+11:58:27 [INFO]   Total packages:       145
+11:58:27 [INFO]   Dep Observatory:      112 ok, 8 failed, 25 skipped
+11:58:27 [INFO]   Method Observatory:   124 ok, 2 failed, 19 skipped
+11:58:27 [INFO]   Total time:           4542s (75.7 min)
+11:58:27 [INFO]   Ingestion log:        /Users/fabiangonzalez/Documents/OSCAR/oscar-research-data-icse/analysis/logs/ingestion_20260514_115827.json
+11:58:27 [WARNING] 
+⚠️  10 failures detected. Review the log and re-run with --skip-existing to retry.

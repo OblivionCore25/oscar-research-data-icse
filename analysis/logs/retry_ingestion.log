@@ -1,0 +1,1360 @@
+12:49:24 [INFO] Loaded 195 packages from /Users/fabiangonzalez/Documents/OSCAR/oscar-research-data-icse/corpus/corpus-definition.json
+12:49:24 [INFO]   After removing inherited: 145 packages
+12:49:24 [INFO]   Stratum 'high-fanin': 45 packages
+12:49:24 [INFO]   Stratum 'low-fanin': 50 packages
+12:49:24 [INFO]   Stratum 'medium-fanin': 50 packages
+12:49:24 [INFO] HTTP Request: GET http://127.0.0.1:8000/health "HTTP/1.1 200 OK"
+12:49:24 [INFO] ✅ Dependency Observatory connected
+12:49:24 [INFO] HTTP Request: GET http://127.0.0.1:8001/health "HTTP/1.1 200 OK"
+12:49:24 [INFO] ✅ Method Observatory connected
+12:49:24 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:49:24 [INFO] [1/145] npm/tslib@2.8.1  (stratum=high-fanin, fan_in=1464301)
+12:49:24 [INFO] ═════════════════════════════════════════════════════════════════
+12:49:26 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=tslib&limit=50 "HTTP/1.1 200 OK"
+12:49:26 [INFO]   ⏭️  Dep Observatory: already ingested
+12:49:43 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/npm/tslib "HTTP/1.1 200 OK"
+12:49:47 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tslib "HTTP/1.1 200 OK"
+12:49:48 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/npm/tslib "HTTP/1.1 500 Internal Server Error"
+12:49:48 [INFO]   ✅ Method Observatory: ok (12.4s, methods=359)
+12:49:48 [INFO]   ⏱️  Avg: 24.5s/pkg, ETA: 59 min remaining
+12:49:48 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:49:48 [INFO] [2/145] npm/safe-buffer@5.2.1  (stratum=high-fanin, fan_in=819998)
+12:49:48 [INFO] ═════════════════════════════════════════════════════════════════
+12:49:50 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=safe-buffer&limit=50 "HTTP/1.1 200 OK"
+12:49:50 [INFO]   ⏭️  Dep Observatory: already ingested
+12:49:52 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/safe-buffer "HTTP/1.1 200 OK"
+12:49:52 [INFO]   ⏭️  Method Observatory: already ingested
+12:49:52 [INFO]   ⏱️  Avg: 14.4s/pkg, ETA: 34 min remaining
+12:49:52 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:49:52 [INFO] [3/145] npm/wrappy@1.0.2  (stratum=high-fanin, fan_in=808396)
+12:49:52 [INFO] ═════════════════════════════════════════════════════════════════
+12:49:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=wrappy&limit=50 "HTTP/1.1 200 OK"
+12:50:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/wrappy/1.0.2 "HTTP/1.1 200 OK"
+12:50:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/wrappy/1.0.2 "HTTP/1.1 200 OK"
+12:50:11 [INFO]   ✅ Dep Observatory: ok (16.4s, global_fan_in=808772)
+12:50:16 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/wrappy "HTTP/1.1 200 OK"
+12:50:16 [INFO]   ⏭️  Method Observatory: already ingested
+12:50:16 [INFO]   ⏱️  Avg: 17.6s/pkg, ETA: 42 min remaining
+12:50:16 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:50:16 [INFO] [4/145] npm/graceful-fs@4.2.11  (stratum=high-fanin, fan_in=786698)
+12:50:16 [INFO] ═════════════════════════════════════════════════════════════════
+12:50:18 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=graceful-fs&limit=50 "HTTP/1.1 200 OK"
+12:50:18 [INFO]   ⏭️  Dep Observatory: already ingested
+12:50:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/graceful-fs "HTTP/1.1 200 OK"
+12:50:21 [INFO]   ⏭️  Method Observatory: already ingested
+12:50:21 [INFO]   ⏱️  Avg: 14.3s/pkg, ETA: 34 min remaining
+12:50:21 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:50:21 [INFO] [5/145] npm/once@1.4.0  (stratum=high-fanin, fan_in=783369)
+12:50:21 [INFO] ═════════════════════════════════════════════════════════════════
+12:50:23 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=once&limit=50 "HTTP/1.1 200 OK"
+12:50:23 [INFO]   ⏭️  Dep Observatory: already ingested
+12:50:25 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/once "HTTP/1.1 200 OK"
+12:50:25 [INFO]   ⏭️  Method Observatory: already ingested
+12:50:25 [INFO]   ⏱️  Avg: 12.3s/pkg, ETA: 29 min remaining
+12:50:25 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:50:25 [INFO] [6/145] npm/minimist@1.2.8  (stratum=high-fanin, fan_in=580640)
+12:50:25 [INFO] ═════════════════════════════════════════════════════════════════
+12:50:27 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=minimist&limit=50 "HTTP/1.1 200 OK"
+12:50:45 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/minimist/1.2.8 "HTTP/1.1 200 OK"
+12:50:45 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/minimist/1.2.8 "HTTP/1.1 200 OK"
+12:50:45 [INFO]   ✅ Dep Observatory: ok (18.5s, global_fan_in=580837)
+12:50:48 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/minimist "HTTP/1.1 200 OK"
+12:50:48 [INFO]   ⏭️  Method Observatory: already ingested
+12:50:48 [INFO]   ⏱️  Avg: 14.1s/pkg, ETA: 33 min remaining
+12:50:48 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:50:48 [INFO] [7/145] npm/inflight@1.0.6  (stratum=high-fanin, fan_in=556921)
+12:50:48 [INFO] ═════════════════════════════════════════════════════════════════
+12:50:50 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=inflight&limit=50 "HTTP/1.1 200 OK"
+12:50:50 [INFO]   ⏭️  Dep Observatory: already ingested
+12:50:52 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/inflight "HTTP/1.1 200 OK"
+12:50:52 [INFO]   ⏭️  Method Observatory: already ingested
+12:50:52 [INFO]   ⏱️  Avg: 12.7s/pkg, ETA: 29 min remaining
+12:50:52 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:50:52 [INFO] [8/145] npm/resolve@1.22.12  (stratum=high-fanin, fan_in=406288)
+12:50:52 [INFO] ═════════════════════════════════════════════════════════════════
+12:50:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=resolve&limit=50 "HTTP/1.1 200 OK"
+12:50:54 [INFO]   ⏭️  Dep Observatory: already ingested
+12:50:57 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/resolve "HTTP/1.1 200 OK"
+12:50:57 [INFO]   ⏭️  Method Observatory: already ingested
+12:50:57 [INFO]   ⏱️  Avg: 11.6s/pkg, ETA: 27 min remaining
+12:50:57 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:50:57 [INFO] [9/145] npm/string_decoder@1.3.0  (stratum=high-fanin, fan_in=360548)
+12:50:57 [INFO] ═════════════════════════════════════════════════════════════════
+12:50:59 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=string_decoder&limit=50 "HTTP/1.1 200 OK"
+12:50:59 [INFO]   ⏭️  Dep Observatory: already ingested
+12:51:01 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/string_decoder "HTTP/1.1 200 OK"
+12:51:01 [INFO]   ⏭️  Method Observatory: already ingested
+12:51:01 [INFO]   ⏱️  Avg: 10.8s/pkg, ETA: 25 min remaining
+12:51:01 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:51:01 [INFO] [10/145] npm/isarray@2.0.5  (stratum=high-fanin, fan_in=329155)
+12:51:01 [INFO] ═════════════════════════════════════════════════════════════════
+12:51:03 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=isarray&limit=50 "HTTP/1.1 200 OK"
+12:51:03 [INFO]   ⏭️  Dep Observatory: already ingested
+12:51:05 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/isarray "HTTP/1.1 200 OK"
+12:51:05 [INFO]   ⏭️  Method Observatory: already ingested
+12:51:05 [INFO]   ⏱️  Avg: 10.2s/pkg, ETA: 23 min remaining
+12:51:05 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:51:05 [INFO] [11/145] npm/cross-spawn@7.0.6  (stratum=high-fanin, fan_in=306942)
+12:51:05 [INFO] ═════════════════════════════════════════════════════════════════
+12:51:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=cross-spawn&limit=50 "HTTP/1.1 200 OK"
+12:51:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/cross-spawn/7.0.6 "HTTP/1.1 200 OK"
+12:51:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/cross-spawn/7.0.6 "HTTP/1.1 200 OK"
+12:51:25 [INFO]   ✅ Dep Observatory: ok (17.3s, global_fan_in=307315)
+12:51:29 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/cross-spawn "HTTP/1.1 200 OK"
+12:51:29 [INFO]   ⏭️  Method Observatory: already ingested
+12:51:29 [INFO]   ⏱️  Avg: 11.4s/pkg, ETA: 25 min remaining
+12:51:29 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:51:29 [INFO] [12/145] npm/escalade@3.2.0  (stratum=high-fanin, fan_in=305209)
+12:51:29 [INFO] ═════════════════════════════════════════════════════════════════
+12:51:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=escalade&limit=50 "HTTP/1.1 200 OK"
+12:51:30 [INFO]   ⏭️  Dep Observatory: already ingested
+12:51:33 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/escalade "HTTP/1.1 200 OK"
+12:51:33 [INFO]   ⏭️  Method Observatory: already ingested
+12:51:33 [INFO]   ⏱️  Avg: 10.8s/pkg, ETA: 24 min remaining
+12:51:33 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:51:33 [INFO] [13/145] npm/require-directory@2.1.1  (stratum=high-fanin, fan_in=298624)
+12:51:33 [INFO] ═════════════════════════════════════════════════════════════════
+12:51:35 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=require-directory&limit=50 "HTTP/1.1 200 OK"
+12:51:35 [INFO]   ⏭️  Dep Observatory: already ingested
+12:51:38 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/require-directory "HTTP/1.1 200 OK"
+12:51:38 [INFO]   ⏭️  Method Observatory: already ingested
+12:51:38 [INFO]   ⏱️  Avg: 10.3s/pkg, ETA: 23 min remaining
+12:51:38 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:51:38 [INFO] [14/145] npm/is-number@7.0.0  (stratum=high-fanin, fan_in=298418)
+12:51:38 [INFO] ═════════════════════════════════════════════════════════════════
+12:51:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=is-number&limit=50 "HTTP/1.1 200 OK"
+12:51:40 [INFO]   ⏭️  Dep Observatory: already ingested
+12:51:42 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/is-number "HTTP/1.1 200 OK"
+12:51:42 [INFO]   ⏭️  Method Observatory: already ingested
+12:51:42 [INFO]   ⏱️  Avg: 9.9s/pkg, ETA: 22 min remaining
+12:51:42 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:51:42 [INFO] [15/145] npm/to-regex-range@5.0.1  (stratum=high-fanin, fan_in=295840)
+12:51:42 [INFO] ═════════════════════════════════════════════════════════════════
+12:51:44 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=to-regex-range&limit=50 "HTTP/1.1 200 OK"
+12:51:44 [INFO]   ⏭️  Dep Observatory: already ingested
+12:51:47 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/to-regex-range "HTTP/1.1 200 OK"
+12:51:47 [INFO]   ⏭️  Method Observatory: already ingested
+12:51:47 [INFO]   ⏱️  Avg: 9.5s/pkg, ETA: 21 min remaining
+12:51:47 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:51:47 [INFO] [16/145] npm/fill-range@7.1.1  (stratum=high-fanin, fan_in=293939)
+12:51:47 [INFO] ═════════════════════════════════════════════════════════════════
+12:51:49 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=fill-range&limit=50 "HTTP/1.1 200 OK"
+12:51:49 [INFO]   ⏭️  Dep Observatory: already ingested
+12:51:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/fill-range "HTTP/1.1 200 OK"
+12:51:51 [INFO]   ⏭️  Method Observatory: already ingested
+12:51:51 [INFO]   ⏱️  Avg: 9.2s/pkg, ETA: 20 min remaining
+12:51:51 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:51:51 [INFO] [17/145] npm/braces@3.0.3  (stratum=high-fanin, fan_in=292034)
+12:51:51 [INFO] ═════════════════════════════════════════════════════════════════
+12:51:53 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=braces&limit=50 "HTTP/1.1 200 OK"
+12:51:53 [INFO]   ⏭️  Dep Observatory: already ingested
+12:51:55 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/braces "HTTP/1.1 200 OK"
+12:51:55 [INFO]   ⏭️  Method Observatory: already ingested
+12:51:55 [INFO]   ⏱️  Avg: 8.9s/pkg, ETA: 19 min remaining
+12:51:55 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:51:55 [INFO] [18/145] npm/get-caller-file@2.0.5  (stratum=high-fanin, fan_in=265954)
+12:51:55 [INFO] ═════════════════════════════════════════════════════════════════
+12:51:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=get-caller-file&limit=50 "HTTP/1.1 200 OK"
+12:51:57 [INFO]   ⏭️  Dep Observatory: already ingested
+12:51:59 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/get-caller-file "HTTP/1.1 200 OK"
+12:51:59 [INFO]   ⏭️  Method Observatory: already ingested
+12:51:59 [INFO]   ⏱️  Avg: 8.6s/pkg, ETA: 18 min remaining
+12:51:59 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:51:59 [INFO] [19/145] npm/kind-of@6.0.3  (stratum=high-fanin, fan_in=242279)
+12:51:59 [INFO] ═════════════════════════════════════════════════════════════════
+12:52:02 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=kind-of&limit=50 "HTTP/1.1 200 OK"
+12:52:02 [INFO]   ⏭️  Dep Observatory: already ingested
+12:52:04 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/kind-of "HTTP/1.1 200 OK"
+12:52:04 [INFO]   ⏭️  Method Observatory: already ingested
+12:52:04 [INFO]   ⏱️  Avg: 8.5s/pkg, ETA: 18 min remaining
+12:52:04 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:52:04 [INFO] [20/145] npm/micromatch@4.0.8  (stratum=high-fanin, fan_in=223553)
+12:52:04 [INFO] ═════════════════════════════════════════════════════════════════
+12:52:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=micromatch&limit=50 "HTTP/1.1 200 OK"
+12:52:06 [INFO]   ⏭️  Dep Observatory: already ingested
+12:52:09 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/micromatch "HTTP/1.1 200 OK"
+12:52:09 [INFO]   ⏭️  Method Observatory: already ingested
+12:52:09 [INFO]   ⏱️  Avg: 8.3s/pkg, ETA: 17 min remaining
+12:52:09 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:52:09 [INFO] [21/145] npm/y18n@5.0.8  (stratum=high-fanin, fan_in=192093)
+12:52:09 [INFO] ═════════════════════════════════════════════════════════════════
+12:52:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=y18n&limit=50 "HTTP/1.1 200 OK"
+12:52:11 [INFO]   ⏭️  Dep Observatory: already ingested
+12:52:13 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/y18n "HTTP/1.1 200 OK"
+12:52:13 [INFO]   ⏭️  Method Observatory: already ingested
+12:52:13 [INFO]   ⏱️  Avg: 8.1s/pkg, ETA: 17 min remaining
+12:52:13 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:52:13 [INFO] [22/145] npm/async@3.2.6  (stratum=high-fanin, fan_in=186992)
+12:52:13 [INFO] ═════════════════════════════════════════════════════════════════
+12:52:15 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=async&limit=50 "HTTP/1.1 200 OK"
+12:52:15 [INFO]   ⏭️  Dep Observatory: already ingested
+12:52:18 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/async "HTTP/1.1 200 OK"
+12:52:18 [INFO]   ⏭️  Method Observatory: already ingested
+12:52:18 [INFO]   ⏱️  Avg: 7.9s/pkg, ETA: 16 min remaining
+12:52:18 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:52:18 [INFO] [23/145] npm/ansi-regex@6.2.2  (stratum=high-fanin, fan_in=179542)
+12:52:18 [INFO] ═════════════════════════════════════════════════════════════════
+12:52:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=ansi-regex&limit=50 "HTTP/1.1 200 OK"
+12:52:20 [INFO]   ⏭️  Dep Observatory: already ingested
+12:52:22 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ansi-regex "HTTP/1.1 200 OK"
+12:52:22 [INFO]   ⏭️  Method Observatory: already ingested
+12:52:22 [INFO]   ⏱️  Avg: 7.7s/pkg, ETA: 16 min remaining
+12:52:22 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:52:22 [INFO] [24/145] npm/bluebird@3.7.2  (stratum=high-fanin, fan_in=176070)
+12:52:22 [INFO] ═════════════════════════════════════════════════════════════════
+12:52:24 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=bluebird&limit=50 "HTTP/1.1 200 OK"
+12:52:24 [INFO]   ⏭️  Dep Observatory: already ingested
+12:52:27 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/bluebird "HTTP/1.1 200 OK"
+12:52:27 [INFO]   ⏭️  Method Observatory: already ingested
+12:52:27 [INFO]   ⏱️  Avg: 7.7s/pkg, ETA: 15 min remaining
+12:52:27 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:52:27 [INFO] [25/145] npm/strip-ansi@7.2.0  (stratum=high-fanin, fan_in=174716)
+12:52:27 [INFO] ═════════════════════════════════════════════════════════════════
+12:52:29 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=strip-ansi&limit=50 "HTTP/1.1 200 OK"
+12:52:29 [INFO]   ⏭️  Dep Observatory: already ingested
+12:52:32 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/strip-ansi "HTTP/1.1 200 OK"
+12:52:32 [INFO]   ⏭️  Method Observatory: already ingested
+12:52:32 [INFO]   ⏱️  Avg: 7.5s/pkg, ETA: 15 min remaining
+12:52:32 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:52:32 [INFO] [26/145] npm/moment@2.30.1  (stratum=high-fanin, fan_in=173672)
+12:52:32 [INFO] ═════════════════════════════════════════════════════════════════
+12:52:33 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=moment&limit=50 "HTTP/1.1 200 OK"
+12:52:33 [INFO]   ⏭️  Dep Observatory: already ingested
+12:52:38 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/moment "HTTP/1.1 200 OK"
+12:52:38 [INFO]   ⏭️  Method Observatory: already ingested
+12:52:38 [INFO]   ⏱️  Avg: 7.5s/pkg, ETA: 15 min remaining
+12:52:38 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:52:38 [INFO] [27/145] npm/fast-glob@3.3.3  (stratum=high-fanin, fan_in=170190)
+12:52:38 [INFO] ═════════════════════════════════════════════════════════════════
+12:52:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=fast-glob&limit=50 "HTTP/1.1 200 OK"
+12:52:40 [INFO]   ⏭️  Dep Observatory: already ingested
+12:52:43 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/fast-glob "HTTP/1.1 200 OK"
+12:52:43 [INFO]   ⏭️  Method Observatory: already ingested
+12:52:43 [INFO]   ⏱️  Avg: 7.4s/pkg, ETA: 14 min remaining
+12:52:43 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:52:43 [INFO] [28/145] npm/define-property@2.0.2  (stratum=high-fanin, fan_in=149407)
+12:52:43 [INFO] ═════════════════════════════════════════════════════════════════
+12:52:44 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=define-property&limit=50 "HTTP/1.1 200 OK"
+12:52:44 [INFO]   ⏭️  Dep Observatory: already ingested
+12:52:47 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/define-property "HTTP/1.1 200 OK"
+12:52:47 [INFO]   ⏭️  Method Observatory: already ingested
+12:52:47 [INFO]   ⏱️  Avg: 7.3s/pkg, ETA: 14 min remaining
+12:52:47 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:52:47 [INFO] [29/145] npm/picomatch@4.0.4  (stratum=high-fanin, fan_in=136575)
+12:52:47 [INFO] ═════════════════════════════════════════════════════════════════
+12:52:49 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=picomatch&limit=50 "HTTP/1.1 200 OK"
+12:52:49 [INFO]   ⏭️  Dep Observatory: already ingested
+12:52:55 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/picomatch "HTTP/1.1 200 OK"
+12:52:55 [INFO]   ⏭️  Method Observatory: already ingested
+12:52:55 [INFO]   ⏱️  Avg: 7.3s/pkg, ETA: 14 min remaining
+12:52:55 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:52:55 [INFO] [30/145] npm/ansi-styles@6.2.3  (stratum=high-fanin, fan_in=113837)
+12:52:55 [INFO] ═════════════════════════════════════════════════════════════════
+12:52:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=ansi-styles&limit=50 "HTTP/1.1 200 OK"
+12:52:57 [INFO]   ⏭️  Dep Observatory: already ingested
+12:53:02 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ansi-styles "HTTP/1.1 200 OK"
+12:53:02 [INFO]   ⏭️  Method Observatory: already ingested
+12:53:02 [INFO]   ⏱️  Avg: 7.3s/pkg, ETA: 14 min remaining
+12:53:02 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:53:02 [INFO] [31/145] pypi/typing-extensions@4.15.0  (stratum=high-fanin, fan_in=249410)
+12:53:02 [INFO] ═════════════════════════════════════════════════════════════════
+12:53:03 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=typing-extensions&limit=50 "HTTP/1.1 200 OK"
+12:53:04 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/typing-extensions/4.15.0 "HTTP/1.1 200 OK"
+12:53:04 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/typing-extensions/4.15.0 "HTTP/1.1 200 OK"
+12:53:04 [INFO]   ✅ Dep Observatory: ok (1.2s, global_fan_in=250077)
+12:53:07 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/typing-extensions "HTTP/1.1 200 OK"
+12:53:07 [INFO]   ⏭️  Method Observatory: already ingested
+12:53:07 [INFO]   ⏱️  Avg: 7.2s/pkg, ETA: 14 min remaining
+12:53:07 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:53:07 [INFO] [32/145] pypi/python-dateutil@2.9.0.post0  (stratum=high-fanin, fan_in=148444)
+12:53:07 [INFO] ═════════════════════════════════════════════════════════════════
+12:53:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=python-dateutil&limit=50 "HTTP/1.1 200 OK"
+12:53:08 [INFO]   ⏭️  Dep Observatory: already ingested
+12:53:11 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/python-dateutil "HTTP/1.1 200 OK"
+12:53:11 [INFO]   ⏭️  Method Observatory: already ingested
+12:53:11 [INFO]   ⏱️  Avg: 7.1s/pkg, ETA: 13 min remaining
+12:53:11 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:53:11 [INFO] [33/145] pypi/numpy@2.4.4  (stratum=high-fanin, fan_in=144500)
+12:53:11 [INFO] ═════════════════════════════════════════════════════════════════
+12:53:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=numpy&limit=50 "HTTP/1.1 200 OK"
+12:53:12 [INFO]   ⏭️  Dep Observatory: already ingested
+12:53:17 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/numpy "HTTP/1.1 200 OK"
+12:53:17 [INFO]   ⏭️  Method Observatory: already ingested
+12:53:17 [INFO]   ⏱️  Avg: 7.1s/pkg, ETA: 13 min remaining
+12:53:17 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:53:17 [INFO] [34/145] pypi/packaging@26.2.0  (stratum=high-fanin, fan_in=139891)
+12:53:17 [INFO] ═════════════════════════════════════════════════════════════════
+12:53:18 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=packaging&limit=50 "HTTP/1.1 200 OK"
+12:53:19 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/packaging/26.2.0 "HTTP/1.1 500 Internal Server Error"
+12:53:19 [WARNING]   ❌ Dep Observatory: error_500 (0.8s)
+12:53:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/packaging "HTTP/1.1 200 OK"
+12:53:21 [INFO]   ⏭️  Method Observatory: already ingested
+12:53:21 [INFO]   ⏱️  Avg: 7.0s/pkg, ETA: 13 min remaining
+12:53:21 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:53:21 [INFO] [35/145] pypi/pyyaml@6.0.3  (stratum=high-fanin, fan_in=106829)
+12:53:21 [INFO] ═════════════════════════════════════════════════════════════════
+12:53:22 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=pyyaml&limit=50 "HTTP/1.1 200 OK"
+12:53:23 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/pyyaml/6.0.3 "HTTP/1.1 500 Internal Server Error"
+12:53:23 [WARNING]   ❌ Dep Observatory: error_500 (0.9s)
+12:53:26 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pyyaml "HTTP/1.1 200 OK"
+12:53:26 [INFO]   ⏭️  Method Observatory: already ingested
+12:53:26 [INFO]   ⏱️  Avg: 6.9s/pkg, ETA: 13 min remaining
+12:53:26 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:53:26 [INFO] [36/145] pypi/pygments@2.20.0  (stratum=high-fanin, fan_in=104216)
+12:53:26 [INFO] ═════════════════════════════════════════════════════════════════
+12:53:27 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=pygments&limit=50 "HTTP/1.1 200 OK"
+12:53:28 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/pygments/2.20.0 "HTTP/1.1 500 Internal Server Error"
+12:53:28 [WARNING]   ❌ Dep Observatory: error_500 (0.8s)
+12:53:31 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pygments "HTTP/1.1 200 OK"
+12:53:31 [INFO]   ⏭️  Method Observatory: already ingested
+12:53:31 [INFO]   ⏱️  Avg: 6.9s/pkg, ETA: 12 min remaining
+12:53:31 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:53:31 [INFO] [37/145] pypi/attrs@26.1.0  (stratum=high-fanin, fan_in=94146)
+12:53:31 [INFO] ═════════════════════════════════════════════════════════════════
+12:53:32 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=attrs&limit=50 "HTTP/1.1 200 OK"
+12:53:32 [INFO]   ⏭️  Dep Observatory: already ingested
+12:53:34 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/attrs "HTTP/1.1 200 OK"
+12:53:34 [INFO]   ⏭️  Method Observatory: already ingested
+12:53:34 [INFO]   ⏱️  Avg: 6.8s/pkg, ETA: 12 min remaining
+12:53:34 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:53:34 [INFO] [38/145] pypi/pillow@12.2.0  (stratum=high-fanin, fan_in=80422)
+12:53:34 [INFO] ═════════════════════════════════════════════════════════════════
+12:53:35 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=pillow&limit=50 "HTTP/1.1 200 OK"
+12:53:36 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/pillow/12.2.0 "HTTP/1.1 200 OK"
+12:53:36 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/pypi/pillow/12.2.0 "HTTP/1.1 200 OK"
+12:53:36 [INFO]   ✅ Dep Observatory: ok (1.4s, global_fan_in=80569)
+12:53:39 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pillow "HTTP/1.1 200 OK"
+12:53:39 [INFO]   ⏭️  Method Observatory: already ingested
+12:53:39 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 12 min remaining
+12:53:39 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:53:39 [INFO] [39/145] pypi/tqdm@4.67.3  (stratum=high-fanin, fan_in=71778)
+12:53:39 [INFO] ═════════════════════════════════════════════════════════════════
+12:53:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=tqdm&limit=50 "HTTP/1.1 200 OK"
+12:53:40 [INFO]   ⏭️  Dep Observatory: already ingested
+12:53:42 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tqdm "HTTP/1.1 200 OK"
+12:53:42 [INFO]   ⏭️  Method Observatory: already ingested
+12:53:42 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 12 min remaining
+12:53:42 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:53:42 [INFO] [40/145] pypi/zipp@3.23.1  (stratum=high-fanin, fan_in=70640)
+12:53:42 [INFO] ═════════════════════════════════════════════════════════════════
+12:53:43 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=zipp&limit=50 "HTTP/1.1 200 OK"
+12:53:43 [INFO]   ⏭️  Dep Observatory: already ingested
+12:53:46 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/zipp "HTTP/1.1 200 OK"
+12:53:46 [INFO]   ⏭️  Method Observatory: already ingested
+12:53:46 [INFO]   ⏱️  Avg: 6.5s/pkg, ETA: 11 min remaining
+12:53:46 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:53:46 [INFO] [41/145] pypi/pandas@3.0.3  (stratum=high-fanin, fan_in=68573)
+12:53:46 [INFO] ═════════════════════════════════════════════════════════════════
+12:53:46 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=pandas&limit=50 "HTTP/1.1 200 OK"
+12:53:46 [INFO]   ⏭️  Dep Observatory: already ingested
+12:53:55 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pandas "HTTP/1.1 200 OK"
+12:53:55 [INFO]   ⏭️  Method Observatory: already ingested
+12:53:55 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 11 min remaining
+12:53:55 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:53:55 [INFO] [42/145] pypi/scipy@1.17.1  (stratum=high-fanin, fan_in=66349)
+12:53:55 [INFO] ═════════════════════════════════════════════════════════════════
+12:53:56 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=scipy&limit=50 "HTTP/1.1 200 OK"
+12:53:56 [INFO]   ⏭️  Dep Observatory: already ingested
+12:54:02 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/scipy "HTTP/1.1 200 OK"
+12:54:02 [INFO]   ⏭️  Method Observatory: already ingested
+12:54:02 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 11 min remaining
+12:54:02 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:54:02 [INFO] [43/145] pypi/pyparsing@3.3.2  (stratum=high-fanin, fan_in=65989)
+12:54:02 [INFO] ═════════════════════════════════════════════════════════════════
+12:54:03 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=pyparsing&limit=50 "HTTP/1.1 200 OK"
+12:54:03 [INFO]   ⏭️  Dep Observatory: already ingested
+12:54:05 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pyparsing "HTTP/1.1 200 OK"
+12:54:05 [INFO]   ⏭️  Method Observatory: already ingested
+12:54:05 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 11 min remaining
+12:54:05 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:54:05 [INFO] [44/145] pypi/cryptography@48.0.0  (stratum=high-fanin, fan_in=62373)
+12:54:05 [INFO] ═════════════════════════════════════════════════════════════════
+12:54:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=cryptography&limit=50 "HTTP/1.1 200 OK"
+12:54:06 [INFO]   ⏭️  Dep Observatory: already ingested
+12:54:12 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/cryptography "HTTP/1.1 200 OK"
+12:54:12 [INFO]   ⏭️  Method Observatory: already ingested
+12:54:12 [INFO]   ⏱️  Avg: 6.5s/pkg, ETA: 11 min remaining
+12:54:12 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:54:12 [INFO] [45/145] pypi/tomli@2.4.1  (stratum=high-fanin, fan_in=51918)
+12:54:12 [INFO] ═════════════════════════════════════════════════════════════════
+12:54:13 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=tomli&limit=50 "HTTP/1.1 200 OK"
+12:54:13 [INFO]   ⏭️  Dep Observatory: already ingested
+12:54:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tomli "HTTP/1.1 200 OK"
+12:54:21 [INFO]   ⏭️  Method Observatory: already ingested
+12:54:21 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 11 min remaining
+12:54:21 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:54:21 [INFO] [46/145] npm/loglevel@1.9.2  (stratum=medium-fanin, fan_in=47636)
+12:54:21 [INFO] ═════════════════════════════════════════════════════════════════
+12:54:23 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=loglevel&limit=50 "HTTP/1.1 200 OK"
+12:54:23 [INFO]   ⏭️  Dep Observatory: already ingested
+12:54:31 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/loglevel "HTTP/1.1 200 OK"
+12:54:31 [INFO]   ⏭️  Method Observatory: already ingested
+12:54:31 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 11 min remaining
+12:54:31 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:54:31 [INFO] [47/145] npm/winston@3.19.0  (stratum=medium-fanin, fan_in=46562)
+12:54:31 [INFO] ═════════════════════════════════════════════════════════════════
+12:54:33 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=winston&limit=50 "HTTP/1.1 200 OK"
+12:54:33 [INFO]   ⏭️  Dep Observatory: already ingested
+12:54:43 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/winston "HTTP/1.1 200 OK"
+12:54:43 [INFO]   ⏭️  Method Observatory: already ingested
+12:54:43 [INFO]   ⏱️  Avg: 6.8s/pkg, ETA: 11 min remaining
+12:54:43 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:54:43 [INFO] [48/145] npm/jsonwebtoken@9.0.3  (stratum=medium-fanin, fan_in=44155)
+12:54:43 [INFO] ═════════════════════════════════════════════════════════════════
+12:54:45 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=jsonwebtoken&limit=50 "HTTP/1.1 200 OK"
+12:55:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/jsonwebtoken/9.0.3 "HTTP/1.1 200 OK"
+12:55:08 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/jsonwebtoken/9.0.3 "HTTP/1.1 200 OK"
+12:55:08 [INFO]   ✅ Dep Observatory: ok (22.9s, global_fan_in=44199)
+12:55:16 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/jsonwebtoken "HTTP/1.1 200 OK"
+12:55:16 [INFO]   ⏭️  Method Observatory: already ingested
+12:55:16 [INFO]   ⏱️  Avg: 7.3s/pkg, ETA: 12 min remaining
+12:55:16 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:55:16 [INFO] [49/145] npm/cheerio@1.2.0  (stratum=medium-fanin, fan_in=41499)
+12:55:16 [INFO] ═════════════════════════════════════════════════════════════════
+12:55:18 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=cheerio&limit=50 "HTTP/1.1 200 OK"
+12:55:18 [INFO]   ⏭️  Dep Observatory: already ingested
+12:55:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/cheerio "HTTP/1.1 200 OK"
+12:55:21 [INFO]   ⏭️  Method Observatory: already ingested
+12:55:21 [INFO]   ⏱️  Avg: 7.3s/pkg, ETA: 12 min remaining
+12:55:21 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:55:21 [INFO] [50/145] npm/node-fetch@3.3.2  (stratum=medium-fanin, fan_in=38599)
+12:55:21 [INFO] ═════════════════════════════════════════════════════════════════
+12:55:23 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=node-fetch&limit=50 "HTTP/1.1 200 OK"
+12:55:42 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/node-fetch/3.3.2 "HTTP/1.1 200 OK"
+12:55:42 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/node-fetch/3.3.2 "HTTP/1.1 200 OK"
+12:55:42 [INFO]   ✅ Dep Observatory: ok (19.6s, global_fan_in=38675)
+12:55:45 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/node-fetch "HTTP/1.1 200 OK"
+12:55:45 [INFO]   ⏭️  Method Observatory: already ingested
+12:55:45 [INFO]   ⏱️  Avg: 7.6s/pkg, ETA: 12 min remaining
+12:55:45 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:55:45 [INFO] [51/145] npm/prismjs@1.30.0  (stratum=medium-fanin, fan_in=34648)
+12:55:45 [INFO] ═════════════════════════════════════════════════════════════════
+12:55:47 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=prismjs&limit=50 "HTTP/1.1 200 OK"
+12:55:47 [INFO]   ⏭️  Dep Observatory: already ingested
+12:55:49 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/prismjs "HTTP/1.1 200 OK"
+12:55:49 [INFO]   ⏭️  Method Observatory: already ingested
+12:55:49 [INFO]   ⏱️  Avg: 7.6s/pkg, ETA: 12 min remaining
+12:55:49 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:55:49 [INFO] [52/145] npm/xml2js@0.6.2  (stratum=medium-fanin, fan_in=33533)
+12:55:49 [INFO] ═════════════════════════════════════════════════════════════════
+12:55:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=xml2js&limit=50 "HTTP/1.1 200 OK"
+12:55:51 [INFO]   ⏭️  Dep Observatory: already ingested
+12:55:54 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/xml2js "HTTP/1.1 200 OK"
+12:55:54 [INFO]   ⏭️  Method Observatory: already ingested
+12:55:54 [INFO]   ⏱️  Avg: 7.5s/pkg, ETA: 12 min remaining
+12:55:54 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:55:54 [INFO] [53/145] npm/chokidar@5.0.0  (stratum=medium-fanin, fan_in=32079)
+12:55:54 [INFO] ═════════════════════════════════════════════════════════════════
+12:55:55 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=chokidar&limit=50 "HTTP/1.1 200 OK"
+12:55:55 [INFO]   ⏭️  Dep Observatory: already ingested
+12:55:58 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/chokidar "HTTP/1.1 200 OK"
+12:55:58 [INFO]   ⏭️  Method Observatory: already ingested
+12:55:58 [INFO]   ⏱️  Avg: 7.4s/pkg, ETA: 11 min remaining
+12:55:58 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:55:58 [INFO] [54/145] npm/tmp@0.2.5  (stratum=medium-fanin, fan_in=31802)
+12:55:58 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:00 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=tmp&limit=50 "HTTP/1.1 200 OK"
+12:56:00 [INFO]   ⏭️  Dep Observatory: already ingested
+12:56:02 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tmp "HTTP/1.1 200 OK"
+12:56:02 [INFO]   ⏭️  Method Observatory: already ingested
+12:56:02 [INFO]   ⏱️  Avg: 7.4s/pkg, ETA: 11 min remaining
+12:56:02 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:56:02 [INFO] [55/145] npm/morgan@1.10.1  (stratum=medium-fanin, fan_in=30875)
+12:56:02 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:04 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=morgan&limit=50 "HTTP/1.1 200 OK"
+12:56:04 [INFO]   ⏭️  Dep Observatory: already ingested
+12:56:07 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/morgan "HTTP/1.1 200 OK"
+12:56:07 [INFO]   ⏭️  Method Observatory: already ingested
+12:56:07 [INFO]   ⏱️  Avg: 7.3s/pkg, ETA: 11 min remaining
+12:56:07 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:56:07 [INFO] [56/145] npm/dotenv@17.4.2  (stratum=medium-fanin, fan_in=19139)
+12:56:07 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:09 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=dotenv&limit=50 "HTTP/1.1 200 OK"
+12:56:09 [INFO]   ⏭️  Dep Observatory: already ingested
+12:56:11 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/dotenv "HTTP/1.1 200 OK"
+12:56:11 [INFO]   ⏭️  Method Observatory: already ingested
+12:56:11 [INFO]   ⏱️  Avg: 7.3s/pkg, ETA: 11 min remaining
+12:56:11 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:56:11 [INFO] [57/145] npm/ioredis@5.10.1  (stratum=medium-fanin, fan_in=17873)
+12:56:11 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:13 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=ioredis&limit=50 "HTTP/1.1 200 OK"
+12:56:13 [INFO]   ⏭️  Dep Observatory: already ingested
+12:56:16 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ioredis "HTTP/1.1 200 OK"
+12:56:16 [INFO]   ⏭️  Method Observatory: already ingested
+12:56:16 [INFO]   ⏱️  Avg: 7.2s/pkg, ETA: 11 min remaining
+12:56:16 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:56:16 [INFO] [58/145] npm/luxon@3.7.2  (stratum=medium-fanin, fan_in=16869)
+12:56:16 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:18 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=luxon&limit=50 "HTTP/1.1 200 OK"
+12:56:18 [INFO]   ⏭️  Dep Observatory: already ingested
+12:56:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/luxon "HTTP/1.1 200 OK"
+12:56:21 [INFO]   ⏭️  Method Observatory: already ingested
+12:56:21 [INFO]   ⏱️  Avg: 7.2s/pkg, ETA: 10 min remaining
+12:56:21 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:56:21 [INFO] [59/145] npm/tar@7.5.15  (stratum=medium-fanin, fan_in=15599)
+12:56:21 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:23 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=tar&limit=50 "HTTP/1.1 200 OK"
+12:56:23 [INFO]   ⏭️  Dep Observatory: already ingested
+12:56:26 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tar "HTTP/1.1 200 OK"
+12:56:26 [INFO]   ⏭️  Method Observatory: already ingested
+12:56:26 [INFO]   ⏱️  Avg: 7.2s/pkg, ETA: 10 min remaining
+12:56:26 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:56:26 [INFO] [60/145] npm/socket.io@4.8.3  (stratum=medium-fanin, fan_in=15112)
+12:56:26 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:27 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=socket.io&limit=50 "HTTP/1.1 200 OK"
+12:56:27 [INFO]   ⏭️  Dep Observatory: already ingested
+12:56:30 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/socket.io "HTTP/1.1 200 OK"
+12:56:30 [INFO]   ⏭️  Method Observatory: already ingested
+12:56:30 [INFO]   ⏱️  Avg: 7.1s/pkg, ETA: 10 min remaining
+12:56:30 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:56:30 [INFO] [61/145] npm/pg@8.20.0  (stratum=medium-fanin, fan_in=14558)
+12:56:30 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:32 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=pg&limit=50 "HTTP/1.1 200 OK"
+12:56:32 [INFO]   ⏭️  Dep Observatory: already ingested
+12:56:34 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pg "HTTP/1.1 200 OK"
+12:56:34 [INFO]   ⏭️  Method Observatory: already ingested
+12:56:34 [INFO]   ⏱️  Avg: 7.1s/pkg, ETA: 10 min remaining
+12:56:34 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:56:34 [INFO] [62/145] npm/markdown-it@14.1.1  (stratum=medium-fanin, fan_in=12227)
+12:56:34 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:36 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=markdown-it&limit=50 "HTTP/1.1 200 OK"
+12:56:36 [INFO]   ⏭️  Dep Observatory: already ingested
+12:56:38 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/markdown-it "HTTP/1.1 200 OK"
+12:56:38 [INFO]   ⏭️  Method Observatory: already ingested
+12:56:38 [INFO]   ⏱️  Avg: 7.0s/pkg, ETA: 10 min remaining
+12:56:38 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:56:38 [INFO] [63/145] npm/nanoid@5.1.11  (stratum=medium-fanin, fan_in=12174)
+12:56:38 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=nanoid&limit=50 "HTTP/1.1 200 OK"
+12:56:40 [INFO]   ⏭️  Dep Observatory: already ingested
+12:56:42 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/nanoid "HTTP/1.1 200 OK"
+12:56:42 [INFO]   ⏭️  Method Observatory: already ingested
+12:56:42 [INFO]   ⏱️  Avg: 7.0s/pkg, ETA: 10 min remaining
+12:56:42 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:56:42 [INFO] [64/145] npm/date-fns@4.1.0  (stratum=medium-fanin, fan_in=11405)
+12:56:42 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:45 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=date-fns&limit=50 "HTTP/1.1 200 OK"
+12:56:45 [INFO]   ⏭️  Dep Observatory: already ingested
+12:56:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/date-fns "HTTP/1.1 200 OK"
+12:56:51 [INFO]   ⏭️  Method Observatory: already ingested
+12:56:51 [INFO]   ⏱️  Avg: 7.0s/pkg, ETA: 9 min remaining
+12:56:51 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:56:51 [INFO] [65/145] npm/execa@9.6.1  (stratum=medium-fanin, fan_in=11320)
+12:56:51 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:53 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=execa&limit=50 "HTTP/1.1 200 OK"
+12:56:53 [INFO]   ⏭️  Dep Observatory: already ingested
+12:56:56 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/execa "HTTP/1.1 200 OK"
+12:56:56 [INFO]   ⏭️  Method Observatory: already ingested
+12:56:56 [INFO]   ⏱️  Avg: 7.0s/pkg, ETA: 9 min remaining
+12:56:56 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:56:56 [INFO] [66/145] npm/highlight.js@11.11.1  (stratum=medium-fanin, fan_in=10027)
+12:56:56 [INFO] ═════════════════════════════════════════════════════════════════
+12:56:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=highlight.js&limit=50 "HTTP/1.1 200 OK"
+12:56:57 [INFO]   ⏭️  Dep Observatory: already ingested
+12:57:00 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/highlight.js "HTTP/1.1 200 OK"
+12:57:00 [INFO]   ⏭️  Method Observatory: already ingested
+12:57:00 [INFO]   ⏱️  Avg: 6.9s/pkg, ETA: 9 min remaining
+12:57:00 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:57:00 [INFO] [67/145] npm/sharp@0.34.5  (stratum=medium-fanin, fan_in=9529)
+12:57:00 [INFO] ═════════════════════════════════════════════════════════════════
+12:57:02 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=sharp&limit=50 "HTTP/1.1 200 OK"
+12:57:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/sharp/0.34.5 "HTTP/1.1 200 OK"
+12:57:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/sharp/0.34.5 "HTTP/1.1 200 OK"
+12:57:20 [INFO]   ✅ Dep Observatory: ok (18.6s, global_fan_in=9592)
+12:57:26 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/sharp "HTTP/1.1 200 OK"
+12:57:26 [INFO]   ⏭️  Method Observatory: already ingested
+12:57:26 [INFO]   ⏱️  Avg: 7.2s/pkg, ETA: 9 min remaining
+12:57:26 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:57:26 [INFO] [68/145] npm/bunyan@1.8.15  (stratum=medium-fanin, fan_in=7634)
+12:57:26 [INFO] ═════════════════════════════════════════════════════════════════
+12:57:28 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=bunyan&limit=50 "HTTP/1.1 200 OK"
+12:57:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/bunyan/1.8.15 "HTTP/1.1 200 OK"
+12:57:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/bunyan/1.8.15 "HTTP/1.1 200 OK"
+12:57:51 [INFO]   ✅ Dep Observatory: ok (23.1s, global_fan_in=7635)
+12:57:55 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/bunyan "HTTP/1.1 200 OK"
+12:57:55 [INFO]   ⏭️  Method Observatory: already ingested
+12:57:55 [INFO]   ⏱️  Avg: 7.5s/pkg, ETA: 10 min remaining
+12:57:55 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:57:55 [INFO] [69/145] npm/pino@10.3.1  (stratum=medium-fanin, fan_in=6572)
+12:57:55 [INFO] ═════════════════════════════════════════════════════════════════
+12:57:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=pino&limit=50 "HTTP/1.1 200 OK"
+12:57:57 [INFO]   ⏭️  Dep Observatory: already ingested
+12:57:59 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pino "HTTP/1.1 200 OK"
+12:57:59 [INFO]   ⏭️  Method Observatory: already ingested
+12:57:59 [INFO]   ⏱️  Avg: 7.5s/pkg, ETA: 9 min remaining
+12:57:59 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:57:59 [INFO] [70/145] npm/mysql2@3.22.3  (stratum=medium-fanin, fan_in=5640)
+12:57:59 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:02 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=mysql2&limit=50 "HTTP/1.1 200 OK"
+12:58:02 [INFO]   ⏭️  Dep Observatory: already ingested
+12:58:04 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/mysql2 "HTTP/1.1 200 OK"
+12:58:04 [INFO]   ⏭️  Method Observatory: already ingested
+12:58:04 [INFO]   ⏱️  Avg: 7.4s/pkg, ETA: 9 min remaining
+12:58:04 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:58:04 [INFO] [71/145] npm/log4js@6.9.1  (stratum=medium-fanin, fan_in=5221)
+12:58:04 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=log4js&limit=50 "HTTP/1.1 200 OK"
+12:58:06 [INFO]   ⏭️  Dep Observatory: already ingested
+12:58:10 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/log4js "HTTP/1.1 200 OK"
+12:58:10 [INFO]   ⏭️  Method Observatory: already ingested
+12:58:10 [INFO]   ⏱️  Avg: 7.4s/pkg, ETA: 9 min remaining
+12:58:10 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:58:10 [INFO] [72/145] npm/better-sqlite3@12.10.0  (stratum=medium-fanin, fan_in=4935)
+12:58:10 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=better-sqlite3&limit=50 "HTTP/1.1 200 OK"
+12:58:12 [INFO]   ⏭️  Dep Observatory: already ingested
+12:58:15 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/better-sqlite3 "HTTP/1.1 200 OK"
+12:58:15 [INFO]   ⏭️  Method Observatory: already ingested
+12:58:15 [INFO]   ⏱️  Avg: 7.4s/pkg, ETA: 9 min remaining
+12:58:15 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:58:15 [INFO] [73/145] npm/ora@9.4.0  (stratum=medium-fanin, fan_in=4687)
+12:58:15 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:17 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=ora&limit=50 "HTTP/1.1 200 OK"
+12:58:17 [INFO]   ⏭️  Dep Observatory: already ingested
+12:58:19 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ora "HTTP/1.1 200 OK"
+12:58:19 [INFO]   ⏭️  Method Observatory: already ingested
+12:58:19 [INFO]   ⏱️  Avg: 7.3s/pkg, ETA: 9 min remaining
+12:58:19 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:58:19 [INFO] [74/145] npm/boxen@8.0.1  (stratum=medium-fanin, fan_in=4647)
+12:58:19 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:22 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=boxen&limit=50 "HTTP/1.1 200 OK"
+12:58:22 [INFO]   ⏭️  Dep Observatory: already ingested
+12:58:24 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/boxen "HTTP/1.1 200 OK"
+12:58:24 [INFO]   ⏭️  Method Observatory: already ingested
+12:58:24 [INFO]   ⏱️  Avg: 7.3s/pkg, ETA: 9 min remaining
+12:58:24 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:58:24 [INFO] [75/145] npm/rimraf@6.1.3  (stratum=medium-fanin, fan_in=4601)
+12:58:24 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:26 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=rimraf&limit=50 "HTTP/1.1 200 OK"
+12:58:26 [INFO]   ⏭️  Dep Observatory: already ingested
+12:58:29 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/rimraf "HTTP/1.1 200 OK"
+12:58:29 [INFO]   ⏭️  Method Observatory: already ingested
+12:58:29 [INFO]   ⏱️  Avg: 7.3s/pkg, ETA: 8 min remaining
+12:58:29 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:58:29 [INFO] [76/145] pypi/matplotlib@3.10.9  (stratum=medium-fanin, fan_in=49700)
+12:58:29 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=matplotlib&limit=50 "HTTP/1.1 200 OK"
+12:58:30 [INFO]   ⏭️  Dep Observatory: already ingested
+12:58:36 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/matplotlib "HTTP/1.1 200 OK"
+12:58:36 [INFO]   ⏭️  Method Observatory: already ingested
+12:58:36 [INFO]   ⏱️  Avg: 7.3s/pkg, ETA: 8 min remaining
+12:58:36 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:58:36 [INFO] [77/145] pypi/aiohttp@3.13.5  (stratum=medium-fanin, fan_in=36795)
+12:58:36 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:37 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=aiohttp&limit=50 "HTTP/1.1 200 OK"
+12:58:37 [INFO]   ⏭️  Dep Observatory: already ingested
+12:58:41 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/aiohttp "HTTP/1.1 200 OK"
+12:58:41 [INFO]   ⏭️  Method Observatory: already ingested
+12:58:41 [INFO]   ⏱️  Avg: 7.2s/pkg, ETA: 8 min remaining
+12:58:41 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:58:41 [INFO] [78/145] pypi/uvicorn@0.46.0  (stratum=medium-fanin, fan_in=36564)
+12:58:41 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:41 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=uvicorn&limit=50 "HTTP/1.1 200 OK"
+12:58:41 [INFO]   ⏭️  Dep Observatory: already ingested
+12:58:44 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/uvicorn "HTTP/1.1 200 OK"
+12:58:44 [INFO]   ⏭️  Method Observatory: already ingested
+12:58:44 [INFO]   ⏱️  Avg: 7.2s/pkg, ETA: 8 min remaining
+12:58:44 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:58:44 [INFO] [79/145] pypi/starlette@1.0.0  (stratum=medium-fanin, fan_in=36067)
+12:58:44 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:45 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=starlette&limit=50 "HTTP/1.1 200 OK"
+12:58:45 [INFO]   ⏭️  Dep Observatory: already ingested
+12:58:47 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/starlette "HTTP/1.1 200 OK"
+12:58:47 [INFO]   ⏭️  Method Observatory: already ingested
+12:58:47 [INFO]   ⏱️  Avg: 7.1s/pkg, ETA: 8 min remaining
+12:58:47 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:58:47 [INFO] [80/145] pypi/pydantic-settings@2.14.1  (stratum=medium-fanin, fan_in=31382)
+12:58:47 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:48 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=pydantic-settings&limit=50 "HTTP/1.1 200 OK"
+12:58:48 [INFO]   ⏭️  Dep Observatory: already ingested
+12:58:50 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pydantic-settings "HTTP/1.1 200 OK"
+12:58:50 [INFO]   ⏭️  Method Observatory: already ingested
+12:58:50 [INFO]   ⏱️  Avg: 7.1s/pkg, ETA: 8 min remaining
+12:58:50 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:58:50 [INFO] [81/145] pypi/beautifulsoup4@4.14.3  (stratum=medium-fanin, fan_in=29705)
+12:58:50 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=beautifulsoup4&limit=50 "HTTP/1.1 200 OK"
+12:58:51 [INFO]   ⏭️  Dep Observatory: already ingested
+12:58:57 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/beautifulsoup4 "HTTP/1.1 200 OK"
+12:58:57 [INFO]   ⏭️  Method Observatory: already ingested
+12:58:57 [INFO]   ⏱️  Avg: 7.1s/pkg, ETA: 8 min remaining
+12:58:57 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:58:57 [INFO] [82/145] pypi/scikit-learn@1.8.0  (stratum=medium-fanin, fan_in=28300)
+12:58:57 [INFO] ═════════════════════════════════════════════════════════════════
+12:58:58 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=scikit-learn&limit=50 "HTTP/1.1 200 OK"
+12:58:58 [INFO]   ⏭️  Dep Observatory: already ingested
+12:59:03 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/scikit-learn "HTTP/1.1 200 OK"
+12:59:03 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:03 [INFO]   ⏱️  Avg: 7.1s/pkg, ETA: 7 min remaining
+12:59:03 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:03 [INFO] [83/145] pypi/lxml@6.1.0  (stratum=medium-fanin, fan_in=22946)
+12:59:03 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:04 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=lxml&limit=50 "HTTP/1.1 200 OK"
+12:59:04 [INFO]   ⏭️  Dep Observatory: already ingested
+12:59:06 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/lxml "HTTP/1.1 200 OK"
+12:59:06 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:06 [INFO]   ⏱️  Avg: 7.0s/pkg, ETA: 7 min remaining
+12:59:06 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:06 [INFO] [84/145] pypi/tenacity@9.1.4  (stratum=medium-fanin, fan_in=20954)
+12:59:06 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=tenacity&limit=50 "HTTP/1.1 200 OK"
+12:59:07 [INFO]   ⏭️  Dep Observatory: already ingested
+12:59:10 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tenacity "HTTP/1.1 200 OK"
+12:59:10 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:10 [INFO]   ⏱️  Avg: 7.0s/pkg, ETA: 7 min remaining
+12:59:10 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:10 [INFO] [85/145] pypi/sqlalchemy@2.0.49  (stratum=medium-fanin, fan_in=20911)
+12:59:10 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=sqlalchemy&limit=50 "HTTP/1.1 200 OK"
+12:59:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/sqlalchemy/2.0.49 "HTTP/1.1 500 Internal Server Error"
+12:59:12 [WARNING]   ❌ Dep Observatory: error_500 (0.9s)
+12:59:17 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/sqlalchemy "HTTP/1.1 200 OK"
+12:59:17 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:17 [INFO]   ⏱️  Avg: 7.0s/pkg, ETA: 7 min remaining
+12:59:17 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:17 [INFO] [86/145] pypi/more-itertools@11.0.2  (stratum=medium-fanin, fan_in=19102)
+12:59:17 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:18 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=more-itertools&limit=50 "HTTP/1.1 200 OK"
+12:59:18 [INFO]   ⏭️  Dep Observatory: already ingested
+12:59:21 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/more-itertools "HTTP/1.1 200 OK"
+12:59:21 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:21 [INFO]   ⏱️  Avg: 6.9s/pkg, ETA: 7 min remaining
+12:59:21 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:21 [INFO] [87/145] pypi/wrapt@2.1.2  (stratum=medium-fanin, fan_in=18347)
+12:59:21 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:22 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=wrapt&limit=50 "HTTP/1.1 200 OK"
+12:59:22 [INFO]   ⏭️  Dep Observatory: already ingested
+12:59:24 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/wrapt "HTTP/1.1 200 OK"
+12:59:24 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:24 [INFO]   ⏱️  Avg: 6.9s/pkg, ETA: 7 min remaining
+12:59:24 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:24 [INFO] [88/145] pypi/toml@0.10.2  (stratum=medium-fanin, fan_in=14587)
+12:59:24 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=toml&limit=50 "HTTP/1.1 200 OK"
+12:59:25 [INFO]   ⏭️  Dep Observatory: already ingested
+12:59:27 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/toml "HTTP/1.1 200 OK"
+12:59:27 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:27 [INFO]   ⏱️  Avg: 6.9s/pkg, ETA: 7 min remaining
+12:59:27 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:27 [INFO] [89/145] pypi/cachetools@7.1.1  (stratum=medium-fanin, fan_in=14037)
+12:59:27 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:28 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=cachetools&limit=50 "HTTP/1.1 200 OK"
+12:59:28 [INFO]   ⏭️  Dep Observatory: already ingested
+12:59:30 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/cachetools "HTTP/1.1 200 OK"
+12:59:30 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:30 [INFO]   ⏱️  Avg: 6.8s/pkg, ETA: 6 min remaining
+12:59:30 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:30 [INFO] [90/145] pypi/tornado@6.5.5  (stratum=medium-fanin, fan_in=13770)
+12:59:30 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:31 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=tornado&limit=50 "HTTP/1.1 200 OK"
+12:59:31 [INFO]   ⏭️  Dep Observatory: already ingested
+12:59:34 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/tornado "HTTP/1.1 200 OK"
+12:59:34 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:34 [INFO]   ⏱️  Avg: 6.8s/pkg, ETA: 6 min remaining
+12:59:34 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:34 [INFO] [91/145] pypi/loguru@0.7.3  (stratum=medium-fanin, fan_in=11726)
+12:59:34 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:35 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=loguru&limit=50 "HTTP/1.1 200 OK"
+12:59:35 [INFO]   ⏭️  Dep Observatory: already ingested
+12:59:37 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/loguru "HTTP/1.1 200 OK"
+12:59:37 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:37 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 6 min remaining
+12:59:37 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:37 [INFO] [92/145] pypi/django@6.0.5  (stratum=medium-fanin, fan_in=10989)
+12:59:37 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=django&limit=50 "HTTP/1.1 200 OK"
+12:59:39 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/django/6.0.5 "HTTP/1.1 500 Internal Server Error"
+12:59:39 [WARNING]   ❌ Dep Observatory: error_500 (1.0s)
+12:59:44 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/django "HTTP/1.1 200 OK"
+12:59:44 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:44 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 6 min remaining
+12:59:44 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:44 [INFO] [93/145] pypi/seaborn@0.13.2  (stratum=medium-fanin, fan_in=10728)
+12:59:44 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:45 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=seaborn&limit=50 "HTTP/1.1 200 OK"
+12:59:45 [INFO]   ⏭️  Dep Observatory: already ingested
+12:59:52 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/seaborn "HTTP/1.1 200 OK"
+12:59:52 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:52 [INFO]   ⏱️  Avg: 6.8s/pkg, ETA: 6 min remaining
+12:59:52 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:52 [INFO] [94/145] pypi/deprecated@1.3.1  (stratum=medium-fanin, fan_in=9655)
+12:59:52 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:52 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=deprecated&limit=50 "HTTP/1.1 200 OK"
+12:59:53 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/deprecated/1.3.1 "HTTP/1.1 500 Internal Server Error"
+12:59:53 [WARNING]   ❌ Dep Observatory: error_500 (1.0s)
+12:59:56 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/deprecated "HTTP/1.1 200 OK"
+12:59:56 [INFO]   ⏭️  Method Observatory: already ingested
+12:59:56 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 6 min remaining
+12:59:56 [INFO] 
+═════════════════════════════════════════════════════════════════
+12:59:56 [INFO] [95/145] pypi/opencv-python@4.13.0.92  (stratum=medium-fanin, fan_in=8614)
+12:59:56 [INFO] ═════════════════════════════════════════════════════════════════
+12:59:57 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=opencv-python&limit=50 "HTTP/1.1 200 OK"
+12:59:57 [INFO]   ⏭️  Dep Observatory: already ingested
+13:00:00 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/opencv-python "HTTP/1.1 200 OK"
+13:00:00 [INFO]   ⏭️  Method Observatory: already ingested
+13:00:00 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 6 min remaining
+13:00:00 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:00:00 [INFO] [96/145] npm/undici@8.2.0  (stratum=low-fanin, fan_in=868)
+13:00:00 [INFO] ═════════════════════════════════════════════════════════════════
+13:00:02 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=undici&limit=50 "HTTP/1.1 200 OK"
+13:00:02 [INFO]   ⏭️  Dep Observatory: already ingested
+13:00:05 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/undici "HTTP/1.1 200 OK"
+13:00:05 [INFO]   ⏭️  Method Observatory: already ingested
+13:00:05 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 5 min remaining
+13:00:05 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:00:05 [INFO] [97/145] npm/neverthrow@8.2.0  (stratum=low-fanin, fan_in=812)
+13:00:05 [INFO] ═════════════════════════════════════════════════════════════════
+13:00:07 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=neverthrow&limit=50 "HTTP/1.1 200 OK"
+13:00:07 [INFO]   ⏭️  Dep Observatory: already ingested
+13:00:10 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/neverthrow "HTTP/1.1 200 OK"
+13:00:10 [INFO]   ⏭️  Method Observatory: already ingested
+13:00:10 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 5 min remaining
+13:00:10 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:00:10 [INFO] [98/145] npm/node-cron@4.2.1  (stratum=low-fanin, fan_in=727)
+13:00:10 [INFO] ═════════════════════════════════════════════════════════════════
+13:00:12 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=node-cron&limit=50 "HTTP/1.1 200 OK"
+13:00:12 [INFO]   ⏭️  Dep Observatory: already ingested
+13:00:14 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/node-cron "HTTP/1.1 200 OK"
+13:00:14 [INFO]   ⏭️  Method Observatory: already ingested
+13:00:14 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 5 min remaining
+13:00:14 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:00:14 [INFO] [99/145] npm/nitropack@2.13.4  (stratum=low-fanin, fan_in=660)
+13:00:14 [INFO] ═════════════════════════════════════════════════════════════════
+13:00:17 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=nitropack&limit=50 "HTTP/1.1 200 OK"
+13:00:17 [INFO]   ⏭️  Dep Observatory: already ingested
+13:00:20 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/nitropack "HTTP/1.1 200 OK"
+13:00:20 [INFO]   ⏭️  Method Observatory: already ingested
+13:00:20 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 5 min remaining
+13:00:20 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:00:20 [INFO] [100/145] npm/conf@15.1.0  (stratum=low-fanin, fan_in=649)
+13:00:20 [INFO] ═════════════════════════════════════════════════════════════════
+13:00:22 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=conf&limit=50 "HTTP/1.1 200 OK"
+13:00:22 [INFO]   ⏭️  Dep Observatory: already ingested
+13:00:24 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/conf "HTTP/1.1 200 OK"
+13:00:24 [INFO]   ⏭️  Method Observatory: already ingested
+13:00:24 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 5 min remaining
+13:00:24 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:00:24 [INFO] [101/145] npm/docx@9.6.1  (stratum=low-fanin, fan_in=470)
+13:00:24 [INFO] ═════════════════════════════════════════════════════════════════
+13:00:26 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=docx&limit=50 "HTTP/1.1 200 OK"
+13:00:26 [INFO]   ⏭️  Dep Observatory: already ingested
+13:00:29 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/docx "HTTP/1.1 200 OK"
+13:00:29 [INFO]   ⏭️  Method Observatory: already ingested
+13:00:29 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 5 min remaining
+13:00:29 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:00:29 [INFO] [102/145] npm/compromise@14.15.0  (stratum=low-fanin, fan_in=291)
+13:00:29 [INFO] ═════════════════════════════════════════════════════════════════
+13:00:31 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=compromise&limit=50 "HTTP/1.1 200 OK"
+13:00:31 [INFO]   ⏭️  Dep Observatory: already ingested
+13:00:37 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/compromise "HTTP/1.1 200 OK"
+13:00:37 [INFO]   ⏭️  Method Observatory: already ingested
+13:00:37 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 5 min remaining
+13:00:37 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:00:37 [INFO] [103/145] npm/unbuild@3.6.1  (stratum=low-fanin, fan_in=213)
+13:00:37 [INFO] ═════════════════════════════════════════════════════════════════
+13:00:39 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=unbuild&limit=50 "HTTP/1.1 200 OK"
+13:00:39 [INFO]   ⏭️  Dep Observatory: already ingested
+13:00:42 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/unbuild "HTTP/1.1 200 OK"
+13:00:42 [INFO]   ⏭️  Method Observatory: already ingested
+13:00:42 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 5 min remaining
+13:00:42 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:00:42 [INFO] [104/145] npm/pdfkit@0.18.0  (stratum=low-fanin, fan_in=200)
+13:00:42 [INFO] ═════════════════════════════════════════════════════════════════
+13:00:44 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=pdfkit&limit=50 "HTTP/1.1 200 OK"
+13:00:44 [INFO]   ⏭️  Dep Observatory: already ingested
+13:00:47 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pdfkit "HTTP/1.1 200 OK"
+13:00:47 [INFO]   ⏭️  Method Observatory: already ingested
+13:00:47 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 4 min remaining
+13:00:47 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:00:47 [INFO] [105/145] npm/natural@8.1.1  (stratum=low-fanin, fan_in=185)
+13:00:47 [INFO] ═════════════════════════════════════════════════════════════════
+13:00:49 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=natural&limit=50 "HTTP/1.1 200 OK"
+13:00:49 [INFO]   ⏭️  Dep Observatory: already ingested
+13:00:51 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/natural "HTTP/1.1 200 OK"
+13:00:51 [INFO]   ⏭️  Method Observatory: already ingested
+13:00:51 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 4 min remaining
+13:00:51 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:00:51 [INFO] [106/145] npm/ky@2.0.2  (stratum=low-fanin, fan_in=180)
+13:00:51 [INFO] ═════════════════════════════════════════════════════════════════
+13:00:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=ky&limit=50 "HTTP/1.1 200 OK"
+13:00:54 [INFO]   ⏭️  Dep Observatory: already ingested
+13:00:57 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ky "HTTP/1.1 200 OK"
+13:00:57 [INFO]   ⏭️  Method Observatory: already ingested
+13:00:57 [INFO]   ⏱️  Avg: 6.5s/pkg, ETA: 4 min remaining
+13:00:57 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:00:57 [INFO] [107/145] npm/dts-bundle-generator@9.5.1  (stratum=low-fanin, fan_in=173)
+13:00:57 [INFO] ═════════════════════════════════════════════════════════════════
+13:00:59 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=dts-bundle-generator&limit=50 "HTTP/1.1 200 OK"
+13:00:59 [INFO]   ⏭️  Dep Observatory: already ingested
+13:01:02 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/dts-bundle-generator "HTTP/1.1 200 OK"
+13:01:02 [INFO]   ⏭️  Method Observatory: already ingested
+13:01:02 [INFO]   ⏱️  Avg: 6.5s/pkg, ETA: 4 min remaining
+13:01:02 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:01:02 [INFO] [108/145] npm/xlsx-populate@1.21.0  (stratum=low-fanin, fan_in=127)
+13:01:02 [INFO] ═════════════════════════════════════════════════════════════════
+13:01:04 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=xlsx-populate&limit=50 "HTTP/1.1 200 OK"
+13:01:04 [INFO]   ⏭️  Dep Observatory: already ingested
+13:01:09 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/xlsx-populate "HTTP/1.1 200 OK"
+13:01:09 [INFO]   ⏭️  Method Observatory: already ingested
+13:01:09 [INFO]   ⏱️  Avg: 6.5s/pkg, ETA: 4 min remaining
+13:01:09 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:01:09 [INFO] [109/145] npm/valtio@2.3.2  (stratum=low-fanin, fan_in=127)
+13:01:09 [INFO] ═════════════════════════════════════════════════════════════════
+13:01:11 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=valtio&limit=50 "HTTP/1.1 200 OK"
+13:01:11 [INFO]   ⏭️  Dep Observatory: already ingested
+13:01:14 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/valtio "HTTP/1.1 200 OK"
+13:01:14 [INFO]   ⏭️  Method Observatory: already ingested
+13:01:14 [INFO]   ⏱️  Avg: 6.5s/pkg, ETA: 4 min remaining
+13:01:14 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:01:14 [INFO] [110/145] npm/h3@2.0.1-rc.22  (stratum=low-fanin, fan_in=109)
+13:01:14 [INFO] ═════════════════════════════════════════════════════════════════
+13:01:16 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=h3&limit=50 "HTTP/1.1 200 OK"
+13:01:16 [INFO]   ⏭️  Dep Observatory: already ingested
+13:01:19 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/h3 "HTTP/1.1 200 OK"
+13:01:19 [INFO]   ⏭️  Method Observatory: already ingested
+13:01:19 [INFO]   ⏱️  Avg: 6.5s/pkg, ETA: 4 min remaining
+13:01:19 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:01:19 [INFO] [111/145] npm/configstore@8.0.0  (stratum=low-fanin, fan_in=92)
+13:01:19 [INFO] ═════════════════════════════════════════════════════════════════
+13:01:21 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=configstore&limit=50 "HTTP/1.1 200 OK"
+13:01:21 [INFO]   ⏭️  Dep Observatory: already ingested
+13:01:23 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/configstore "HTTP/1.1 200 OK"
+13:01:23 [INFO]   ⏭️  Method Observatory: already ingested
+13:01:23 [INFO]   ⏱️  Avg: 6.5s/pkg, ETA: 4 min remaining
+13:01:23 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:01:23 [INFO] [112/145] npm/sentiment@5.0.2  (stratum=low-fanin, fan_in=86)
+13:01:23 [INFO] ═════════════════════════════════════════════════════════════════
+13:01:26 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=sentiment&limit=50 "HTTP/1.1 200 OK"
+13:01:26 [INFO]   ⏭️  Dep Observatory: already ingested
+13:01:28 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/sentiment "HTTP/1.1 200 OK"
+13:01:28 [INFO]   ⏭️  Method Observatory: already ingested
+13:01:28 [INFO]   ⏱️  Avg: 6.5s/pkg, ETA: 4 min remaining
+13:01:28 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:01:28 [INFO] [113/145] npm/limiter@3.0.0  (stratum=low-fanin, fan_in=85)
+13:01:28 [INFO] ═════════════════════════════════════════════════════════════════
+13:01:30 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=limiter&limit=50 "HTTP/1.1 200 OK"
+13:01:30 [INFO]   ⏭️  Dep Observatory: already ingested
+13:01:32 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/limiter "HTTP/1.1 200 OK"
+13:01:32 [INFO]   ⏭️  Method Observatory: already ingested
+13:01:32 [INFO]   ⏱️  Avg: 6.4s/pkg, ETA: 3 min remaining
+13:01:32 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:01:32 [INFO] [114/145] npm/worktop@0.7.3  (stratum=low-fanin, fan_in=65)
+13:01:32 [INFO] ═════════════════════════════════════════════════════════════════
+13:01:34 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=worktop&limit=50 "HTTP/1.1 200 OK"
+13:01:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/worktop/0.7.3 "HTTP/1.1 200 OK"
+13:01:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/worktop/0.7.3 "HTTP/1.1 200 OK"
+13:01:54 [INFO]   ✅ Dep Observatory: ok (19.8s, global_fan_in=65)
+13:02:01 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/worktop "HTTP/1.1 200 OK"
+13:02:01 [INFO]   ⏭️  Method Observatory: already ingested
+13:02:01 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 3 min remaining
+13:02:01 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:02:01 [INFO] [115/145] npm/itty-router@5.0.23  (stratum=low-fanin, fan_in=61)
+13:02:01 [INFO] ═════════════════════════════════════════════════════════════════
+13:02:03 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=itty-router&limit=50 "HTTP/1.1 200 OK"
+13:02:03 [INFO]   ⏭️  Dep Observatory: already ingested
+13:02:08 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/itty-router "HTTP/1.1 200 OK"
+13:02:08 [INFO]   ⏭️  Method Observatory: already ingested
+13:02:08 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 3 min remaining
+13:02:08 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:02:08 [INFO] [116/145] npm/p-throttle@8.1.0  (stratum=low-fanin, fan_in=59)
+13:02:08 [INFO] ═════════════════════════════════════════════════════════════════
+13:02:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=p-throttle&limit=50 "HTTP/1.1 200 OK"
+13:02:10 [INFO]   ⏭️  Dep Observatory: already ingested
+13:02:13 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/p-throttle "HTTP/1.1 200 OK"
+13:02:13 [INFO]   ⏭️  Method Observatory: already ingested
+13:02:13 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 3 min remaining
+13:02:13 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:02:13 [INFO] [117/145] npm/effector@23.4.4  (stratum=low-fanin, fan_in=42)
+13:02:13 [INFO] ═════════════════════════════════════════════════════════════════
+13:02:15 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=effector&limit=50 "HTTP/1.1 200 OK"
+13:02:15 [INFO]   ⏭️  Dep Observatory: already ingested
+13:02:18 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/effector "HTTP/1.1 200 OK"
+13:02:18 [INFO]   ⏭️  Method Observatory: already ingested
+13:02:18 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 3 min remaining
+13:02:18 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:02:18 [INFO] [118/145] npm/pkgroll@2.27.0  (stratum=low-fanin, fan_in=34)
+13:02:18 [INFO] ═════════════════════════════════════════════════════════════════
+13:02:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=pkgroll&limit=50 "HTTP/1.1 200 OK"
+13:02:20 [INFO]   ⏭️  Dep Observatory: already ingested
+13:02:22 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/pkgroll "HTTP/1.1 200 OK"
+13:02:22 [INFO]   ⏭️  Method Observatory: already ingested
+13:02:22 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 3 min remaining
+13:02:22 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:02:22 [INFO] [119/145] npm/kysely@0.29.0  (stratum=low-fanin, fan_in=31)
+13:02:22 [INFO] ═════════════════════════════════════════════════════════════════
+13:02:25 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=kysely&limit=50 "HTTP/1.1 200 OK"
+13:02:25 [INFO]   ⏭️  Dep Observatory: already ingested
+13:02:28 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/kysely "HTTP/1.1 200 OK"
+13:02:28 [INFO]   ⏭️  Method Observatory: already ingested
+13:02:28 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 3 min remaining
+13:02:28 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:02:28 [INFO] [120/145] npm/oxide.ts@1.1.0  (stratum=low-fanin, fan_in=30)
+13:02:28 [INFO] ═════════════════════════════════════════════════════════════════
+13:02:31 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=oxide.ts&limit=50 "HTTP/1.1 200 OK"
+13:02:31 [INFO]   ⏭️  Dep Observatory: already ingested
+13:02:33 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/oxide.ts "HTTP/1.1 200 OK"
+13:02:33 [INFO]   ⏭️  Method Observatory: already ingested
+13:02:33 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 3 min remaining
+13:02:33 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:02:33 [INFO] [121/145] npm/ical-generator@10.2.0  (stratum=low-fanin, fan_in=14)
+13:02:33 [INFO] ═════════════════════════════════════════════════════════════════
+13:02:35 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=ical-generator&limit=50 "HTTP/1.1 200 OK"
+13:02:56 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/ical-generator/10.2.0 "HTTP/1.1 200 OK"
+13:02:56 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/ical-generator/10.2.0 "HTTP/1.1 200 OK"
+13:02:56 [INFO]   ✅ Dep Observatory: ok (20.9s, global_fan_in=15)
+13:02:59 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ical-generator "HTTP/1.1 200 OK"
+13:02:59 [INFO]   ⏭️  Method Observatory: already ingested
+13:02:59 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 3 min remaining
+13:02:59 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:02:59 [INFO] [122/145] npm/agenda@6.2.5  (stratum=low-fanin, fan_in=11)
+13:02:59 [INFO] ═════════════════════════════════════════════════════════════════
+13:03:01 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=agenda&limit=50 "HTTP/1.1 200 OK"
+13:03:01 [INFO]   ⏭️  Dep Observatory: already ingested
+13:03:03 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/agenda "HTTP/1.1 200 OK"
+13:03:03 [INFO]   ⏭️  Method Observatory: already ingested
+13:03:03 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 3 min remaining
+13:03:03 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:03:03 [INFO] [123/145] npm/zapatos@6.6.1  (stratum=low-fanin, fan_in=6)
+13:03:03 [INFO] ═════════════════════════════════════════════════════════════════
+13:03:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=zapatos&limit=50 "HTTP/1.1 200 OK"
+13:03:06 [INFO]   ⏭️  Dep Observatory: already ingested
+13:03:13 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/zapatos "HTTP/1.1 200 OK"
+13:03:13 [INFO]   ⏭️  Method Observatory: already ingested
+13:03:13 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 2 min remaining
+13:03:13 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:03:13 [INFO] [124/145] npm/bristol@0.4.0  (stratum=low-fanin, fan_in=5)
+13:03:13 [INFO] ═════════════════════════════════════════════════════════════════
+13:03:15 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=bristol&limit=50 "HTTP/1.1 200 OK"
+13:03:15 [INFO]   ⏭️  Dep Observatory: already ingested
+13:03:20 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/bristol "HTTP/1.1 200 OK"
+13:03:20 [INFO]   ⏭️  Method Observatory: already ingested
+13:03:20 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 2 min remaining
+13:03:20 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:03:20 [INFO] [125/145] npm/caterpillar@8.2.0  (stratum=low-fanin, fan_in=1)
+13:03:20 [INFO] ═════════════════════════════════════════════════════════════════
+13:03:22 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=npm&q=caterpillar&limit=50 "HTTP/1.1 200 OK"
+13:03:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/npm/caterpillar/8.2.0 "HTTP/1.1 200 OK"
+13:03:38 [INFO] HTTP Request: GET http://127.0.0.1:8000/analytics/enrich/npm/caterpillar/8.2.0 "HTTP/1.1 200 OK"
+13:03:38 [INFO]   ✅ Dep Observatory: ok (16.4s, global_fan_in=1)
+13:03:40 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/caterpillar "HTTP/1.1 200 OK"
+13:03:40 [INFO]   ⏭️  Method Observatory: already ingested
+13:03:40 [INFO]   ⏱️  Avg: 6.9s/pkg, ETA: 2 min remaining
+13:03:40 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:03:40 [INFO] [126/145] pypi/retry@0.9.2  (stratum=low-fanin, fan_in=908)
+13:03:40 [INFO] ═════════════════════════════════════════════════════════════════
+13:03:41 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=retry&limit=50 "HTTP/1.1 200 OK"
+13:03:41 [INFO]   ⏭️  Dep Observatory: already ingested
+13:03:44 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/retry "HTTP/1.1 200 OK"
+13:03:44 [INFO]   ⏭️  Method Observatory: already ingested
+13:03:44 [INFO]   ⏱️  Avg: 6.8s/pkg, ETA: 2 min remaining
+13:03:44 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:03:44 [INFO] [127/145] pypi/schedule@1.2.2  (stratum=low-fanin, fan_in=772)
+13:03:44 [INFO] ═════════════════════════════════════════════════════════════════
+13:03:44 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=schedule&limit=50 "HTTP/1.1 200 OK"
+13:03:44 [INFO]   ⏭️  Dep Observatory: already ingested
+13:03:47 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/schedule "HTTP/1.1 200 OK"
+13:03:47 [INFO]   ⏭️  Method Observatory: already ingested
+13:03:47 [INFO]   ⏱️  Avg: 6.8s/pkg, ETA: 2 min remaining
+13:03:47 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:03:47 [INFO] [128/145] pypi/responses@0.26.0  (stratum=low-fanin, fan_in=557)
+13:03:47 [INFO] ═════════════════════════════════════════════════════════════════
+13:03:47 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=responses&limit=50 "HTTP/1.1 200 OK"
+13:03:47 [INFO]   ⏭️  Dep Observatory: already ingested
+13:03:53 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/responses "HTTP/1.1 200 OK"
+13:03:53 [INFO]   ⏭️  Method Observatory: already ingested
+13:03:53 [INFO]   ⏱️  Avg: 6.8s/pkg, ETA: 2 min remaining
+13:03:53 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:03:53 [INFO] [129/145] pypi/persistence@5.4.0  (stratum=low-fanin, fan_in=550)
+13:03:53 [INFO] ═════════════════════════════════════════════════════════════════
+13:03:54 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=persistence&limit=50 "HTTP/1.1 200 OK"
+13:03:55 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/persistence/5.4.0 "HTTP/1.1 500 Internal Server Error"
+13:03:55 [WARNING]   ❌ Dep Observatory: error_500 (1.0s)
+13:03:57 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/persistence "HTTP/1.1 200 OK"
+13:03:57 [INFO]   ⏭️  Method Observatory: already ingested
+13:03:57 [INFO]   ⏱️  Avg: 6.8s/pkg, ETA: 2 min remaining
+13:03:57 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:03:57 [INFO] [130/145] pypi/weasyprint@68.1.0  (stratum=low-fanin, fan_in=401)
+13:03:57 [INFO] ═════════════════════════════════════════════════════════════════
+13:03:58 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=weasyprint&limit=50 "HTTP/1.1 200 OK"
+13:03:59 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages/pypi/weasyprint/68.1.0 "HTTP/1.1 500 Internal Server Error"
+13:03:59 [WARNING]   ❌ Dep Observatory: error_500 (0.9s)
+13:04:02 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/weasyprint "HTTP/1.1 200 OK"
+13:04:02 [INFO]   ⏭️  Method Observatory: already ingested
+13:04:02 [INFO]   ⏱️  Avg: 6.8s/pkg, ETA: 2 min remaining
+13:04:02 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:04:02 [INFO] [131/145] pypi/polyfactory@3.3.0  (stratum=low-fanin, fan_in=379)
+13:04:02 [INFO] ═════════════════════════════════════════════════════════════════
+13:04:03 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=polyfactory&limit=50 "HTTP/1.1 200 OK"
+13:04:03 [INFO]   ⏭️  Dep Observatory: already ingested
+13:04:05 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/polyfactory "HTTP/1.1 200 OK"
+13:04:05 [INFO]   ⏭️  Method Observatory: already ingested
+13:04:05 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 2 min remaining
+13:04:05 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:04:05 [INFO] [132/145] pypi/fpdf2@2.8.7  (stratum=low-fanin, fan_in=336)
+13:04:05 [INFO] ═════════════════════════════════════════════════════════════════
+13:04:06 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=fpdf2&limit=50 "HTTP/1.1 200 OK"
+13:04:06 [INFO]   ⏭️  Dep Observatory: already ingested
+13:04:09 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/fpdf2 "HTTP/1.1 200 OK"
+13:04:09 [INFO]   ⏭️  Method Observatory: already ingested
+13:04:09 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 1 min remaining
+13:04:09 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:04:09 [INFO] [133/145] pypi/factory-boy@3.3.3  (stratum=low-fanin, fan_in=231)
+13:04:09 [INFO] ═════════════════════════════════════════════════════════════════
+13:04:10 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=factory-boy&limit=50 "HTTP/1.1 200 OK"
+13:04:10 [INFO]   ⏭️  Dep Observatory: already ingested
+13:04:13 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/factory-boy "HTTP/1.1 200 OK"
+13:04:13 [INFO]   ⏭️  Method Observatory: already ingested
+13:04:13 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 1 min remaining
+13:04:13 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:04:13 [INFO] [134/145] pypi/vcrpy@8.1.1  (stratum=low-fanin, fan_in=202)
+13:04:13 [INFO] ═════════════════════════════════════════════════════════════════
+13:04:13 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=vcrpy&limit=50 "HTTP/1.1 200 OK"
+13:04:13 [INFO]   ⏭️  Dep Observatory: already ingested
+13:04:16 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/vcrpy "HTTP/1.1 200 OK"
+13:04:16 [INFO]   ⏭️  Method Observatory: already ingested
+13:04:16 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 1 min remaining
+13:04:16 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:04:16 [INFO] [135/145] pypi/stamina@26.1.0  (stratum=low-fanin, fan_in=163)
+13:04:16 [INFO] ═════════════════════════════════════════════════════════════════
+13:04:17 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=stamina&limit=50 "HTTP/1.1 200 OK"
+13:04:17 [INFO]   ⏭️  Dep Observatory: already ingested
+13:04:19 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/stamina "HTTP/1.1 200 OK"
+13:04:19 [INFO]   ⏭️  Method Observatory: already ingested
+13:04:19 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 1 min remaining
+13:04:19 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:04:19 [INFO] [136/145] pypi/ibis-framework@12.0.0  (stratum=low-fanin, fan_in=120)
+13:04:19 [INFO] ═════════════════════════════════════════════════════════════════
+13:04:20 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=ibis-framework&limit=50 "HTTP/1.1 200 OK"
+13:04:20 [INFO]   ⏭️  Dep Observatory: already ingested
+13:04:28 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/ibis-framework "HTTP/1.1 200 OK"
+13:04:28 [INFO]   ⏭️  Method Observatory: already ingested
+13:04:28 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 1 min remaining
+13:04:28 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:04:28 [INFO] [137/145] pypi/returns@0.27.0  (stratum=low-fanin, fan_in=120)
+13:04:28 [INFO] ═════════════════════════════════════════════════════════════════
+13:04:29 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=returns&limit=50 "HTTP/1.1 200 OK"
+13:04:29 [INFO]   ⏭️  Dep Observatory: already ingested
+13:04:36 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/returns "HTTP/1.1 200 OK"
+13:04:36 [INFO]   ⏭️  Method Observatory: already ingested
+13:04:36 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 1 min remaining
+13:04:36 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:04:36 [INFO] [138/145] pypi/whenever@0.10.0  (stratum=low-fanin, fan_in=105)
+13:04:36 [INFO] ═════════════════════════════════════════════════════════════════
+13:04:37 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=whenever&limit=50 "HTTP/1.1 200 OK"
+13:04:37 [INFO]   ⏭️  Dep Observatory: already ingested
+13:04:40 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/whenever "HTTP/1.1 200 OK"
+13:04:40 [INFO]   ⏭️  Method Observatory: already ingested
+13:04:40 [INFO]   ⏱️  Avg: 6.6s/pkg, ETA: 1 min remaining
+13:04:40 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:04:40 [INFO] [139/145] pypi/result@0.17.0  (stratum=low-fanin, fan_in=92)
+13:04:40 [INFO] ═════════════════════════════════════════════════════════════════
+13:04:40 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=result&limit=50 "HTTP/1.1 200 OK"
+13:04:40 [INFO]   ⏭️  Dep Observatory: already ingested
+13:04:49 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/result "HTTP/1.1 200 OK"
+13:04:49 [INFO]   ⏭️  Method Observatory: already ingested
+13:04:49 [INFO]   ⏱️  Avg: 6.7s/pkg, ETA: 1 min remaining
+13:04:49 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:04:49 [INFO] [140/145] pypi/moto@5.2.1  (stratum=low-fanin, fan_in=87)
+13:04:49 [INFO] ═════════════════════════════════════════════════════════════════
+13:04:51 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=moto&limit=50 "HTTP/1.1 200 OK"
+13:04:51 [INFO]   ⏭️  Dep Observatory: already ingested
+13:09:16 [WARNING]   ❌ Method Observatory: timeout (255.0s)
+13:09:16 [INFO]   ⏱️  Avg: 8.5s/pkg, ETA: 1 min remaining
+13:09:16 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:09:16 [INFO] [141/145] pypi/doit@0.37.0  (stratum=low-fanin, fan_in=78)
+13:09:16 [INFO] ═════════════════════════════════════════════════════════════════
+13:09:16 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=doit&limit=50 "HTTP/1.1 200 OK"
+13:09:16 [INFO]   ⏭️  Dep Observatory: already ingested
+13:10:21 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/ingest/pypi/doit?version=0.37.0 "HTTP/1.1 200 OK"
+13:10:27 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/doit "HTTP/1.1 200 OK"
+13:10:28 [INFO] HTTP Request: POST http://127.0.0.1:8001/methods/git-profile/pypi/doit?version=0.37.0 "HTTP/1.1 500 Internal Server Error"
+13:10:28 [INFO]   ✅ Method Observatory: ok (61.9s, methods=393)
+13:10:28 [INFO]   ⏱️  Avg: 9.0s/pkg, ETA: 1 min remaining
+13:10:28 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:10:28 [INFO] [142/145] pypi/maya@0.6.1  (stratum=low-fanin, fan_in=71)
+13:10:28 [INFO] ═════════════════════════════════════════════════════════════════
+13:10:29 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=maya&limit=50 "HTTP/1.1 200 OK"
+13:10:29 [INFO]   ⏭️  Dep Observatory: already ingested
+13:10:32 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/maya "HTTP/1.1 200 OK"
+13:10:32 [INFO]   ⏭️  Method Observatory: already ingested
+13:10:32 [INFO]   ⏱️  Avg: 8.9s/pkg, ETA: 0 min remaining
+13:10:32 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:10:32 [INFO] [143/145] pypi/nox@2026.4.10  (stratum=low-fanin, fan_in=56)
+13:10:32 [INFO] ═════════════════════════════════════════════════════════════════
+13:10:32 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=nox&limit=50 "HTTP/1.1 200 OK"
+13:10:32 [INFO]   ⏭️  Dep Observatory: already ingested
+13:10:35 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/nox "HTTP/1.1 200 OK"
+13:10:35 [INFO]   ⏭️  Method Observatory: already ingested
+13:10:35 [INFO]   ⏱️  Avg: 8.9s/pkg, ETA: 0 min remaining
+13:10:35 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:10:35 [INFO] [144/145] pypi/huey@3.0.0  (stratum=low-fanin, fan_in=52)
+13:10:35 [INFO] ═════════════════════════════════════════════════════════════════
+13:10:36 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=huey&limit=50 "HTTP/1.1 200 OK"
+13:10:36 [INFO]   ⏭️  Dep Observatory: already ingested
+13:10:38 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/huey "HTTP/1.1 200 OK"
+13:10:38 [INFO]   ⏭️  Method Observatory: already ingested
+13:10:38 [INFO]   ⏱️  Avg: 8.9s/pkg, ETA: 0 min remaining
+13:10:38 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:10:38 [INFO] [145/145] pypi/respx@0.23.1  (stratum=low-fanin, fan_in=47)
+13:10:38 [INFO] ═════════════════════════════════════════════════════════════════
+13:10:39 [INFO] HTTP Request: GET http://127.0.0.1:8000/packages?ecosystem=pypi&q=respx&limit=50 "HTTP/1.1 200 OK"
+13:10:39 [INFO]   ⏭️  Dep Observatory: already ingested
+13:10:42 [INFO] HTTP Request: GET http://127.0.0.1:8001/methods/respx "HTTP/1.1 200 OK"
+13:10:42 [INFO]   ⏭️  Method Observatory: already ingested
+13:10:42 [INFO]   ⏱️  Avg: 8.8s/pkg, ETA: 0 min remaining
+13:10:42 [INFO] 
+═════════════════════════════════════════════════════════════════
+13:10:42 [INFO] INGESTION COMPLETE
+13:10:42 [INFO] ═════════════════════════════════════════════════════════════════
+13:10:42 [INFO]   Total packages:       145
+13:10:42 [INFO]   Dep Observatory:      12 ok, 8 failed, 125 skipped
+13:10:42 [INFO]   Method Observatory:   2 ok, 1 failed, 142 skipped
+13:10:42 [INFO]   Total time:           1279s (21.3 min)
+13:10:42 [INFO]   Ingestion log:        /Users/fabiangonzalez/Documents/OSCAR/oscar-research-data-icse/analysis/logs/ingestion_20260514_131042.json
+13:10:42 [WARNING] 
+⚠️  9 failures detected. Review the log and re-run with --skip-existing to retry.

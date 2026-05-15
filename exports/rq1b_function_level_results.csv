@@ -1,0 +1,10 @@
+root_package,K,func_precision_cross_level,func_precision_method_only,func_precision_ecosystem_only,n_cve_functions,n_total_methods
+express,3,0.0,0.0,0.0,1,50
+express,5,0.0,0.0,0.0,1,50
+express,10,0.0,0.0,0.0,1,50
+axios,3,0.0,0.0,0.0,5,50
+axios,5,0.0,0.0,0.0,5,50
+axios,10,0.0,0.0,0.0,5,50
+minimatch,3,0.0,0.0,0.0,1,26
+minimatch,5,0.2,0.2,0.0,1,26
+minimatch,10,0.1,0.1,0.0,1,26

@@ -1,0 +1,45 @@
+======================================================================
+OSCAR EXPERIMENT SUMMARY — FOR §5 EVALUATION
+Generated: 2026-05-14T23:25:10.576681
+======================================================================
+
+TABLE 1: CORPUS SUMMARY
+----------------------------------------
+Metric                  npm     PyPI
+Packages                125      70
+Avg methods/package        959    1474
+Avg resolution rate     83.1%  87.4%
+Avg LOC                   8879   27105
+Unique CVEs              90      91
+
+RQ1: PRECISION@K
+----------------------------------------
+P@3: Cross-Level=0.3333  Method-Only=0.4167  Eco-Only=0.0000  Improvement=-20.0%
+P@5: Cross-Level=0.4000  Method-Only=0.4000  Eco-Only=0.0000  Improvement=+0.0%
+P@10: Cross-Level=0.4250  Method-Only=0.4250  Eco-Only=0.1000  Improvement=+0.0%
+
+nDCG:
+nDCG@3: Cross-Level=0.3087  Method-Only=0.4260  Eco-Only=0.0000
+nDCG@5: Cross-Level=0.3617  Method-Only=0.4100  Eco-Only=0.0000
+nDCG@10: Cross-Level=0.3907  Method-Only=0.4232  Eco-Only=0.0682
+
+RQ2: VULNERABILITY ANALYSIS
+----------------------------------------
+Total CVE records: 276
+Unique CVEs: 181
+Severity: CRITICAL=9, HIGH=120, MODERATE=105, LOW=22
+CVEs with affected_functions: 0/276 (0.0%)
+Vuln packages with call graphs: 32/59
+Vuln packages with R≥0.85: 19/59
+
+RQ3: FORMULA SENSITIVITY
+----------------------------------------
+Spearman correlations vs log10:
+  log10 vs log2:   ρ=1.0
+  log10 vs sqrt:   ρ=0.9902
+  log10 vs linear: ρ=0.9642
+
+Top-3 Jaccard agreement (avg):
+  log10 vs log2:   1.0000
+  log10 vs sqrt:   0.8000
+  log10 vs linear: 0.6667
